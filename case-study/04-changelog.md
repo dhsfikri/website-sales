@@ -2,6 +2,15 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 30 Nov 2026
+
+- Analisis iklan: pemenang T6 Tak Reply (2 jualan: RM38 + RM88 Pakej Toolkit). Lemah: T4 Lepas Harga (CPC RM6.61), T5 Follow Up (hampir tiada delivery).
+- Video bukti V4 dibina dari video asal Sir (folder Drive "06 Video"): B Follow Up Sampai Beli, C Ubah Cara Bagi Harga, E Testimoni Bluetick, E2 Bluetick Pendek, A Testimoni The Sanggul. 9:16 + 4:5, tajuk sakit skrin penuh 0–2.6s, kad penutup 3 pakej. Video tidak disimpan dalam repo (public, ada muka orang); Sir upload sendiri ke Media Library akaun iklan.
+- Had bajet Sir: maksimum RM33 sehari (cadangan MIDDLE RM25 + TOP RM8).
+- Iklan V4 dibina dalam draf dan dipublish PAUSED (dalam review): MID V4 · C (120252974086270048) dan MID V4 · B (120252974086700048) di ad set Video viewers; MID V4 · E2 (120252974086920048) di ad set Retarget. CTA Get Offer.
+- Thumbnail khas tidak dapat dipasang melalui API ("Image Not Found", gambar berada di media library yang tidak boleh diguna dari API). Frame pertama video sudah tajuk skrin penuh.
+- Upload terus ke Meta dari sesi gagal: ads_create_upload_url belum dibuka untuk akaun ini; pemilih fail tak tersedia.
+
 ## 28 Nov 2026
 
 - Nombor WhatsApp ditukar dari 016-767 7759 ke 014-771 1169 (wa.me/60147711169).
