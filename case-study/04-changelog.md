@@ -11,6 +11,8 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Thumbnail khas tidak dapat dipasang melalui API ("Image Not Found", gambar berada di media library yang tidak boleh diguna dari API). Frame pertama video sudah tajuk skrin penuh.
 - Upload terus ke Meta dari sesi gagal: ads_create_upload_url belum dibuka untuk akaun ini; pemilih fail tak tersedia.
 
+- Atas persetujuan Sir: iklan V4 C, B, E2 di-ON (status PENDING_REVIEW semasa log). Di-PAUSE: MID V3 T4, MID V2 T4, MID V3 T5, MID V3 R-T1. Bajet: MIDDLE RM25 + TOP RM8 = RM33 sehari (had Sir). Iklan aktif selepas ini: MIDDLE Video viewers (T6, T1, C, B), Retarget (R-T4, E2), Kenalan (K1); TOP (T2, T3, T7).
+
 ## 28 Nov 2026
 
 - Nombor WhatsApp ditukar dari 016-767 7759 ke 014-771 1169 (wa.me/60147711169).
