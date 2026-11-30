@@ -11,8 +11,8 @@ card(){ # png out seconds
 join(){ # out parts...
   out=$1; shift; : > tmp/list.txt; for p in "$@"; do echo "file '$PWD/$p'" >> tmp/list.txt; done
   ffmpeg -v error -y -f concat -safe 0 -i tmp/list.txt -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:v libx264 -crf 24 -preset slow -c:a aac -b:a 160k -movflags +faststart "$out"; }
-hook(){ # in key out : tajuk hook 0-3.3s (frame pertama = thumbnail)
-  ffmpeg -v error -y -i "$1" -loop 1 -t 3.3 -i hook-$2.png -filter_complex "[1:v]format=rgba,fade=t=out:st=2.9:d=0.4:alpha=1[h];[0:v][h]overlay=0:0:eof_action=pass,format=yuv420p" -c:v libx264 -crf 24 -preset slow -c:a copy -movflags +faststart "$3"; }
+hook(){ # in key out : tajuk skrin penuh 0-2.6s (frame pertama = thumbnail)
+  ffmpeg -v error -y -i "$1" -loop 1 -t 2.6 -i hook-$2.png -filter_complex "[1:v]format=rgba,fade=t=out:st=2.1:d=0.5:alpha=1[h];[0:v][h]overlay=0:0:eof_action=pass,format=yuv420p" -c:v libx264 -crf 24 -preset slow -c:a copy -movflags +faststart "$3"; }
 card endcard-B-916.png tmp/cardB.mp4 3; card endcard-C-916.png tmp/cardC.mp4 3; card endcard-E-916.png tmp/cardE.mp4 3.5; card endcard-A-916.png tmp/cardA.mp4 3
 # B · Follow Up Sampai Beli: buang "jangan lupa komen", like/share, color bars
 seg $SRC/B.mp4 0 23.55 tmp/B1.mp4
