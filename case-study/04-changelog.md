@@ -13,6 +13,8 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 - Atas persetujuan Sir: iklan V4 C, B, E2 di-ON (status PENDING_REVIEW semasa log). Di-PAUSE: MID V3 T4, MID V2 T4, MID V3 T5, MID V3 R-T1. Bajet: MIDDLE RM25 + TOP RM8 = RM33 sehari (had Sir). Iklan aktif selepas ini: MIDDLE Video viewers (T6, T1, C, B), Retarget (R-T4, E2), Kenalan (K1); TOP (T2, T3, T7).
 
+- Lookalike baru: **LAL 1% · Pembeli Ebook (MY)** (120252974635960048), asas senarai "Murpati Dah Beli Ebook". Dijadualkan tambah ke ad set TOP pada 3 Dis (selepas iklan V4 stabil), bersama report prestasi. LAL sedia ada di TOP: Group Kelas SD, Kenalan HP Sir, Pelawat Website 30H.
+
 ## 28 Nov 2026
 
 - Nombor WhatsApp ditukar dari 016-767 7759 ke 014-771 1169 (wa.me/60147711169).
