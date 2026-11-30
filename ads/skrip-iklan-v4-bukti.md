@@ -7,6 +7,8 @@ Video: `ads/video-bukti/` (9:16 + 4:5, kad penutup 3 pakej). Butang: **Get Offer
 | V4 · C Ubah Cara Bagi Harga | T4 (V2 + V3) | MIDDLE · Video viewers + Engaged | /form/ebook-sirdharma |
 | V4 · B Follow Up Sampai Beli | T5 (V3) | MIDDLE · Video viewers + Engaged | /form/ebook-sirdharma |
 | V4 · E Testimoni Bluetick | R-T1 | MIDDLE · Retarget Pelawat SP 14H + Mula Bayar 14H | /form/preview-ebook-2026 |
+| V4 · E2 Bluetick Pendek (22s) | Tambahan | MIDDLE · Retarget (atau Video viewers) | /form/preview-ebook-2026 |
+| V4 · A Testimoni The Sanggul (36s) | Tambahan | MIDDLE · Video viewers + Engaged | /form/ebook-sirdharma |
 
 ---
 
@@ -65,6 +67,42 @@ Hari tu dah tengok sales page kan.. pilih pakej yang sesuai:
 Kod PREVIEW10 = jimat lagi 10% 👇
 
 *Hasil berbeza ikut usaha, produk dan offer. Bahan latihan, bukan jaminan pendapatan.
+```
+
+## E2 · Bluetick Pendek
+**Headline:** Prospek tak bluetick. Terus transfer.
+**Description:** 3 pakej dari RM37. Kod PREVIEW10 jimat 10%.
+```
+Prospek bluetick.. atau senyap? 😶
+
+22 saat ni, dengar apa yang berubah bila skrip betul: prospek buat keputusan, terus transfer on the spot ☝️
+
+📘 Asas · Ebook 2026 · RM37
+🧰 Toolkit · + Follow Up + Rejection + 8 Framework · RM67
+🔥 Semua 15 ebook · RM99 (nilai asal RM361)
+
+Kod PREVIEW10 = jimat lagi 10% 👇
+
+*Hasil berbeza ikut usaha, produk dan offer.
+```
+
+## A · Testimoni The Sanggul
+**Headline:** Cerita dulu, bukan terus jual
+**Description:** Cara baca prospek, bercerita & buat urgency. 3 pakej dari RM37.
+```
+"Bila kita bercerita, instead of kita selling.. orang suka dengan kita." 💬
+
+Team The Sanggul kongsi 2 benda yang mereka belajar dari kelas Sir Dharma: cara bercerita, dan cara buat urgency masa closing. Tonton ☝️
+
+Skrip dan cara yang sama ada dalam ebook saya:
+
+📘 Asas · Ebook 2026 · RM37
+🧰 Toolkit · Ebook + Follow Up + Rejection + 8 Framework · RM67
+🔥 Semua 15 ebook · RM99 (nilai asal RM361)
+
+Tekan Dapatkan Tawaran 👇
+
+*Bahan latihan, bukan jaminan pendapatan.
 ```
 
 ---
