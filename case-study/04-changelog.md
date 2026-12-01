@@ -8,6 +8,11 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Agihan bajet: ad set Retarget had maksimum RM12.50/hari (minimum Meta RM12.47); ad set Video viewers minimum RM12/hari.
 - Video V5 sedang dibina: tajuk skrin penuh 1.2s, kemudian bar tajuk sakit di atas sepanjang video (bar-*.html). Untuk A, B, C, E, E2.
 - Peraturan pemenang (bajet ketat): nilai selepas RM8–10 setiap iklan; pause jika CTR link < 1% atau tonton 25% < 10%; kekal jika CTR link ≥ 2% dan kos/pelawat < RM1.
+- Video V5 siap (20 fail, prefix "V5-"). Sir upload mula-mula ke akaun iklan lain, kemudian ke akaun yang betul.
+- Iklan V5 dibina dalam draf, set PAUSED, dipublish PAUSED (dalam review). Primary text baris pertama ikut tajuk sakit video. CTA Get Offer, Advantage+ creative OFF.
+  - Video viewers: MID V5 · C Bagi Harga Terus Bluetick (120252995686650048), MID V5 · B Follow Up Masih Senyap (120252995687300048), MID V5 · A Nanti Saya Fikir (120252995687630048, test baru).
+  - Retarget: MID V5 · E2 Prospek Tanya Lepas Tu Hilang (120252995688280048), MID V5 · E Chat Elok Tiba-tiba Bluetick (120252995688920048, test baru).
+  - Bila Sir OK: ON V5, pause V4 C, B, E2. Bajet tidak berubah (RM33/hari).
 
 ## 30 Nov 2026
 
