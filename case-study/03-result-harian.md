@@ -19,10 +19,14 @@ Sumber: Meta Ads (akaun 1235454997962640) dan transaksi BCL (form ebook-sirdharm
 | 10 | 24 Nov | 30.69 | 2,003 | 15.32 | 3.7% | 0.41 | 58 | 1 | 1 | 48.00 | 30.69 | 1.56 | 0 |
 | 11 | 25 Nov | 52.56 | 1,970 | 26.68 | 2.9% | 0.92 | 42 | 0 | 0 | 0.00 | – | 0 | 0 |
 | 12 | 26 Nov | 42.30 | 2,050 | 20.63 | 3.3% | 0.63 | 51 | 1 | 2 | 101.10 | 21.15 | 2.39 | 0 |
-| 13 | 27 Nov (setakat 27 Nov) | 29.97 | 1,318 | 22.74 | 1.6% | 1.43 | 16 | 0 | 0 | 0.00 | – | 0 | 0 |
-| **Jumlah** | 14–27 Nov | **668.92** | 35,559 | 18.81 | 2.8% | 0.67 | 828 | 8 | **9** | **470.70** | **74.32** | **0.70** | 0 |
+| 13 | 27 Nov | 43.84 | 1,771 | 24.75 | 1.7% | 1.46 | 23 | 0 | 0 | 0.00 | – | 0 | 0 |
+| 14 | 28 Nov | 28.24 | 1,262 | 22.38 | 2.1% | 1.09 | 18 | 0 | 0 | 0.00 | – | 0 | 0 |
+| 15 | 29 Nov | 15.46 | 1,012 | 15.28 | 2.0% | 0.77 | 13 | 1 | 1 | 88.00 | 15.46 | 5.69 | 0 |
+| 16 | 30 Nov | 26.34 | 1,659 | 15.88 | 1.4% | 1.15 | 16 | 0 | 0 | 0.00 | – | 0 | 0 |
+| 17 | 1 Dis (separuh hari) | 18.39 | 949 | 19.38 | 1.8% | 1.08 | 12 | 0 | 0 | 0.00 | – | 0 | 0 |
+| **Jumlah** | 14 Nov–1 Dis | **771.22** | 40,894 | 18.86 | 2.7% | 0.71 | 894 | 9 | **10** | **558.70** | **77.12** | **0.72** | 0 |
 
-Jualan BCL tidak termasuk transaksi test Sir. Satu jualan (Bundle Skrip RM100, 18 Nov) masuk melalui form "WhatsApp", bukan dari website. Tanpa jualan itu: 8 jualan, RM370.70, ROAS 0.55.
+Jualan BCL tidak termasuk transaksi test Sir. Satu jualan (Bundle Skrip RM100, 18 Nov) masuk melalui form "WhatsApp", bukan dari website. Tanpa jualan itu: 9 jualan, RM458.70.
 
 ## Ikut iklan (kumulatif)
 
@@ -55,3 +59,4 @@ Jualan BCL tidak termasuk transaksi test Sir. Satu jualan (Bundle Skrip RM100, 1
 | 14 Nov (malam) | Kumulatif: 330 impression, 285 reach, RM6.77 belanja, 14 klik link (CTR 4.2%, CPC RM0.48), 11 LP view, 0 purchase. BCL: tiada transaksi sebenar (cuma test Sir). Mengikut iklan: B 120 imp/5 klik, D 138 imp/3 klik, A 62 imp/4 klik, C 10 imp/2 klik. | Biar Meta belajar. Semak semula esok. |
 | 15 Nov (pagi) | Kumulatif: 633 impression, RM13.40 belanja, 25 klik link (CTR ~3.9%, CPC ~RM0.54), 22 LP view, 0 InitiateCheckout, 0 purchase. B mendahului (288 imp, 16 klik, CTR 10.4%, CPC RM0.46). D: 212 imp, 3 klik, CTR 2.8%. Belanja hari pertama hanya ~RM13 daripada RM30 (Meta masih belajar). | Tiada perubahan. Perhatikan: 22 pelawat tapi tiada seorang pun mula isi borang bayaran. |
 | 27 Nov | Report 14 hari. Belanja RM668.92, 9 jualan BCL (RM470.70), ROAS 0.70, CPA RM74.32 (sasaran < RM30). 3 kempen ACTIVE: MIDDLE Video Tips V2 (RM25/hari, 1 purchase), TOP Tips Percuma (RM10/hari, CPC RM0.15, 355 LP view, 0 jualan terus), BOTTOM Retarget WhatsApp (RM10/hari, CPC tinggi RM3.65–5.01 untuk iklan V2). 3 jualan datang dari form retarget (PREVIEW10). 26 Nov: seorang prospek cuba bayar 3 kali (1 gagal, 2 cancel). | Follow up prospek yang gagal bayar. Semak bilangan chat WhatsApp dari kempen BOTTOM sebelum teruskan. |
+| 1 Dis | Report: 27 Nov–1 Dis belanja RM132.27, 1 jualan (29 Nov, Pakej Toolkit + 2 framework, RM88, dari iklan T6). Kumulatif 14 Nov–1 Dis: RM771.22, 10 jualan, RM558.70, ROAS 0.72, CPA RM77.12. Iklan V4 baru ~1.5 hari: E2 (retarget) RM19.68, 9 klik, 7 pelawat, 0 jualan; B CTR 7.1%; C belum banyak delivery. T6 hanya RM1.60 sejak 30 Nov. | Biar V4 belajar hingga 3 Dis. Pantau E2: had RM40 tanpa jualan. |
