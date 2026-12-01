@@ -2,6 +2,13 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 1 Dis 2026
+
+- V4 klik sikit: C dan B hampir tiada delivery (~55 impression); E2 di Retarget makan kebanyakan bajet MIDDLE. Tontonan 25% hanya 7–16%.
+- Agihan bajet: ad set Retarget had maksimum RM12.50/hari (minimum Meta RM12.47); ad set Video viewers minimum RM12/hari.
+- Video V5 sedang dibina: tajuk skrin penuh 1.2s, kemudian bar tajuk sakit di atas sepanjang video (bar-*.html). Untuk A, B, C, E, E2.
+- Peraturan pemenang (bajet ketat): nilai selepas RM8–10 setiap iklan; pause jika CTR link < 1% atau tonton 25% < 10%; kekal jika CTR link ≥ 2% dan kos/pelawat < RM1.
+
 ## 30 Nov 2026
 
 - Analisis iklan: pemenang T6 Tak Reply (2 jualan: RM38 + RM88 Pakej Toolkit). Lemah: T4 Lepas Harga (CPC RM6.61), T5 Follow Up (hampir tiada delivery).
