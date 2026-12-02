@@ -18,6 +18,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
   - TOP LAL: TOP V6 · N2 Duit Terbakar (120253011890170048), TOP V6 · N4 29 Hari (120253011890260048).
   - Video N3, N5 dah dalam Media Library (simpanan gelombang 2).
 - Skill baca-thread ditambah ke repo sir-dharma-threads (PR #57, merged).
+- 4 iklan V6 di-ON atas arahan Sir (masih dalam review Meta; jalan automatik bila lulus). TOP V2 T3 di-PAUSE supaya bajet TOP RM8 tak terlalu berpecah. Bajet kekal RM33/hari.
 
 ## 1 Dis 2026
 
