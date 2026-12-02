@@ -20,6 +20,9 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Skill baca-thread ditambah ke repo sir-dharma-threads (PR #57, merged).
 - 4 iklan V6 di-ON atas arahan Sir (masih dalam review Meta; jalan automatik bila lulus). TOP V2 T3 di-PAUSE supaya bajet TOP RM8 tak terlalu berpecah. Bajet kekal RM33/hari.
 
+- 4 iklan V6 (K1, N1, N2, N4) lulus review dan ACTIVE.
+- Intip Ad Library (ads/intip-ad-library-2026-12-02.md). Konsep baru N7 AI vs Ayat Manusia: TOP V6 · N7 (120253014440760048) dibina dan dipublish PAUSED (dalam review), multi-media sama macam V6.
+
 ## 1 Dis 2026
 
 - V4 klik sikit: C dan B hampir tiada delivery (~55 impression); E2 di Retarget makan kebanyakan bajet MIDDLE. Tontonan 25% hanya 7–16%.
