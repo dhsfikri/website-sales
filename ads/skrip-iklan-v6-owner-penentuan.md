@@ -40,7 +40,8 @@ Semua ikut peraturan "3 serangkai": ayat sakit yang sama di tajuk video, tajuk p
 | N2 | "RM3,000 habis iklan. 214 orang tanya harga. 6 je bayar." | Geram (duit terbakar) | A + B |
 | N3 | "Staf tanya saya: 'Boss, tahun depan kita masih ada kerja tak?'" | Tanggungjawab, takut | A |
 | N4 | "Tinggal 29 hari sebelum 2026 tutup buku." | Desakan masa (kiraan detik) | B |
-| N5 | "Sebelum tutup kedai, tukar dulu 3 ayat ni." | Desperate + curiosity konkrit | B |
+| N5 | "Surat berhenti untuk 2 staf dah siap. Saya belum sampai hati nak bagi." | Takut + rasa bersalah, kerugian di depan mata | A |
+| N6 (simpanan) | "Kedai sebelah harga lebih mahal dari saya. Tapi dia yang penuh." | Geram + cemburu | A + B |
 
 Nota: N1, N2 dan N3 ialah **senario suara owner**, bukan testimoni orang sebenar. Dalam video/poster ditulis sebagai monolog teks tanpa nama/gambar orang sebenar. Sir sahkan senario ini memang realistik dari pengalaman Sir. Nombor N2 ialah contoh senario; jika Sir ada nombor sebenar client (dengan izin), lebih kuat. N4: nombor hari dikemas kini ikut tarikh iklan dipasang.
 
@@ -149,11 +150,39 @@ Tekan Dapatkan Tawaran 👇
 ```
 - **Headline:** 29 hari untuk selamatkan closing 2026
 
-### N5 · Sebelum Tutup Kedai
-- **Video:** papan "TUTUP" di kedai (grafik, bukan gambar sebenar) → "Sebelum tutup kedai, tukar dulu 3 ayat ni." → Ayat 1 (harga), Ayat 2 ("nanti saya fikir"), Ayat 3 (follow up) — lama vs baru → kad 3 pakej.
-- **Poster:** tajuk + 3 kotak bernombor (1, 2, 3) separuh kabur (curiosity).
-- **Copy:** baris 1 ayat sakit; badan dedahkan ayat 1 penuh sebagai bukti nilai, ayat 2 & 3 ada dalam ebook.
-- **Headline:** 3 ayat sebelum buat keputusan besar
+### N5 · Surat Berhenti (ganti "Sebelum Tutup Kedai", 2 Dis)
+Semakan 5 idea baru (skor emosi + kaitan produk + risiko):
+
+| Idea | Skor | Nota |
+|---|---|---|
+| **A · "Surat berhenti untuk 2 staf dah siap. Saya belum sampai hati nak bagi."** | **9/10 · dipilih** | Takut + bersalah, kerugian belum berlaku (masih boleh diubah), terus ke pakej RM99 untuk tim |
+| B · "Kedai sebelah harga lebih mahal dari saya. Tapi dia yang penuh." | 8/10 · simpanan N6 | Geram/cemburu; sesuai TOP (sejuk) |
+| C · "Bank call lagi pagi ni. Kali ketiga minggu ni." | 6/10 | Cemas tinggi tapi kaitan produk lemah; sensitif kewangan |
+| D · "Isteri cakap: 'Kalau Disember ni tak jalan, kita tutup je lah.'" | 6/10 | Nada pasrah; anggap owner lelaki |
+| E · "Anak tanya kenapa saya tak balik makan malam lagi." | 4/10 | Sedih (emosi rendah tenaga), kaitan lemah |
+
+- **Video:** skrin gelap gaya nota telefon: "Surat berhenti untuk 2 staf dah siap." → "Saya belum sampai hati nak bagi." → chat staf: "Boss, esok saya follow up lagi semua prospek tu." → "Sebelum bagi surat tu, bagi tim ayat closing dulu." → ayat lama vs baru → kad 3 pakej.
+- **Poster:** gaya nota telefon (latar gelap), baris kuning: "Sebelum bagi surat tu, bagi tim ayat closing dulu." + badge "Satu set untuk seluruh tim · RM99".
+- **Copy:**
+```
+"Surat berhenti untuk 2 staf dah siap. Saya belum sampai hati nak bagi."
+
+Mereka bukan malas. Hari-hari follow up. Chat masuk, prospek tanya.
+Tapi yang bayar tak cukup untuk tampung gaji.
+
+Sebelum bagi surat tu, bagi tim ayat closing dulu:
+cara bagi harga, cara jawab "nanti saya fikir", jadual follow up Hari 1–35.
+Satu set, seluruh tim boleh guna esok pagi.
+
+📘 Asas · RM37
+🧰 Toolkit · RM67
+🔥 Semua 15 ebook · RM99, satu set untuk seluruh tim (nilai asal RM361)
+
+Tekan Dapatkan Tawaran 👇
+
+*Contoh senario. Bahan latihan, bukan jaminan pendapatan.
+```
+- **Headline:** Sebelum bagi surat tu, bagi tim skrip dulu
 
 ## Penempatan & ujian (bajet kekal RM33)
 
@@ -163,7 +192,7 @@ Gelombang 1 (4 iklan, ganti TOP T3 dan MIDDLE T1):
 |---|---|---|
 | TOP (RM8, Lookalike, sejuk) | N2, N4 | Nombor dan kiraan detik mudah faham untuk orang yang belum kenal Sir |
 | MIDDLE Video viewers (suam) | K1, N1 | Dah kenal Sir; cerita owner tanggung tim lebih kena |
-| Simpanan | N3, N5 | Masuk gelombang 2 ganti mana-mana yang kalah |
+| Gelombang 2 | N3, N5 (+ N6 simpanan untuk TOP) | Masuk ganti mana-mana yang kalah |
 
 - Setiap iklan = video + poster dalam satu iklan (multi-media) supaya yang diuji ialah **angle**, bukan format.
 - Nilai selepas RM8–10 setiap iklan. Pause jika CTR link < 1% atau tonton 25% < 10%. Kekal jika CTR link ≥ 2% dan kos/pelawat < RM1. **Tambahan:** jika CTR tinggi tapi tiada mula bayar selepas RM20, headline tarik orang yang salah.
