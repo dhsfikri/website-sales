@@ -184,6 +184,40 @@ Tekan Dapatkan Tawaran 👇
 ```
 - **Headline:** Sebelum bagi surat tu, bagi tim skrip dulu
 
+
+### N7 · AI vs Ayat Manusia (2 Dis, dari intip Ad Library)
+Sebab: tool AI WhatsApp (Wsapme, Reply.la) baru lancar banyak iklan guna sakit yang sama. Kita **tak lawan AI**; posisi ebook sebagai pelengkap: "AI laju, tapi ayat yang buat orang bayar." Jangan sebut nama pesaing.
+
+Pilihan headline: **A (dipilih)** "Dah pasang AI. Chat dibalas 24 jam. Tapi duit tetap tak masuk." · B "AI boleh balas dalam 3 saat. Customer tetap senyap." · C "Laju balas tak sama dengan pandai closing."
+
+- **Video (~18s):** tajuk skrin penuh → chat: customer "Berapa harga?", AI "Harga RM350. Ada apa-apa lagi boleh saya bantu? 😊" → ✓✓ biru, senyap → "Tapi duit tetap tak masuk." → "AI tu laju. Tapi dia cuma ulang ayat yang awak bagi." → ayat lama vs baru (2 pilihan harga) → "Guna AI atau staf, ayatnya kena betul dulu." → kad 3 pakej (kicker "AYAT DULU, BARU LAJU").
+- **Poster:** tajuk + bubble AI "Harga RM350 😊" ✓✓ senyap + "AI cuma ulang ayat yang awak bagi. Betulkan ayatnya dulu."
+- **Copy:**
+```
+Dah pasang AI. Chat dibalas 24 jam. Tapi duit tetap tak masuk. 😤
+
+Customer tanya harga. AI jawab dalam 3 saat. Lepas tu.. bluetick.
+
+Masalahnya bukan laju atau lambat.
+AI cuma ulang ayat yang awak bagi. Kalau ayatnya "Harga RM350.", hasilnya tetap sama, cuma lebih cepat.
+
+Yang buat customer bergerak ialah ayatnya:
+cara bagi harga, cara jawab "nanti saya fikir", cara follow up tanpa memaksa.
+
+Semua ayat tu dah siap dalam ebook saya. Guna terus dengan staf, atau masukkan dalam chatbot awak.
+
+📘 Asas · RM37
+🧰 Toolkit · RM67
+🔥 Semua 15 ebook · RM99 (nilai asal RM361)
+
+Tekan Dapatkan Tawaran 👇
+
+*Contoh senario. Bahan latihan, bukan jaminan pendapatan.
+```
+- **Headline:** Guna AI atau staf, ayatnya kena betul dulu
+- **Description:** Skrip harga, "nanti saya fikir" & follow up. Boleh terus masuk dalam chatbot. Dari RM37.
+- **Letak:** TOP (sejuk), konsep ke-3 di sana.
+
 ## Penempatan & ujian (bajet kekal RM33)
 
 Gelombang 1 (4 iklan, ganti TOP T3 dan MIDDLE T1):
