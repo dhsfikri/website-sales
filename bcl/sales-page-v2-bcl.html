@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ebook 2026 · Sir Dharma</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap">
+<style>
+:root{--bg:#fbf8f2;--cream:#f4ede1;--sand:#e9dfcd;--g:#0b3b2c;--g2:#14533f;--mint:#6ff0b0;--y:#ffd21f;--gold:#c9a24a;--ink:#0d1f17;--soft:#4c5a52;--red:#e0533d;--line:#e4dccd;--ok:#1fa463}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Poppins,system-ui,sans-serif;padding-bottom:84px}
+.sd img{display:block;max-width:100%}
+.sd a{text-decoration:none;color:inherit}
+.sd h1,.sd h2,.sd h3,.sd p{margin:0}
+.sd{background:radial-gradient(70% 30% at 90% 0%,#dcefe4 0%,transparent 70%),var(--bg);overflow:hidden}
+.w{max-width:560px;margin:0 auto;padding:0 18px}
+.sec{padding:52px 0}
+.grid-bg{background-image:linear-gradient(rgba(11,59,44,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(11,59,44,.05) 1px,transparent 1px);background-size:36px 36px}
+.eb{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--g2);background:#e3efe8;padding:6px 12px;border-radius:999px}
+.c{text-align:center}
+.sd .h1{font-size:clamp(31px,8.6vw,44px);font-weight:900;line-height:1.08;letter-spacing:-.025em;margin:16px 0 16px}
+.sd .h2{font-size:clamp(25px,6.6vw,32px);font-weight:900;line-height:1.12;letter-spacing:-.02em;margin:12px 0 10px}
+.gr{color:var(--g2)}
+.lead{color:var(--soft);font-size:16px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--g);color:#fff!important;font-weight:800;font-size:16px;padding:15px 15px 15px 22px;border-radius:999px;box-shadow:0 12px 26px rgba(11,59,44,.28)}
+.btn i{font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--g);display:grid;place-items:center;font-weight:900}
+.btn b{color:var(--y)}
+.ghost{display:block;text-align:center;border:2px solid var(--g);color:var(--g)!important;font-weight:800;padding:13px;border-radius:999px;margin-top:10px}
+.fine{font-size:11.5px;color:#838d87;margin-top:10px}
+.top{position:sticky;top:0;z-index:20;background:rgba(251,248,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{background:var(--g);border-radius:999px;padding:8px 14px}.logo img{height:24px;width:auto}
+.top .mini{background:var(--y);color:var(--g)!important;font-size:13px;font-weight:800;padding:9px 15px;border-radius:999px}
+.proof{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:13px;color:var(--soft)}
+.proof b{color:var(--ink);display:block;font-size:14px}
+.star{width:38px;height:38px;border-radius:50%;background:var(--y);display:grid;place-items:center;font-size:18px;flex:none}
+/* stage */
+.stage{position:relative;height:600px;margin-top:30px}
+.phone{position:absolute;left:50%;top:0;transform:translateX(-50%);width:260px;height:540px;background:#111;border-radius:42px;padding:10px;box-shadow:0 30px 60px rgba(11,59,44,.3)}
+.scr{height:100%;border-radius:33px;overflow:hidden;background:#efe7dd;display:flex;flex-direction:column}
+.wa{background:#075e54;color:#fff;padding:34px 12px 10px;display:flex;align-items:center;gap:9px}
+.wa i{font-style:normal;width:32px;height:32px;border-radius:50%;background:#cfe9dc;color:#075e54;font-weight:800;display:grid;place-items:center;font-size:12px}
+.wa b{font-size:14px;display:block}.wa small{font-size:11px;opacity:.85}
+.chat{padding:10px 9px;display:flex;flex-direction:column;gap:7px}
+.m{max-width:86%;padding:7px 10px;border-radius:10px;font-size:12.5px;line-height:1.38;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.in{background:#fff;align-self:flex-start;border-top-left-radius:2px}.out{background:#d9fdd3;align-self:flex-end;border-top-right-radius:2px}
+.fl{position:absolute;background:rgba(255,255,255,.96);border:1px solid rgba(11,59,44,.08);border-radius:20px;box-shadow:0 18px 36px rgba(11,59,44,.16);padding:12px 14px;font-size:13px;z-index:2}
+.fl .t{font-weight:800;font-size:13.5px;margin-bottom:4px}
+.ck{display:flex;gap:8px;align-items:center;margin-top:5px;font-weight:600}
+.ck:before{content:"✓";width:20px;height:20px;border-radius:50%;background:var(--ok);color:#fff;font-size:11px;font-weight:900;display:grid;place-items:center;flex:none}
+.toast{display:flex;gap:10px;align-items:center}
+.toast .o{width:36px;height:36px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-weight:900;flex:none}
+.toast b{display:block;font-size:13.5px}.toast small{color:var(--soft);font-size:12px}
+/* cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px}
+.vs{display:grid;gap:12px;margin-top:22px}
+.vs .card{display:flex;gap:14px;align-items:flex-start}
+.ic{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:20px;flex:none;background:#ffe1dc}
+.vs small{font-size:11px;font-weight:800;letter-spacing:.12em;color:#9aa39e}
+.vs h3{font-size:17px;font-weight:800;margin:2px 0}
+.vs p{font-size:13.5px;color:var(--soft)}
+.now h3{text-decoration:line-through;text-decoration-color:var(--red)}
+.aft{background:var(--g)!important;border-color:var(--g)!important;color:#fff}.aft .ic{background:var(--mint)}.aft small{color:var(--mint)}.aft p{color:#cfe5da}
+.obj{display:grid;gap:10px;margin-top:20px}
+.obj .card{padding:0;overflow:hidden}
+.obj .q{padding:13px 16px;font-weight:800;font-size:14.5px}
+.obj .a{padding:10px 16px;background:#e3efe8;color:var(--g2);font-size:13.5px;font-weight:700}
+.chs{display:grid;gap:12px;margin-top:22px}
+.ch{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start}
+.ch .n{width:48px;height:48px;border-radius:14px;background:var(--g);color:var(--y);font-weight:900;font-size:17px;display:grid;place-items:center}
+.ch.bonus .n{background:var(--y);color:var(--g)}
+.ch small{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--gold)}
+.ch h3{font-size:17px;font-weight:800;margin:2px 0 6px}
+.ch ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--soft)}
+.ch li b{color:var(--ink)}
+.pages{display:grid;gap:12px;margin-top:22px}
+.pg{background:#fff;border-radius:8px 18px 18px 8px;box-shadow:inset 6px 0 0 rgba(0,0,0,.06),0 14px 30px rgba(11,59,44,.1);padding:18px}
+.pg small{font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--g2)}
+.pg h3{font-size:16px;font-weight:800;margin:4px 0 6px}
+.pg p{font-size:14px;color:var(--soft)}
+.pg .hl{margin-top:10px;background:#ffe58a;color:var(--ink);font-weight:700;padding:8px 10px;border-radius:8px}
+.tst{display:grid;gap:12px;margin-top:22px}
+.cc{background:#efe7dd;border-radius:22px;padding:14px;display:grid;gap:6px}
+.cc .h{font-size:12px;font-weight:800;color:var(--soft)}
+.cc .m{max-width:92%}
+.tag{justify-self:start;background:var(--g);color:var(--mint);font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:999px}
+.qt p{font-size:14px}.qt b{display:block;margin-top:8px;font-size:13px;color:var(--g2)}.qt .s{color:var(--gold);letter-spacing:2px;font-size:13px}
+.fit{display:grid;gap:12px;margin-top:20px}
+.fit .card ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--soft)}
+.fit h3{font-size:16px;font-weight:800}
+.yes{border:2px solid #9fe0bf!important;background:#f1faf5!important}
+.no{border:2px solid #f3c6bd!important;background:#fdf5f3!important}
+.price{position:relative;background:var(--g);color:#fff;border-radius:28px;padding:26px 20px 22px;margin-top:26px}
+.flag{position:absolute;top:-13px;left:20px;background:var(--y);color:var(--g);font-size:11.5px;font-weight:900;padding:5px 12px;border-radius:999px;letter-spacing:.06em}
+.prow{display:flex;gap:14px;align-items:center}
+.book{width:92px;flex:none;transform:rotate(-6deg);border-radius:4px;box-shadow:0 14px 22px rgba(0,0,0,.4)}
+.price h3{font-size:19px;font-weight:900;line-height:1.2}
+.amt{display:flex;align-items:baseline;gap:8px;margin:16px 0 2px}
+.amt s{color:#9fbfb1;font-size:18px}.amt b{font-size:46px;font-weight:900;color:var(--y);line-height:1}.amt span{font-size:13px;color:#cfe5da}
+.price ul{list-style:none;margin:14px 0 18px;padding:0;display:grid;gap:8px}
+.price li{font-size:14px;display:flex;gap:9px}.price li:before{content:"✓";color:var(--mint);font-weight:900}
+.price .btn{background:var(--y);color:var(--g)!important}.price .btn i{background:var(--g);color:var(--y)}
+.alt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.alt .card{padding:14px}.alt small{font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--gold)}.alt b{display:block;font-size:14px;margin:3px 0}.alt span{font-size:19px;font-weight:900;color:var(--g)}
+.alt .wide{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px}
+.faq summary{font-weight:800;font-size:14.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--g2);font-size:20px;line-height:1}.faq details[open] summary:after{content:"−"}
+.faq p{font-size:14px;color:var(--soft);margin-top:8px}
+.close{background:var(--g);color:#fff;border-radius:32px 32px 0 0;padding:50px 0 34px}
+.close .gr{color:var(--y)}
+.op{border-radius:20px;padding:15px;margin-top:12px}
+.op small{font-size:11px;font-weight:800;letter-spacing:.12em}.op h3{font-size:17px;font-weight:900;margin:2px 0 4px}.op p{font-size:13.5px}
+.o1{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#cfe5da}.o1 h3{color:#fff;text-decoration:line-through;text-decoration-color:#ff9c8c}
+.o2{background:#fff;color:var(--ink)}.o2 small{color:var(--g2)}
+.close .btn{background:var(--y);color:var(--g)!important;margin-top:20px}.close .btn i{background:var(--g);color:var(--y)}
+.foot{text-align:center;font-size:11.5px;color:#9fbfb1;margin-top:22px}
+.pay{background:var(--g);color:#fff;text-align:center;padding:4px 18px 34px}
+.pay h2{font-size:24px;font-weight:900}.pay p{font-size:14px;color:#cfe5da;margin-top:6px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sticky small{display:block;font-size:11.5px;color:var(--soft)}.sticky b{font-size:21px;font-weight:900;color:var(--g)}.sticky s{font-size:12px;color:#9aa39e;margin-left:4px}
+.sticky a{text-decoration:none;background:var(--y);color:var(--g)!important;font-weight:900;padding:12px 18px;border-radius:999px;font-size:14.5px;white-space:nowrap}
+@media (min-width:821px){.sticky{display:none}body{padding-bottom:0}}
+.waf{text-decoration:none;position:fixed;right:14px;bottom:92px;z-index:31;display:flex;align-items:center;gap:8px;background:#25d366;color:#fff!important;font-weight:800;font-size:13.5px;padding:10px 14px 10px 10px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.waf svg{width:24px;height:24px}
+.ask{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;font-size:14px;font-weight:700;color:var(--g)!important;background:#fff;border:1.5px solid #25d366;border-radius:999px;padding:12px}
+.ask svg{width:20px;height:20px}
+@media (min-width:821px){.waf{bottom:20px}}
+
+.sit{display:grid;gap:10px;margin-top:20px}
+.sit .card{display:flex;gap:12px;align-items:flex-start;padding:15px 16px}
+.sit .ic{background:#ffe1dc}
+.sit b{display:block;font-size:15.5px;line-height:1.3}
+.sit span.p{display:block;font-size:13px;color:var(--soft);margin-top:3px}
+.root{margin-top:16px;background:var(--g);color:#fff;border-radius:20px;padding:16px 18px;font-weight:700;font-size:15px;text-align:center}
+.root em{font-style:normal;color:var(--y)}
+.calc{background:#fff;border:2px solid var(--g);border-radius:24px;padding:20px 18px;margin-top:20px}
+.calc label{display:block;font-size:13px;font-weight:800;color:var(--g2);margin-top:12px}
+.calc label:first-child{margin-top:0}
+.calc input{width:100%;margin-top:5px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;font:700 17px Poppins,sans-serif;color:var(--ink);background:var(--bg)}
+.calc small{display:block;font-size:11.5px;color:#838d87;margin-top:3px}
+.out{margin-top:18px;display:grid;gap:10px}
+.out div{border-radius:16px;padding:13px 15px;font-size:14px;background:var(--cream)}
+.out b{font-size:22px;font-weight:900;display:block;line-height:1.2}
+.out .bad{background:#fde9e5}.out .bad b{color:var(--red)}
+.out .good{background:#e3f6ea}.out .good b{color:var(--ok)}
+.out .hl{background:var(--g);color:#fff}.out .hl b{color:var(--y)}
+.free{background:#fff;border:2px dashed var(--g2);border-radius:22px;padding:18px;margin-top:20px}
+.free .m{max-width:100%;font-size:14px;margin-top:10px}
+.free ol{margin:12px 0 0;padding-left:20px;font-size:14px;color:var(--soft);display:grid;gap:4px}
+.pk{display:grid;gap:12px;margin-top:22px}
+.pk .card{position:relative;padding:18px}
+.pk .card.best{background:var(--g);border-color:var(--g);color:#fff}
+.pk small{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--gold)}
+.pk h3{font-size:18px;font-weight:900;margin:3px 0}
+.pk p{font-size:13.5px;color:var(--soft)}
+.pk .best p{color:#cfe5da}
+.pk .amt{margin:10px 0 12px}
+.pk .best .flag{left:auto;right:16px}
+.pk .card:not(.best) .amt b{color:var(--g)}
+.pk .btn{padding:12px 12px 12px 18px;font-size:15px}
+.pk .card:not(.best) .btn{background:#fff;color:var(--g)!important;border:2px solid var(--g);box-shadow:none}
+.mini-isi{margin-top:16px;display:grid;gap:8px}
+.mini-isi div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 14px;font-size:13.5px}
+.mini-isi b{color:var(--g2)}
+</style>
+</head>
+<body>
+<div class="sd">
+<header class="top"><div class="w"><span class="logo"><img src="https://platform-bcl.bsb-cdn.com/media/2026/11/inline-image-RdIhgfwh-6af6f418a2de2.png" alt="SirDharma" width="301" height="74"></span><a class="mini" href="#harga">Pilih pakej</a></div></header>
+
+<section class="sec grid-bg" style="padding-top:28px"><div class="w">
+<span class="eb">📘 Untuk owner yang tanggung tim</span>
+<h1 class="h1">Iklan jalan. Enquiry masuk. Tim follow up. <span class="gr">Tapi duit tak masuk?</span></h1>
+<p class="lead">Kalau Disember ni bulan penentuan, mula dengan benda paling cepat: <b style="color:var(--ink)">ayat closing tim</b>. Skrip WhatsApp siap guna, tim boleh copy-paste esok pagi.</p>
+<div style="margin-top:22px"><a class="btn" href="#harga"><span>Pilih pakej · <b>dari RM37</b></span><i>→</i></a><a class="ghost" href="#kira">Kira dulu: berapa closing awak perlukan</a></div>
+<p class="fine">*Bahan latihan kemahiran sales. Hasil berbeza ikut usaha, produk dan offer. Bukan jaminan pendapatan.</p>
+<div class="proof"><span class="star">★</span><span><b>10,000+ usahawan dah belajar</b>closing WhatsApp bersama Sir Dharma sejak 2019</span></div>
+</div></section>
+
+<section class="sec"><div class="w">
+<div class="c"><span class="eb">Kenal situasi ni?</span>
+<h2 class="h2">Ramai owner sampai ke tahap ni <span class="gr">bulan ni.</span></h2></div>
+<div class="sit">
+<div class="card"><span class="ic">📅</span><div><b>"7 haribulan gaji staf. Sales baru separuh."</b><span class="p">Tim dah buat kerja. Tapi yang bayar tak cukup.</span></div></div>
+<div class="card"><span class="ic">💸</span><div><b>"Bulan ni bayar gaji guna duit simpanan sendiri."</b><span class="p">Enquiry ada. Chat masuk tiap hari.</span></div></div>
+<div class="card"><span class="ic">🔥</span><div><b>"RM3,000 iklan. 214 tanya harga. 6 je bayar."</b><span class="p">208 orang lagi masih dalam WhatsApp.</span></div></div>
+<div class="card"><span class="ic">🤖</span><div><b>"Dah pasang AI. Chat dibalas 24 jam."</b><span class="p">Tapi duit tetap tak masuk.</span></div></div>
+</div>
+<div class="root">Puncanya selalu sama: <em>bukan tim, bukan iklan, tapi ayat</em> yang digunakan lepas customer tanya harga.</div>
+<p class="fine c">*Contoh situasi biasa owner.</p>
+</div></section>
+
+<section class="sec grid-bg" id="kira" style="background-color:var(--cream)"><div class="w">
+<div class="c"><span class="eb">Simulasi · 1 minit</span>
+<h2 class="h2">Berapa closing lagi <span class="gr">awak perlukan bulan ni?</span></h2>
+<p class="lead">Masukkan nombor bisnes awak. Kiraan berlaku dalam telefon awak sahaja, tiada data dihantar.</p></div>
+<div class="calc">
+<label>Kos bulanan (gaji + sewa + iklan + lain-lain)<input id="kos" type="number" inputmode="numeric" value="15000"><small>RM sebulan</small></label>
+<label>Harga purata satu jualan<input id="harga" type="number" inputmode="numeric" value="1500"><small>RM</small></label>
+<label>Enquiry sebulan<input id="enq" type="number" inputmode="numeric" value="200"><small>orang yang tanya / chat</small></label>
+<label>Closing sebulan sekarang<input id="cls" type="number" inputmode="numeric" value="6"><small>yang betul-betul bayar</small></label>
+<div class="out" id="out"></div>
+</div>
+<p class="fine c">*Kiraan anggaran untung kasar (sebelum kos barang/servis). Bukan jaminan pendapatan.</p>
+<div style="margin-top:18px"><a class="btn" href="#harga"><span>Betulkan ayat closing · <b>dari RM37</b></span><i>→</i></a></div>
+</div></section>
+
+<section class="sec"><div class="w">
+<div class="c"><span class="eb">Buat malam ni · percuma</span>
+<h2 class="h2">Duit paling cepat bulan ni <span class="gr">ada dalam chat lama.</span></h2></div>
+<div class="free">
+<b style="font-size:15px">Hantar mesej ni kepada prospek yang pernah tanya harga, kemudian senyap:</b>
+<div class="m out">Salam puan, minggu lepas puan ada tanya pasal pakej kami. Saya nak pastikan puan dapat jawapan yang puan perlukan. Boleh saya tahu, apa yang buat puan masih fikir?</div>
+<ol><li>Pilih 20 chat yang senyap lebih 3 hari.</li><li>Tukar "puan" dan "pakej" ikut customer awak.</li><li>Jawapan dia tunjuk apa yang menghalang: harga, masa, atau kepercayaan.</li></ol>
+<p class="fine">Skrip untuk setiap jawapan (harga, "nanti saya fikir", bluetick) ada dalam ebook.</p>
+</div>
+</div></section>
+
+<section class="sec grid-bg" style="background-color:var(--cream)"><div class="w">
+<div class="c"><span class="eb">⭐ Apa kata mereka</span>
+<h2 class="h2">Bukan teori. <span class="gr">Ini mesej sebenar.</span></h2></div>
+<div class="tst">
+<div class="card qt"><span class="s">★★★★★</span><p>"Sesuai untuk syarikat yang ada team sales. Mereka ada guideline untuk dirujuk. SirDharma sediakan sekali flow dan SOP, apa nak buat jika kena reject dan bluetick."</p><b>Pn Siti Aisah · Zafesha Simply</b></div>
+<div class="cc"><div class="h">Team Starfighter · WhatsApp</div><div class="m in">Salam Sir. Alhamdulillah. Good news today for us in Starfighter!!! We have closed today. 3 cases booked, worth RM800,000 🙏🙏🙏</div><div class="m out">Alhamdulillah. Ada dari sesi call kemaren tak?</div><div class="m in">2 dari call kelmarin</div><span class="tag">3 kes · RM800,000</span></div>
+<div class="card qt"><span class="s">★★★★★</span><p>"7 tahun closing memang terbukti method ini berkesan. Overall 10/10. Praktikal + simple."</p><b>Tn Haqimi Hassan · The Captain</b></div>
+</div>
+<p class="fine c">Dipetik dari screenshot asal. Hasil berbeza ikut produk, offer dan usaha.</p>
+</div></section>
+
+<section class="sec" id="harga"><div class="w">
+<div class="c"><span class="eb">Pilih pakej</span>
+<h2 class="h2">Satu closing tambahan <span class="gr">dah tutup kos ni.</span></h2>
+<p class="lead">Di borang bawah, tekan <b style="color:var(--ink)">+</b> pada SATU pakej pilihan awak.</p></div>
+<div class="pk">
+<div class="card best"><span class="flag">PALING BERBALOI · UNTUK SATU TIM</span><small style="color:var(--mint)">PAKEJ SEMUA</small><h3>Semua 15 ebook Sir Dharma</h3><p>Ebook 2026, Template Skrip Closing, Handle Rejection, Follow Up Hari 1–35, Learning Lab 1–3, 8 framework industri.</p><div class="amt"><s>RM361</s><b>RM99</b><span>sekali bayar</span></div><a class="btn" href="#bayar" style="background:var(--y);color:var(--g)!important">Ambil Pakej Semua · RM99<i style="background:var(--g);color:var(--y)">→</i></a></div>
+<div class="card"><small>PAKEJ TOOLKIT</small><h3>Ebook 2026 + Follow Up + Rejection + 8 Framework</h3><p>Untuk tim yang paling banyak hilang prospek lepas follow up.</p><div class="amt"><s>RM225</s><b>RM67</b><span>sekali bayar</span></div><a class="btn" href="#bayar">Ambil Toolkit · RM67<i>→</i></a></div>
+<div class="card"><small>PAKEJ ASAS</small><h3>Ebook 2026: Wassap Masih Relevan?</h3><p>105 muka surat: target, susun tim, skrip WhatsApp, Formula KMP.</p><div class="amt"><s>RM67</s><b>RM37</b><span>sekali bayar</span></div><a class="btn" href="#bayar">Ambil Asas · RM37<i>→</i></a></div>
+</div>
+<p class="fine c">Bayar FPX · Link ebook terus ke emel · Bonus Group WhatsApp Pembeli bersama Sir</p>
+<a class="ask" href="https://wa.me/60147711169?text=Salam%20Sir%20Dharma%2C%20saya%20nak%20tanya%20pasal%20Ebook%202026" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>Ada soalan? WhatsApp Sir</a>
+<p class="c" style="font-size:12px;font-weight:800;letter-spacing:.13em;color:#9aa39e;margin-top:26px">ISI EBOOK 2026 · RINGKAS</p>
+<div class="mini-isi">
+<div><b>01 Nak Target Berapa?</b> Formula 1-4-6-10: RM1,000 sehari = 110 leads</div>
+<div><b>02 Perlu Tim Macam Mana?</b> Tim "Berharap" vs "Mengira", chatbot vs staf</div>
+<div><b>03 Skrip Wassap 2026</b> Greeting, fact finding, seni letak harga, close</div>
+<div><b>04 Dah Buat Semua, Tak Beli Jugak?</b> Formula KMP + checklist</div>
+<div><b>★ Bonus: Mula Dari Mana?</b> Test market sebelum bakar duit iklan</div>
+</div>
+</div></section>
+
+<section class="sec"><div class="w">
+<h2 class="h2 c">Jujur: ebook ni untuk siapa?</h2>
+<div class="fit">
+<div class="card yes"><h3>✅ Sesuai kalau awak</h3><ul><li>Owner yang tanggung tim, dan perlukan closing bulan ni</li><li>Dah ada enquiry, tapi ramai senyap lepas tanya harga</li><li>Guna staf atau chatbot untuk jawab WhatsApp</li></ul></div>
+<div class="card no"><h3>❌ Kurang sesuai kalau awak</h3><ul><li>Tiada enquiry langsung (ebook ni tukar enquiry jadi bayaran, bukan cari lead)</li><li>Jual sepenuhnya di marketplace tanpa chat</li><li>Cari cara cepat kaya tanpa buat aktiviti harian</li></ul></div>
+</div>
+</div></section>
+
+<section class="sec faq"><div class="w">
+<h2 class="h2 c">Soalan biasa</h2>
+<details><summary>Saya dah guna chatbot AI. Masih perlu?</summary><p>Ya. Chatbot cuma ulang ayat yang awak bagi. Masukkan skrip harga, "nanti saya fikir" dan follow up dari ebook ke dalam chatbot awak.</p></details>
+<details><summary>Tim saya baru, belum ada pengalaman.</summary><p>Skrip siap guna. Staf baru boleh copy dan ubah sikit pada hari yang sama.</p></details>
+<details><summary>Bila saya dapat ebook?</summary><p>Sejurus selepas bayaran berjaya. Link ebook dihantar ke emel, dan awak dapat link Group WhatsApp Pembeli.</p></details>
+<details><summary>Ebook ni jamin jualan naik?</summary><p>Tidak. Ini bahan latihan kemahiran sales. Hasil bergantung pada usaha, produk, offer dan kualiti enquiry awak.</p></details>
+</div></section>
+
+<section class="close"><div class="w">
+<h2 class="h2 c">Disember belum habis. <span class="gr">Ayat boleh tukar malam ni.</span></h2>
+<div class="op o1"><small>PILIHAN 1</small><h3>Tunggu bulan depan</h3><p>Tim terus bagi harga, follow up sekali, lepas tu lupa. Enquiry yang awak bayar beli dengan orang lain.</p></div>
+<div class="op o2"><small>PILIHAN 2</small><h3>Bagi tim skrip esok pagi</h3><p>Skrip WhatsApp untuk harga, "nanti saya fikir" dan follow up. Satu set untuk seluruh tim.</p></div>
+<a class="btn" href="#harga">Pilih pakej · dari RM37<i>→</i></a>
+<p class="foot">Sir Dharma Sales System · Sweet Cactus Enterprise (002760123-T) · WhatsApp 014-771 1169</p>
+</div></section>
+<div id="bayar" class="pay"><h2>Borang bayaran ↓</h2><p>Tekan + pada SATU pakej, isi maklumat dan bayar. Link ebook terus ke emel awak.</p></div>
+</div>
+<a class="waf" href="https://wa.me/60147711169?text=Salam%20Sir%20Dharma%2C%20saya%20nak%20tanya%20pasal%20Ebook%202026" target="_blank" rel="noopener" aria-label="WhatsApp Sir Dharma"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>Tanya Sir</a>
+<div class="sticky"><div><small>Satu set untuk seluruh tim</small><b>RM99</b><s>RM361</s></div><a href="#harga">Pilih pakej</a></div>
+<script>
+(function(){
+ var f=function(n){return 'RM'+Math.round(n).toLocaleString('en-MY')};
+ function run(){
+  var kos=+document.getElementById('kos').value||0, h=+document.getElementById('harga').value||0,
+      e=+document.getElementById('enq').value||0, c=+document.getElementById('cls').value||0, o=document.getElementById('out');
+  if(!h||!e){o.innerHTML='';return}
+  var be=Math.ceil(kos/h), gap=be-c, rate=c/e*100, need=be/e*100, plus=Math.round(e*0.02);
+  var d=new Date(), last=new Date(d.getFullYear(),d.getMonth()+1,0).getDate(), left=Math.max(1,last-d.getDate()+1);
+  var s='<div><b>'+be+' closing</b>sebulan untuk tutup kos '+f(kos)+'</div>';
+  s+= gap>0 ? '<div class="bad"><b>Kurang '+gap+' closing</b>bulan ni awak rugi kira-kira '+f(gap*h)+'. Baki '+left+' hari bulan ni: '+(gap>=left?('perlu '+(gap/left).toFixed(1)+' closing tambahan sehari'):('perlu 1 closing tambahan setiap '+Math.floor(left/gap)+' hari'))+'.</div>'
+            : '<div class="good"><b>Untung '+f((c-be)*h)+'</b>awak dah lepas titik break even. Setiap closing tambahan = '+f(h)+'.</div>';
+  s+='<div><b>'+rate.toFixed(1)+'% → '+need.toFixed(1)+'%</b>kadar closing sekarang, berbanding yang perlu untuk break even</div>';
+  s+='<div class="hl"><b>+'+f(plus*h)+' sebulan</b>kalau 2 lagi daripada setiap 100 enquiry jadi bayar ('+plus+' closing tambahan). Enquiry sama. Cuma ayat berubah.</div>';
+  o.innerHTML=s;
+ }
+ ['kos','harga','enq','cls'].forEach(function(i){document.getElementById(i).addEventListener('input',run)}); run();
+})();
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zmt7kvsa41");
+</script>
+</body>
+</html>
