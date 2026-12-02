@@ -127,71 +127,94 @@ body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Poppins,s
 .ask{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;font-size:14px;font-weight:700;color:var(--g)!important;background:#fff;border:1.5px solid #25d366;border-radius:999px;padding:12px}
 .ask svg{width:20px;height:20px}
 @media (min-width:821px){.waf{bottom:20px}}
+
+.sit{display:grid;gap:10px;margin-top:20px}
+.sit .card{display:flex;gap:12px;align-items:flex-start;padding:15px 16px}
+.sit .ic{background:#ffe1dc}
+.sit b{display:block;font-size:15.5px;line-height:1.3}
+.sit span.p{display:block;font-size:13px;color:var(--soft);margin-top:3px}
+.root{margin-top:16px;background:var(--g);color:#fff;border-radius:20px;padding:16px 18px;font-weight:700;font-size:15px;text-align:center}
+.root em{font-style:normal;color:var(--y)}
+.calc{background:#fff;border:2px solid var(--g);border-radius:24px;padding:20px 18px;margin-top:20px}
+.calc label{display:block;font-size:13px;font-weight:800;color:var(--g2);margin-top:12px}
+.calc label:first-child{margin-top:0}
+.calc input{width:100%;margin-top:5px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;font:700 17px Poppins,sans-serif;color:var(--ink);background:var(--bg)}
+.calc small{display:block;font-size:11.5px;color:#838d87;margin-top:3px}
+.out{margin-top:18px;display:grid;gap:10px}
+.out div{border-radius:16px;padding:13px 15px;font-size:14px;background:var(--cream)}
+.out b{font-size:22px;font-weight:900;display:block;line-height:1.2}
+.out .bad{background:#fde9e5}.out .bad b{color:var(--red)}
+.out .good{background:#e3f6ea}.out .good b{color:var(--ok)}
+.out .hl{background:var(--g);color:#fff}.out .hl b{color:var(--y)}
+.free{background:#fff;border:2px dashed var(--g2);border-radius:22px;padding:18px;margin-top:20px}
+.free .m{max-width:100%;font-size:14px;margin-top:10px}
+.free ol{margin:12px 0 0;padding-left:20px;font-size:14px;color:var(--soft);display:grid;gap:4px}
+.pk{display:grid;gap:12px;margin-top:22px}
+.pk .card{position:relative;padding:18px}
+.pk .card.best{background:var(--g);border-color:var(--g);color:#fff}
+.pk small{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--gold)}
+.pk h3{font-size:18px;font-weight:900;margin:3px 0}
+.pk p{font-size:13.5px;color:var(--soft)}
+.pk .best p{color:#cfe5da}
+.pk .amt{margin:10px 0 12px}
+.pk .best .flag{left:auto;right:16px}
+.pk .card:not(.best) .amt b{color:var(--g)}
+.pk .btn{padding:12px 12px 12px 18px;font-size:15px}
+.pk .card:not(.best) .btn{background:#fff;color:var(--g)!important;border:2px solid var(--g);box-shadow:none}
+.mini-isi{margin-top:16px;display:grid;gap:8px}
+.mini-isi div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 14px;font-size:13.5px}
+.mini-isi b{color:var(--g2)}
 </style>
 </head>
 <body>
 <div class="sd">
-<header class="top"><div class="w"><span class="logo"><img src="https://platform-bcl.bsb-cdn.com/media/2026/11/inline-image-RdIhgfwh-6af6f418a2de2.png" alt="SirDharma" width="301" height="74"></span><a class="mini" href="#bayar">Dapatkan ebook</a></div></header>
+<header class="top"><div class="w"><span class="logo"><img src="https://platform-bcl.bsb-cdn.com/media/2026/11/inline-image-RdIhgfwh-6af6f418a2de2.png" alt="SirDharma" width="301" height="74"></span><a class="mini" href="#harga">Bundle RM99</a></div></header>
 
 <section class="sec grid-bg" style="padding-top:28px"><div class="w">
-<span class="eb">📘 Ebook 2026 · untuk owner &amp; team sales</span>
-<h1 class="h1">Team masih tak closed di Wassap? <span class="gr">Skrip &amp; formula dah siap.</span></h1>
-<p class="lead">Leads masuk, iklan jalan, tapi team terus bagi harga, follow up sekali, lepas tu senyap. Ebook ni bagi team anda skrip WhatsApp dan sasaran harian, terus guna esok.</p>
-<div style="margin-top:22px"><a class="btn" href="#bayar"><span>Beli Sekarang · <b>dari RM37</b></span><i>→</i></a><a class="ghost" href="#isi">Tengok isi ebook</a></div>
-<p class="fine">*Bahan latihan kemahiran sales. Hasil berbeza ikut usaha, produk dan offer. Bukan jaminan pendapatan.</p>
+<span class="eb">📘 Untuk owner yang tanggung tim</span>
+<h1 class="h1">214 orang tanya harga bulan ni. <span style="color:var(--red)">6 je bayar.</span></h1>
+<p class="lead"><b style="color:var(--ink)">208 lagi masih dalam WhatsApp awak.</b> Disember tinggal <b class="hari" style="color:var(--red)">29 hari</b>. Hidupkan semula chat tu sebelum mereka beli dengan orang lain.</p>
+<div style="margin-top:22px"><a class="btn" href="#harga"><span>Bundle Ebook RM99 · <b>terus guna untuk upgrade team sales</b></span><i>→</i></a><a class="ghost" href="#kira">Kira berapa duit awak tertinggal dalam WhatsApp</a></div>
+<p class="fine">*Contoh senario. Bahan latihan kemahiran sales, bukan jaminan pendapatan.</p>
 <div class="proof"><span class="star">★</span><span><b>10,000+ usahawan dah belajar</b>closing WhatsApp bersama Sir Dharma sejak 2019</span></div>
-
-<div class="stage">
-<div class="phone"><div class="scr">
-<div class="wa"><i>NR</i><div><b>Puan Nora</b><small>dalam talian</small></div></div>
-<div class="chat">
-<div class="m in">Salam, pakej umrah Mac berapa?</div>
-<div class="m out">Wsalam Puan Nora 😊 Boleh saya tahu, siapa yang akan pergi?</div>
-<div class="m in">Saya dengan mak ayah</div>
-<div class="m out">Saya cadangkan Pakej B, hotel dekat Masjid &amp; ada kerusi roda.</div>
-<div class="m in">Okay, macam mana nak bayar deposit?</div>
-</div></div></div>
-<div class="fl" style="left:-4px;top:-30px;width:150px">🤔 "Team saya baru. Tak tahu nak balas apa."</div>
-<div class="fl" style="right:-4px;bottom:96px;width:150px"><div class="t">📘 Skrip Sir</div><div class="ck">Tanya dulu</div><div class="ck">Cadang 1 pakej</div><div class="ck">Terus ke bayar</div></div>
-<div class="fl toast" style="left:-4px;bottom:0;width:200px"><span class="o">✓</span><span><b>Prospek tanya cara bayar</b><small>Tanpa owner masuk campur</small></span></div>
-</div>
 </div></section>
 
 <section class="sec"><div class="w">
-<div class="c"><span class="eb">Kenapa team tak closing</span>
-<h2 class="h2">Bukan team anda malas. <span class="gr">Mereka tak ada skrip, dan tak ada nombor.</span></h2>
-<p class="lead">Lead tanya harga, team terus hantar senarai harga. Prospek bluetick. Dua kali follow up, lead dilupakan, dan duit iklan terbakar.</p></div>
-<div class="vs">
-<div class="card now"><span class="ic">😩</span><div><small>SEKARANG</small><h3>Anda yang closing sendiri</h3><p>Team layan lead, tapi bila prospek nak bayar, semua pandang anda.</p></div></div>
-<div class="card aft"><span class="ic">✅</span><div><small>LEPAS GUNA EBOOK</small><h3>Team closing, anda pantau angka</h3><p>Setiap staf tahu berapa lead perlu dilayan hari ni, dan ayat apa nak guna di setiap tahap.</p></div></div>
+<div class="c"><span class="eb">Kenal situasi ni?</span>
+<h2 class="h2">Ramai owner sampai ke tahap ni <span class="gr">bulan ni.</span></h2></div>
+<div class="sit">
+<div class="card"><span class="ic">📅</span><div><b>"7 haribulan gaji staf. Sales baru separuh."</b><span class="p">Tim dah buat kerja. Tapi yang bayar tak cukup.</span></div></div>
+<div class="card"><span class="ic">💸</span><div><b>"Bulan ni bayar gaji guna duit simpanan sendiri."</b><span class="p">Enquiry ada. Chat masuk tiap hari.</span></div></div>
+<div class="card"><span class="ic">😟</span><div><b>"Staf tanya: Boss, tahun depan kita masih ada kerja tak?"</b><span class="p">Dan awak belum ada jawapan.</span></div></div>
+<div class="card"><span class="ic">🤖</span><div><b>"Dah pasang AI. Chat dibalas 24 jam."</b><span class="p">Tapi duit tetap tak masuk.</span></div></div>
 </div>
-<p class="c" style="font-size:12px;font-weight:800;letter-spacing:.13em;color:#9aa39e;margin-top:26px">YANG SELALU BUAT OWNER TANGGUH</p>
-<div class="obj">
-<div class="card"><div class="q">🤔 "Team saya baru, belum ada pengalaman"</div><div class="a">→ Skrip siap guna. Staf baru boleh copy dan adjust hari yang sama.</div></div>
-<div class="card"><div class="q">🤔 "Bisnes saya lain, skrip umum tak jalan"</div><div class="a">→ Contoh skrip untuk produk &amp; servis: travel, hartanah, takaful, klinik, catering dan lain-lain.</div></div>
-<div class="card"><div class="q">🤔 "Saya tak ada masa nak train team"</div><div class="a">→ Bagi ebook kepada team. Setiap bab ada langkah yang terus boleh buat.</div></div>
-</div>
+<div class="root">Puncanya selalu sama: <em>bukan tim, bukan iklan, tapi ayat</em> yang digunakan lepas customer tanya harga.</div>
+<p class="fine c">*Contoh situasi biasa owner.</p>
 </div></section>
 
-<section class="sec grid-bg" id="isi" style="background-color:var(--cream)"><div class="w">
-<div class="c"><span class="eb">Isi ebook · 105 muka surat</span>
-<h2 class="h2">4 bab + 1 bonus, <span class="gr">dari target sampai closing</span></h2></div>
-<div class="chs">
-<div class="card ch"><span class="n">01</span><div><small>M/S 5–15 · UNTUK FOUNDER</small><h3>Nak Target Berapa?</h3><ul><li><b>Formula 1-4-6-10:</b> RM1,000 sehari = 110 leads</li><li>Beza Lead, Prospek, Potential &amp; Customer</li><li>Kira ratio closing anda sendiri</li></ul></div></div>
-<div class="card ch"><span class="n">02</span><div><small>M/S 16–29 · UNTUK FOUNDER &amp; HR</small><h3>Perlu Team Yang Macam Mana?</h3><ul><li><b>Colored Brain:</b> susun team ikut warna otak</li><li>Team "Berharap" vs team "Mengira"</li><li>Chatbot vs staf, dan cara elak banned</li></ul></div></div>
-<div class="card ch"><span class="n">03</span><div><small>M/S 30–70 · UNTUK SALESPERSON</small><h3>Skrip Wassap 2026</h3><ul><li>Greeting 6 saat yang tak "invisible"</li><li>Fact finding &amp; bila prospek "nak harga je"</li><li><b>Seni letak harga</b> + Fast Action Bonus</li></ul></div></div>
-<div class="card ch"><span class="n">04</span><div><small>M/S 72–81 · UNTUK SEMUA</small><h3>Dah Buat Semua, Tak Beli Jugak?</h3><ul><li><b>Formula KMP:</b> Kenal, Mahu, Mampu</li><li>Checklist KMP yang terus boleh guna</li></ul></div></div>
-<div class="card ch bonus"><span class="n">★</span><div><small>M/S 83–98 · BAB BONUS</small><h3>Mula Dari Mana?</h3><ul><li>Test market sebelum bakar duit ads</li><li>The 10-Minute Rule</li></ul></div></div>
+<section class="sec grid-bg" id="kira" style="background-color:var(--cream)"><div class="w">
+<div class="c"><span class="eb">Simulasi · 1 minit</span>
+<h2 class="h2">Berapa closing lagi <span class="gr">awak perlukan bulan ni?</span></h2>
+<p class="lead">Masukkan nombor bisnes awak. Kiraan berlaku dalam telefon awak sahaja, tiada data dihantar.</p></div>
+<div class="calc">
+<label>Kos bulanan (gaji + sewa + iklan + lain-lain)<input id="kos" type="number" inputmode="numeric" value="15000"><small>RM sebulan</small></label>
+<label>Harga purata satu jualan<input id="harga" type="number" inputmode="numeric" value="1500"><small>RM</small></label>
+<label>Enquiry sebulan<input id="enq" type="number" inputmode="numeric" value="200"><small>orang yang tanya / chat</small></label>
+<label>Closing sebulan sekarang<input id="cls" type="number" inputmode="numeric" value="6"><small>yang betul-betul bayar</small></label>
+<div class="out" id="out"></div>
 </div>
+<p class="fine c">*Kiraan anggaran untung kasar (sebelum kos barang/servis). Bukan jaminan pendapatan.</p>
+<div style="margin-top:18px"><a class="btn" href="#harga"><span>Bundle Ebook RM99 · <b>terus guna untuk upgrade team sales</b></span><i>→</i></a></div>
 </div></section>
 
 <section class="sec"><div class="w">
-<div class="c"><span class="eb">Petikan sebenar</span>
-<h2 class="h2">Ni gaya penulisan <span class="gr">Sir dalam ebook</span></h2></div>
-<div class="pages">
-<div class="pg"><small>MUKA SURAT 35</small><h3>"Prospek nak harga je"</h3><p>Itu assumption kita, bukan kehendak dia. Dia tanya harga sebab dia tak tahu soalan apa lagi yang perlu ditanya.</p><p class="hl">Tugas kita adalah guide dia ke conversation yang lebih bermakna.</p></div>
-<div class="pg"><small>MUKA SURAT 67</small><h3>Fast Action Bonus</h3><p>"Okay sis, nanti saya tanya husband dulu ya." Atau lebih sakit lagi, sekadar bluetick?</p><p class="hl">Musuh utama kita bukannya pesaing, tapi PENANGGUHAN.</p></div>
-<div class="pg"><small>MUKA SURAT 21</small><h3>Team "Berharap" vs "Mengira"</h3><p>"Saya perlukan 10 leads untuk 1 closing." Tak closing, buka buku: dah cukup ke 10 leads tadi?</p><p class="hl">Business tak pernah menipu. Yang menipu adalah perasaan kita bila tak tengok data.</p></div>
+<div class="c"><span class="eb">Buat malam ni · percuma</span>
+<h2 class="h2">Duit paling cepat bulan ni <span class="gr">ada dalam chat lama.</span></h2></div>
+<div class="free">
+<b style="font-size:15px">Hantar mesej ni kepada prospek yang pernah tanya harga, kemudian senyap:</b>
+<div class="m out">Salam puan, minggu lepas puan ada tanya pasal pakej kami. Saya nak pastikan puan dapat jawapan yang puan perlukan. Boleh saya tahu, apa yang buat puan masih fikir?</div>
+<ol><li>Pilih 20 chat yang senyap lebih 3 hari.</li><li>Tukar "puan" dan "pakej" ikut customer awak.</li><li>Jawapan dia tunjuk apa yang menghalang: harga, masa, atau kepercayaan.</li></ol>
+<p class="fine">Skrip untuk setiap jawapan (harga, "nanti saya fikir", bluetick) ada dalam ebook.</p>
 </div>
 </div></section>
 
@@ -199,60 +222,82 @@ body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Poppins,s
 <div class="c"><span class="eb">⭐ Apa kata mereka</span>
 <h2 class="h2">Bukan teori. <span class="gr">Ini mesej sebenar.</span></h2></div>
 <div class="tst">
-<div class="cc"><div class="h">Team Starfighter · WhatsApp</div><div class="m in">Salam Sir. Alhamdulillah. Good news today for us in Starfighter!!! We have closed today. 3 cases booked, worth RM800,000 🙏🙏🙏</div><div class="m out">Alhamdulillah. Ada dari sesi call kemaren tak?</div><div class="m in">2 dari call kelmarin</div><span class="tag">3 kes · RM800,000</span></div>
 <div class="card qt"><span class="s">★★★★★</span><p>"Sesuai untuk syarikat yang ada team sales. Mereka ada guideline untuk dirujuk. SirDharma sediakan sekali flow dan SOP, apa nak buat jika kena reject dan bluetick."</p><b>Pn Siti Aisah · Zafesha Simply</b></div>
+<div class="cc"><div class="h">Team Starfighter · WhatsApp</div><div class="m in">Salam Sir. Alhamdulillah. Good news today for us in Starfighter!!! We have closed today. 3 cases booked, worth RM800,000 🙏🙏🙏</div><div class="m out">Alhamdulillah. Ada dari sesi call kemaren tak?</div><div class="m in">2 dari call kelmarin</div><span class="tag">3 kes · RM800,000</span></div>
 <div class="card qt"><span class="s">★★★★★</span><p>"7 tahun closing memang terbukti method ini berkesan. Overall 10/10. Praktikal + simple."</p><b>Tn Haqimi Hassan · The Captain</b></div>
 </div>
 <p class="fine c">Dipetik dari screenshot asal. Hasil berbeza ikut produk, offer dan usaha.</p>
 </div></section>
 
+<section class="sec" id="harga"><div class="w">
+<div class="c"><span class="eb">Bundle Ebook · satu set untuk satu tim</span>
+<h2 class="h2">Satu closing tambahan <span class="gr">dah tutup kos ni.</span></h2></div>
+<div class="pk">
+<div class="card best"><span class="flag">TERUS GUNA UNTUK UPGRADE TEAM SALES</span><small style="color:var(--mint)">BUNDLE EBOOK SIR DHARMA</small><h3>Semua 15 ebook, satu set untuk seluruh tim</h3>
+<ul style="list-style:none;margin:12px 0 4px;padding:0;display:grid;gap:7px;font-size:14px">
+<li>✓ <b>Ebook 2026: Wassap Masih Relevan?</b> (105 m/s): target, susun tim, skrip WhatsApp, Formula KMP</li>
+<li>✓ <b>Template Skrip Closing 3.0</b>: ayat siap guna dari salam sampai bayar</li>
+<li>✓ <b>10 Framework Handle Rejection</b>: harga, "nanti saya fikir", bluetick</li>
+<li>✓ <b>Framework Follow Up</b>: jadual Hari 1–35 + contoh ayat</li>
+<li>✓ <b>Learning Lab Vol 1, 2 &amp; 3</b></li>
+<li>✓ <b>8 Framework Closing industri</b>: Hartanah, Takaful, Kesihatan, Coway, Travel, Recruitment, Turun Berat, Gadget</li>
+<li>✓ Bonus: Group WhatsApp Pembeli bersama Sir</li>
+</ul>
+<div class="amt"><s>RM361</s><b>RM99</b><span>sekali bayar</span></div>
+<a class="btn" href="#bayar" style="background:var(--y);color:var(--g)!important"><span>Ambil Bundle Ebook · RM99</span><i style="background:var(--g);color:var(--y)">→</i></a></div>
+</div>
+<p class="fine c">Bayar FPX · Link semua ebook terus ke emel lepas bayar</p>
+<p class="c" style="font-size:13px;color:var(--soft);margin-top:10px">Nak mula kecil dulu? <b style="color:var(--ink)">Pakej Asas RM37</b> dan <b style="color:var(--ink)">Toolkit RM67</b> juga ada dalam borang.</p>
+<a class="ask" href="https://wa.me/60147711169?text=Salam%20Sir%20Dharma%2C%20saya%20nak%20tanya%20pasal%20Bundle%20Ebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>Ada soalan? WhatsApp Sir</a>
+</div></section>
+
 <section class="sec"><div class="w">
 <h2 class="h2 c">Jujur: ebook ni untuk siapa?</h2>
 <div class="fit">
-<div class="card yes"><h3>✅ Sesuai kalau anda</h3><ul><li>Founder atau leader yang ada team closing di WhatsApp</li><li>Salesperson yang selalu kena bluetick atau "nak fikir dulu"</li><li>Jual servis atau produk yang perlukan kepercayaan</li></ul></div>
-<div class="card no"><h3>❌ Kurang sesuai kalau anda</h3><ul><li>Jual sepenuhnya di marketplace tanpa chat</li><li>Cari cara cepat kaya tanpa buat aktiviti harian</li></ul></div>
-</div>
-</div></section>
-
-<section class="sec grid-bg" id="harga" style="background-color:var(--cream)"><div class="w">
-<div class="c"><span class="eb">Pilih cara mula</span>
-<h2 class="h2">Mula hari ni, <span class="gr">RM37 je.</span></h2></div>
-<div class="price"><span class="flag">PALING RAMAI PILIH</span>
-<div class="prow"><img class="book" src="https://platform-bcl.bsb-cdn.com/media/2026/11/inline-image-3xqgrLOW-6af803515b657.jpg" alt="Ebook 2026" width="512" height="800"><div><h3>Ebook 2026: Wassap Masih Relevan?</h3><p style="font-size:13px;color:#cfe5da;margin-top:4px">PDF 105 muka surat · 4 bab + bonus</p></div></div>
-<div class="amt"><s>RM67</s><b>RM37</b><span>sekali bayar</span></div>
-<p style="font-size:13px;color:#cfe5da">Satu closing dah cukup tutup kos ni.</p>
-<ul><li>Formula 1-4-6-10 + kira ratio closing</li><li>Cara susun team kecil</li><li>Skrip Wassap 2026, greeting sampai closing</li><li>Checklist KMP</li><li>Bonus: Group WhatsApp Pembeli bersama Sir</li></ul>
-<a class="btn" href="#bayar">Dapatkan Ebook · RM37<i>→</i></a>
-<p class="fine" style="color:#9fbfb1">Bayar FPX · Link ebook terus ke emel lepas bayar</p>
-</div>
-<a class="ask" href="https://wa.me/60147711169?text=Salam%20Sir%20Dharma%2C%20saya%20nak%20tanya%20pasal%20Ebook%202026" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>Ada soalan? WhatsApp Sir</a>
-<p class="c" style="font-size:12px;font-weight:800;letter-spacing:.13em;color:#9aa39e;margin-top:24px">PILIHAN LAIN DALAM BORANG</p>
-<div class="alt">
-<div class="card"><small>PAKEJ TOOLKIT</small><b>Ebook 2026 + Follow Up + Handle Rejection + 8 Framework</b><span>RM67 <s style="font-size:12px;opacity:.6">RM225</s></span></div>
-<div class="card"><small>⭐ PALING BERBALOI</small><b>Pakej Semua Ebook (15 ebook)</b><span>RM99 <s style="font-size:12px;opacity:.6">RM361</s></span></div>
-<div class="card wide"><div><small>TAMBAHAN PAKEJ ASAS</small><b>Framework closing industri anda</b></div><span>+RM10</span></div>
+<div class="card yes"><h3>✅ Sesuai kalau awak</h3><ul><li>Owner yang tanggung tim, dan perlukan closing bulan ni</li><li>Dah ada enquiry, tapi ramai senyap lepas tanya harga</li><li>Guna staf atau chatbot untuk jawab WhatsApp</li></ul></div>
+<div class="card no"><h3>❌ Kurang sesuai kalau awak</h3><ul><li>Tiada enquiry langsung (ebook ni tukar enquiry jadi bayaran, bukan cari lead)</li><li>Jual sepenuhnya di marketplace tanpa chat</li><li>Cari cara cepat kaya tanpa buat aktiviti harian</li></ul></div>
 </div>
 </div></section>
 
 <section class="sec faq"><div class="w">
 <h2 class="h2 c">Soalan biasa</h2>
-<details><summary>Saya salesperson, bukan founder. Masih berbaloi?</summary><p>Ya. Bab 03 (muka surat 30–70) khas untuk salesperson: skrip introduction, fact finding, letak harga dan close the deal.</p></details>
-<details><summary>Bisnes saya produk, bukan servis.</summary><p>Boleh guna. Ebook ada contoh presentation untuk produk dan servis. Struktur closing di WhatsApp sama: kenal prospek, faham masalah, baru bagi harga.</p></details>
-<details><summary>Bila saya dapat ebook?</summary><p>Sejurus selepas bayaran berjaya. Link ebook dihantar ke emel anda, dan anda dapat link Group WhatsApp Pembeli.</p></details>
-<details><summary>Ebook ni jamin jualan naik?</summary><p>Tidak. Ini bahan latihan kemahiran sales. Hasil bergantung pada usaha, produk, offer dan kualiti leads anda.</p></details>
+<details><summary>Saya dah guna chatbot AI. Masih perlu?</summary><p>Ya. Chatbot cuma ulang ayat yang awak bagi. Masukkan skrip harga, "nanti saya fikir" dan follow up dari ebook ke dalam chatbot awak.</p></details>
+<details><summary>Tim saya baru, belum ada pengalaman.</summary><p>Skrip siap guna. Staf baru boleh copy dan ubah sikit pada hari yang sama.</p></details>
+<details><summary>Bila saya dapat ebook?</summary><p>Sejurus selepas bayaran berjaya. Link semua ebook dihantar ke emel, dan awak dapat link Group WhatsApp Pembeli.</p></details>
+<details><summary>Ebook ni jamin jualan naik?</summary><p>Tidak. Ini bahan latihan kemahiran sales. Hasil bergantung pada usaha, produk, offer dan kualiti enquiry awak.</p></details>
 </div></section>
 
 <section class="close"><div class="w">
-<h2 class="h2 c">Lead tengah tanya sekarang. <span class="gr">Siapa yang jawab?</span></h2>
-<div class="op o1"><small>PILIHAN 1</small><h3>Biar team teka sendiri</h3><p>Terus bagi harga, follow up sekali, lepas tu lupa. Lead yang anda bayar beli dengan pesaing.</p></div>
-<div class="op o2"><small>PILIHAN 2</small><h3>Bagi team skrip hari ni</h3><p>Skrip WhatsApp dan nombor harian. Anda pantau, team closing.</p></div>
-<a class="btn" href="#bayar">Pilih Pilihan 2 · RM37<i>→</i></a>
+<h2 class="h2 c">Disember belum habis. <span class="gr">Ayat boleh tukar malam ni.</span></h2>
+<div class="op o1"><small>PILIHAN 1</small><h3>Tunggu bulan depan</h3><p>Tim terus bagi harga, follow up sekali, lepas tu lupa. Enquiry yang awak bayar beli dengan orang lain.</p></div>
+<div class="op o2"><small>PILIHAN 2</small><h3>Bagi tim skrip esok pagi</h3><p>15 ebook: skrip harga, "nanti saya fikir", follow up Hari 1–35. Satu set untuk seluruh tim.</p></div>
+<a class="btn" href="#harga"><span>Bundle Ebook RM99 · terus guna untuk upgrade team sales</span><i>→</i></a>
 <p class="foot">Sir Dharma Sales System · Sweet Cactus Enterprise (002760123-T) · WhatsApp 014-771 1169</p>
 </div></section>
-<div id="bayar" class="pay"><h2>Borang bayaran ↓</h2><p>Pilih SATU pakej (tekan +), isi maklumat dan bayar. Link ebook terus ke emel anda.</p></div>
+<div id="bayar" class="pay"><h2>Borang bayaran ↓</h2><p>Tekan + pada <b style="color:#ffd21f">Bundle Ebook RM99</b> (atau pakej lain), isi maklumat dan bayar. Link ebook terus ke emel awak.</p></div>
 </div>
 <a class="waf" href="https://wa.me/60147711169?text=Salam%20Sir%20Dharma%2C%20saya%20nak%20tanya%20pasal%20Ebook%202026" target="_blank" rel="noopener" aria-label="WhatsApp Sir Dharma"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>Tanya Sir</a>
-<div class="sticky"><div><small>Ebook 2026 · 105 muka surat</small><b>RM37</b><s>RM67</s></div><a href="#bayar">Beli sekarang</a></div>
+<div class="sticky"><div><small>Satu set untuk seluruh tim</small><b>RM99</b><s>RM361</s></div><a href="#harga">Bundle RM99</a></div>
+<script>
+(function(){var d=new Date(),L=new Date(d.getFullYear(),d.getMonth()+1,0).getDate()-d.getDate()+1,B=['Januari','Februari','Mac','April','Mei','Jun','Julai','Ogos','September','Oktober','November','Disember'][d.getMonth()];document.querySelectorAll('.hari').forEach(function(e){e.textContent=L+' hari';e.previousSibling.textContent=e.previousSibling.textContent.replace(/Disember|Januari|Februari|Mac|April|Mei|Jun|Julai|Ogos|September|Oktober|November/,B);});})();
+(function(){
+ var f=function(n){return 'RM'+Math.round(n).toLocaleString('en-MY')};
+ function run(){
+  var kos=+document.getElementById('kos').value||0, h=+document.getElementById('harga').value||0,
+      e=+document.getElementById('enq').value||0, c=+document.getElementById('cls').value||0, o=document.getElementById('out');
+  if(!h||!e){o.innerHTML='';return}
+  var be=Math.ceil(kos/h), gap=be-c, rate=c/e*100, need=be/e*100, plus=Math.round(e*0.02);
+  var d=new Date(), last=new Date(d.getFullYear(),d.getMonth()+1,0).getDate(), left=Math.max(1,last-d.getDate()+1);
+  var s='<div><b>'+be+' closing</b>sebulan untuk tutup kos '+f(kos)+'</div>';
+  s+= gap>0 ? '<div class="bad"><b>Kurang '+gap+' closing</b>bulan ni awak rugi kira-kira '+f(gap*h)+'. Baki '+left+' hari bulan ni: '+(gap>=left?('perlu '+(gap/left).toFixed(1)+' closing tambahan sehari'):('perlu 1 closing tambahan setiap '+Math.floor(left/gap)+' hari'))+'.</div>'
+            : '<div class="good"><b>Untung '+f((c-be)*h)+'</b>awak dah lepas titik break even. Setiap closing tambahan = '+f(h)+'.</div>';
+  s+='<div><b>'+rate.toFixed(1)+'% → '+need.toFixed(1)+'%</b>kadar closing sekarang, berbanding yang perlu untuk break even</div>';
+  s+='<div class="hl"><b>+'+f(plus*h)+' sebulan</b>kalau 2 lagi daripada setiap 100 enquiry jadi bayar ('+plus+' closing tambahan). Enquiry sama. Cuma ayat berubah.</div>';
+  o.innerHTML=s;
+ }
+ ['kos','harga','enq','cls'].forEach(function(i){document.getElementById(i).addEventListener('input',run)}); run();
+})();
+</script>
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};

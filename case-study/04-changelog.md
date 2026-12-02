@@ -26,6 +26,9 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Analisis funnel website (14 Nov–2 Dis): page dimuatkan 1,175 → mula bayar 36 (3%) → bayar 16. Kempen Traffic 674 pelawat, 0 mula bayar; kempen Sales 283 pelawat, 9 jualan. Page mobile 12,300px (~15 skrin), borang 9 baris produk qty 0, FPX sahaja.
 - Microsoft Clarity (project zmt7kvsa41) dipasang pada form 21578 (/form/ebook-sirdharma) dan 21730 (/form/preview-ebook-2026). Disahkan skrip berjalan di kedua-dua page.
 
+- Page v2 LIVE di form 21578 (/form/ebook-sirdharma) atas arahan Sir: headline "214 orang tanya harga bulan ni. 6 je bayar." + kiraan hari dinamik, 4 kad situasi owner, kalkulator "Berapa closing lagi awak perlukan bulan ni?", skrip percuma, testimoni, tonjol Bundle Ebook RM99 (Asas RM37 & Toolkit RM67 kekal dalam borang, disebut sebaris). Form, iklan dan video tidak diubah. Page lama disimpan di bcl/sales-page-v1-bcl.html. Clarity masih aktif. Disahkan live: hero, kalkulator, Clarity, borang.
+- Simulasi break even: case-study/05-simulasi-untung.md (break even 0.6 jualan/hari pada RM33/hari, purata RM56).
+
 ## 1 Dis 2026
 
 - V4 klik sikit: C dan B hampir tiada delivery (~55 impression); E2 di Retarget makan kebanyakan bajet MIDDLE. Tontonan 25% hanya 7–16%.
