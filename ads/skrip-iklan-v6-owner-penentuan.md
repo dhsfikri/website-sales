@@ -1,4 +1,4 @@
-# Brief Kreatif V6 · Owner Penentuan (2 Dis 2026)
+# Brief Kreatif V6 · Owner Penentuan (2 Dis 2026, semakan 2)
 
 ## Siapa
 
@@ -11,31 +11,52 @@ Owner yang **sangat desperate** bulan ini. Bukan sekadar "ada list tak close".
 
 Audience Meta: Lookalike + custom audience sedia ada (tiada perubahan). **Kreatif yang menapis.**
 
-## Peraturan "3 serangkai" (video, poster, copy mesti relate)
+## Apa yang research kata tentang headline yang trigger emosi
 
-1. **Satu ayat sakit, tiga tempat.** Ayat tajuk video = tajuk besar poster = baris pertama primary text. Perkataan sama, bukan sekadar maksud sama.
-2. **Satu langkah, bukan teori.** Setiap kreatif tutup dengan satu benda yang owner boleh buat malam ini (buka chat lama, tukar ayat harga, dll), kemudian baru tawaran.
-3. **Satu rupa.** Warna hijau gelap + kuning (sama V5), font sama, kad 3 pakej sama. Orang yang nampak poster dulu, kemudian video, kena rasa ini "orang yang sama".
-4. **Landing page sambung ayat yang sama** (message match). Bahagian atas form retarget/utama ditambah satu baris untuk owner: *"Untuk owner yang perlukan closing bulan ini, bukan bulan depan."*
-5. **Polisi Meta:** jangan teka keadaan penonton ("Bisnes anda nak tutup?"). Guna suara owner (orang pertama) atau suara Sir. Semua petikan "owner cakap pada saya" mesti **Sir sahkan benar**. Tiada testimoni rekaan.
+1. **Kerugian yang spesifik dan sedang berlaku** lebih kuat dari janji untung (loss aversion, Kahneman & Tversky). Bukan "rugi jualan", tapi "RM3,000 habis, 6 je bayar".
+2. **Emosi "tinggi tenaga" buat orang bertindak**: risau/cemas, marah, kagum. Emosi "rendah tenaga" (sedih, pasrah) buat orang diam (Berger & Milkman, 2012). Jadi kita elak nada sedih/pasrah, guna nada cemas atau geram.
+3. **Spesifik + emosi** = ciri headline paling berkesan. Nombor, tarikh, jumlah RM.
+4. **Curiosity gap** berkesan jika sederhana dan konkrit ("3 ayat ni"), tapi makin lemah jika terlalu clickbait.
+5. **Klik tinggi ≠ jualan.** Headline desperate boleh tarik orang yang salah. Badan copy mesti saring: owner yang ada staf / ada enquiry.
+6. **Polisi Meta (personal attributes):** "you/awak" boleh, tapi jangan dakwa atau bayangkan keadaan peribadi penonton (contoh "Bisnes awak nak bankrap?"). Guna suara owner (orang pertama), suara Sir, atau kenyataan umum.
 
-## 4 konsep
+## Semakan konsep asal
 
-### K1 · Gaji Staf (Profil A)
-- **Ayat sakit:** "Gaji staf minggu depan. Sales baru separuh."
-- **Video (15–25s):** skrin penuh tajuk 1.2s → kalendar "7 Dis · Gaji staf" → bar sales 48% → chat WhatsApp tim: "Boss, prospek semalam senyap" → Sir/teks: "Sebelum potong kos, semak dulu ayat yang tim guna." → contoh ayat lama vs baru (1 pasang) → kad 3 pakej.
-- **Poster (4:5 + 9:16):** tajuk besar ayat sakit; bawah: "Sebelum potong kos, semak ayat yang tim guna dalam WhatsApp."; badge "Satu set untuk seluruh tim · RM99".
+| Konsep | Keputusan | Sebab |
+|---|---|---|
+| K1 · Gaji Staf | **Kekal, ditajamkan** | Kerugian sedang berlaku, tarikh jelas, cemas. Tambah nombor. |
+| K2 · Bulan Terakhir | **Ganti** | Nada pasrah (emosi rendah tenaga). Bergantung pada petikan owner yang belum disahkan. |
+| K3 · Duit Dalam Chat Lama | **Ganti sebagai headline** | Ini penyelesaian, bukan sakit. Tak cukup desperate. Jadikan "langkah" dalam badan copy konsep lain. |
+| K4 · Dah Cuba Semua | **Ganti** | Deskriptif, emosi neutral. Tiada nombor, tiada kerugian. |
+
+## Konsep akhir (K1 + 5 baru)
+
+Semua ikut peraturan "3 serangkai": ayat sakit yang sama di tajuk video, tajuk poster, baris pertama copy.
+
+| # | Ayat sakit (headline) | Emosi | Profil |
+|---|---|---|---|
+| K1 | "7 haribulan gaji staf. Sales bulan ni baru separuh." | Cemas, kerugian berjalan | A |
+| N1 | "Bulan ni saya bayar gaji staf guna duit simpanan sendiri." | Cemas + malu | A |
+| N2 | "RM3,000 habis iklan. 214 orang tanya harga. 6 je bayar." | Geram (duit terbakar) | A + B |
+| N3 | "Staf tanya saya: 'Boss, tahun depan kita masih ada kerja tak?'" | Tanggungjawab, takut | A |
+| N4 | "Tinggal 29 hari sebelum 2026 tutup buku." | Desakan masa (kiraan detik) | B |
+| N5 | "Sebelum tutup kedai, tukar dulu 3 ayat ni." | Desperate + curiosity konkrit | B |
+
+Nota: N1, N2 dan N3 ialah **senario suara owner**, bukan testimoni orang sebenar. Dalam video/poster ditulis sebagai monolog teks tanpa nama/gambar orang sebenar. Sir sahkan senario ini memang realistik dari pengalaman Sir. Nombor N2 ialah contoh senario; jika Sir ada nombor sebenar client (dengan izin), lebih kuat. N4: nombor hari dikemas kini ikut tarikh iklan dipasang.
+
+### K1 · Gaji Staf
+- **Video:** tajuk skrin penuh 1.2s → kalendar "7 Dis · Gaji staf" → bar sales 48% → chat tim: "Boss, prospek semalam senyap" → "Masalahnya bukan tim. Ayat yang tim guna." → ayat lama vs baru → kad 3 pakej.
+- **Poster:** tajuk besar + "Masalahnya bukan tim. Ayat yang tim guna." + badge "Satu set untuk seluruh tim · RM99".
 - **Copy:**
 ```
-Gaji staf minggu depan. Sales baru separuh. 😮‍💨
+7 haribulan gaji staf. Sales bulan ni baru separuh. 😮‍💨
 
-Iklan dah jalan. Enquiry masuk. Tim pun dah follow up.
-Tapi duit tak masuk.
+Iklan jalan. Enquiry masuk. Tim follow up. Tapi duit tak masuk.
 
-Selalunya masalah bukan pada tim. Masalah pada ayat yang tim guna:
+Masalahnya selalunya bukan tim. Masalahnya ayat yang tim guna:
 cara bagi harga, cara jawab "nanti saya fikir", cara follow up tanpa memaksa.
 
-Semua ayat tu saya dah susun siap guna. Tim boleh copy-paste esok pagi.
+Semua ayat tu dah siap guna. Tim boleh copy-paste esok pagi.
 
 📘 Asas · Ebook 2026 · RM37
 🧰 Toolkit · + Follow Up + Rejection + 8 Framework · RM67
@@ -47,21 +68,18 @@ Tekan Dapatkan Tawaran 👇
 ```
 - **Headline:** Satu set skrip untuk seluruh tim · RM99
 
-### K2 · Bulan Terakhir (Profil B)
-- **Ayat sakit:** "Sir, kalau Disember ni tak jalan.. saya stop." *(Sir sahkan: ayat sebenar yang owner hantar)*
-- **Video:** bubble WhatsApp masuk satu per satu (nama disorok) → Sir/teks: "Saya faham penat tu. Tapi sebelum stop, buat 1 benda ni dulu." → 1 langkah konkrit (hantar mesej pada 20 prospek lama yang senyap, contoh ayat di skrin) → kad 3 pakej.
-- **Poster:** latar gelap, satu bubble WhatsApp besar dengan ayat sakit; bawah: "Sebelum stop, buat 1 benda ni dulu."
+### N1 · Duit Simpanan
+- **Video:** skrin gelap, teks muncul perlahan seperti nota telefon: "Bulan ni saya bayar gaji staf guna duit simpanan sendiri." → "Bulan depan, simpanan tu dah tak ada." → "Enquiry ada. Yang tak ada: ayat yang buat orang bayar." → contoh 1 ayat → kad 3 pakej.
+- **Poster:** gaya nota telefon (latar gelap, teks putih), satu baris kuning: "Enquiry ada. Yang tak ada: ayat yang buat orang bayar."
 - **Copy:**
 ```
-"Sir, kalau Disember ni tak jalan.. saya stop." 💬
+"Bulan ni saya bayar gaji staf guna duit simpanan sendiri."
 
-Bulan ni saya terima mesej macam ni lebih dari biasa.
+Ramai owner sampai ke tahap ni. Bukan sebab tiada pelanggan.
+Enquiry ada. Chat masuk tiap hari. Tapi yang bayar sikit sangat.
 
-Saya faham penat tu. Tapi sebelum stop, buat 1 benda dulu:
-buka WhatsApp, cari 20 prospek yang pernah tanya tapi senyap.
-Hantar semula, dengan ayat yang betul.
-
-Ayat tu (dan 100+ ayat lain untuk harga, bluetick, "nanti saya fikir") ada dalam ebook saya:
+Sebelum simpanan habis, betulkan dulu ayat closing tim:
+skrip harga, skrip "nanti saya fikir", jadual follow up Hari 1–35.
 
 📘 Asas · RM37
 🧰 Toolkit · RM67
@@ -71,22 +89,55 @@ Tekan Dapatkan Tawaran 👇
 
 *Bahan latihan, bukan jaminan pendapatan.
 ```
-- **Headline:** Sebelum stop, buat 1 benda ni dulu
+- **Headline:** Enquiry ada. Yang tak ada: ayat closing
 
-### K3 · Duit Dalam Chat Lama (Profil A + B, paling "action")
-- **Ayat sakit:** "Duit paling cepat bulan ni ada dalam chat lama."
-- **Video:** skrol senarai chat WhatsApp (mock, bukan data sebenar): "Berapa harga?" ✓✓ biru, "Nanti saya fikir", "Ok nanti saya inform" → kaunter "37 prospek senyap" → "Kalau 3 je jadi bayar.." → ayat hidupkan semula (contoh) → kad 3 pakej.
-- **Poster:** mockup telefon dengan senarai chat senyap, 3 chat ditanda kuning; tajuk ayat sakit.
+### N2 · Duit Terbakar
+- **Video:** kaunter bergerak: "RM3,000 iklan" → "214 tanya harga" → "6 bayar" (nombor merah) → "208 orang lagi? Masih dalam WhatsApp." → skrip hidupkan semula chat lama → kad 3 pakej.
+- **Poster:** 3 nombor besar bertingkat (RM3,000 / 214 / **6**), bawah: "208 orang lagi masih dalam WhatsApp."
 - **Copy:**
 ```
-Duit paling cepat bulan ni ada dalam chat lama. 📲
+RM3,000 habis iklan. 214 orang tanya harga. 6 je bayar. 😤
 
-Sebelum tambah bajet iklan, buka WhatsApp.
-Kira berapa prospek yang pernah tanya harga, cakap "nanti saya fikir", lepas tu senyap.
+Owner biasanya terus salahkan iklan. Tambah bajet. Tukar agensi.
 
-Mereka dah kenal produk awak. Cuma belum dapat ayat yang buat mereka bergerak.
+Padahal 208 orang tu dah tanya. Mereka berminat.
+Yang hilang ialah apa yang berlaku LEPAS mereka tanya harga.
 
-Skrip hidupkan semula chat lama + jadual follow up Hari 1–35 ada dalam Pakej Toolkit dan Pakej Semua:
+Duit paling cepat bulan ni ada dalam chat lama.
+Skrip hidupkan semula prospek senyap + jadual follow up ada dalam Pakej Toolkit dan Pakej Semua:
+
+📘 Asas · RM37
+🧰 Toolkit · RM67
+🔥 Semua 15 ebook · RM99 (nilai asal RM361)
+
+Tekan Dapatkan Tawaran 👇
+
+*Contoh senario. Bahan latihan, bukan jaminan pendapatan.
+```
+- **Headline:** Jangan tambah bajet iklan dulu
+
+### N3 · Staf Tanya
+- **Video:** bubble WhatsApp dari "Staf" (tanpa nama/gambar): "Boss, tahun depan kita masih ada kerja tak?" → owner menaip... padam... menaip... → "Jawapan terbaik: closing bulan ni." → 1 ayat → kad 3 pakej.
+- **Poster:** satu bubble WhatsApp besar + "typing..." di bawah.
+- **Copy:** baris 1 ayat sakit; badan: owner tanggungjawab pada keluarga staf, langkah: beri tim skrip yang sama, pakej RM99 untuk seluruh tim.
+- **Headline:** Bagi tim skrip yang sama, mula esok
+
+### N4 · 29 Hari
+- **Video:** kiraan detik kalendar Disember (hari berkurang) → "Tinggal 29 hari sebelum 2026 tutup buku." → "Sales Disember yang menentukan sama ada 2027 bermula dengan yakin, atau dengan hutang." → Pelan 7 hari (skrol cepat) → kad 3 pakej.
+- **Poster:** kalendar Disember besar, hari yang dah lepas dipangkah merah, tajuk.
+- **Copy:**
+```
+Tinggal 29 hari sebelum 2026 tutup buku. ⏳
+
+Disember ni bukan bulan biasa. Ia tentukan sama ada 2027 bermula dengan yakin, atau dengan hutang.
+
+29 hari cukup untuk ubah closing, kalau mula minggu ni:
+Hari 1: hidupkan semula chat lama
+Hari 2: betulkan cara bagi harga
+Hari 3: jawab "nanti saya fikir" tanpa memaksa
+...
+
+Semua skrip ada dalam ebook saya:
 
 📘 Asas · RM37
 🧰 Toolkit · RM67
@@ -96,29 +147,34 @@ Tekan Dapatkan Tawaran 👇
 
 *Bahan latihan, bukan jaminan pendapatan.
 ```
-- **Headline:** Hidupkan semula prospek yang senyap
+- **Headline:** 29 hari untuk selamatkan closing 2026
 
-### K4 · Dah Cuba Semua (Profil A)
-- **Ayat sakit:** "Iklan jalan. Enquiry masuk. Tim follow up. Duit tak masuk."
-- **Video:** 4 baris checklist muncul satu per satu: ✅ Iklan jalan ✅ Enquiry masuk ✅ Tim follow up ❌ Duit masuk → "Yang tinggal cuma satu: ayat closing." → contoh 1 ayat → kad 3 pakej.
-- **Poster:** checklist 4 baris yang sama (✅✅✅❌).
-- **Copy:** baris pertama = ayat sakit; badan sama struktur K1.
-- **Headline:** Yang tinggal cuma ayat closing
+### N5 · Sebelum Tutup Kedai
+- **Video:** papan "TUTUP" di kedai (grafik, bukan gambar sebenar) → "Sebelum tutup kedai, tukar dulu 3 ayat ni." → Ayat 1 (harga), Ayat 2 ("nanti saya fikir"), Ayat 3 (follow up) — lama vs baru → kad 3 pakej.
+- **Poster:** tajuk + 3 kotak bernombor (1, 2, 3) separuh kabur (curiosity).
+- **Copy:** baris 1 ayat sakit; badan dedahkan ayat 1 penuh sebagai bukti nilai, ayat 2 & 3 ada dalam ebook.
+- **Headline:** 3 ayat sebelum buat keputusan besar
 
 ## Penempatan & ujian (bajet kekal RM33)
 
+Gelombang 1 (4 iklan, ganti TOP T3 dan MIDDLE T1):
+
 | Ad set | Konsep | Sebab |
 |---|---|---|
-| TOP (RM8, Lookalike) | K3, K4 | Sejuk: hook "action" dan checklist mudah faham |
-| MIDDLE Video viewers | K1, K2 | Suam: dah kenal Sir, cerita emosi lebih kena |
-| Retarget | (kekal V5 + V4 E2) | Tambah "Pelan 7 Hari" bila siap |
+| TOP (RM8, Lookalike, sejuk) | N2, N4 | Nombor dan kiraan detik mudah faham untuk orang yang belum kenal Sir |
+| MIDDLE Video viewers (suam) | K1, N1 | Dah kenal Sir; cerita owner tanggung tim lebih kena |
+| Simpanan | N3, N5 | Masuk gelombang 2 ganti mana-mana yang kalah |
 
-- Setiap iklan = **video + poster dalam satu iklan** (multi-media), supaya kita uji **angle**, bukan format.
-- Nilai selepas RM8–10 setiap iklan. Pause jika CTR link < 1% atau tonton 25% < 10%. Kekal jika CTR link ≥ 2% dan kos/pelawat < RM1.
-- Iklan diganti: TOP T3 (paling lemah), MIDDLE T1. Iklan lain kekal sehingga data V5 + V6 cukup.
+- Setiap iklan = video + poster dalam satu iklan (multi-media) supaya yang diuji ialah **angle**, bukan format.
+- Nilai selepas RM8–10 setiap iklan. Pause jika CTR link < 1% atau tonton 25% < 10%. Kekal jika CTR link ≥ 2% dan kos/pelawat < RM1. **Tambahan:** jika CTR tinggi tapi tiada mula bayar selepas RM20, headline tarik orang yang salah.
 
 ## Perlu dari Sir
 
-1. Sahkan ayat K2 ("kalau Disember ni tak jalan, saya stop") memang ayat yang owner pernah hantar. Kalau ada screenshot (nama disorok), lebih kuat.
-2. Ok untuk "Pelan 7 Hari Closing Disember" sebagai bonus Pakej Semua.
-3. Video: klip Sir bercakap (jika ada) untuk K2; selebihnya video teks.
+1. Sahkan senario N1, N2, N3 realistik dari pengalaman Sir (atau beri nombor/cerita sebenar dengan izin).
+2. Ok untuk "Pelan 7 Hari Closing Disember" sebagai bonus Pakej Semua (N4 bergantung pada ini).
+3. Video: klip Sir bercakap (jika ada); selebihnya video teks.
+
+## Sumber research
+- Berger & Milkman (2012), What Makes Online Content Viral? https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf
+- Ringkasan headline & loss aversion: https://expertbeacon.com/emotional-ad-copy-examples/ , https://copyblogger.com/curiosity-copywriting/ , https://blog.hubspot.com/marketing/scientifically-proven-more-clicks-on-content
+- Polisi Meta personal attributes: https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/ , https://www.jonloomer.com/can-we-use-the-words-you-and-your-in-facebook-ads-copy/amp/
