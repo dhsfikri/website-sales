@@ -23,6 +23,9 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - 4 iklan V6 (K1, N1, N2, N4) lulus review dan ACTIVE.
 - Intip Ad Library (ads/intip-ad-library-2026-12-02.md). Konsep baru N7 AI vs Ayat Manusia: TOP V6 · N7 (120253014440760048) dibina dan dipublish PAUSED (dalam review), multi-media sama macam V6. Kemudian di-ON atas arahan Sir (jalan bila lulus review). TOP kini 5 iklan (T2, T7, N2, N4, N7); iklan TOP paling lemah akan di-pause selepas semakan esok.
 
+- Analisis funnel website (14 Nov–2 Dis): page dimuatkan 1,175 → mula bayar 36 (3%) → bayar 16. Kempen Traffic 674 pelawat, 0 mula bayar; kempen Sales 283 pelawat, 9 jualan. Page mobile 12,300px (~15 skrin), borang 9 baris produk qty 0, FPX sahaja.
+- Microsoft Clarity (project zmt7kvsa41) dipasang pada form 21578 (/form/ebook-sirdharma) dan 21730 (/form/preview-ebook-2026). Disahkan skrip berjalan di kedua-dua page.
+
 ## 1 Dis 2026
 
 - V4 klik sikit: C dan B hampir tiada delivery (~55 impression); E2 di Retarget makan kebanyakan bajet MIDDLE. Tontonan 25% hanya 7–16%.
