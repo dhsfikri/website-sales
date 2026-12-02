@@ -151,7 +151,20 @@ N5 = [
 ]
 N5_END = ('SEBELUM BAGI SURAT TU', 'Bagi tim <em>ayat closing dulu.</em>', 'Satu set untuk seluruh tim. Copy-paste esok pagi.')
 
-CONCEPTS = {'K1': (K1, K1_END), 'N1': (N1, N1_END), 'N2': (N2, N2_END), 'N4': (N4, N4_END), 'N3': (N3, N3_END), 'N5': (N5, N5_END)}
+
+# ---------- N7 · AI vs Ayat Manusia ----------
+N7_CHAT = wa('Chat customer · dibalas AI', [('in','Berapa harga?','9:02 PM'),('out','Harga RM350. Ada apa-apa lagi boleh saya bantu? 😊','9:02 PM')])
+N7 = [
+ ('<span class="k">DAH PASANG AI</span><h1>Chat dibalas <em>24 jam.</em></h1>', 2.2, False, SCEN),
+ (N7_CHAT + '<p class="sub">✓✓ Dibaca. <span class="red">Tiada balasan.</span></p>', 2.8, False, SCEN),
+ ('<h1>Tapi duit</h1><h1><span class="red">tetap tak masuk.</span></h1>', 2.0, False, SCEN),
+ ('<h1 class="m">AI tu laju.</h1><h1 class="m"><em>Tapi dia cuma ulang ayat yang awak bagi.</em></h1>', 2.4, False, ''),
+ (vs('“Harga RM350.”', '“Ada 2 pilihan ikut bajet: RM350 atau RM520 (siap servis susulan). Yang mana lebih sesuai untuk puan?”'), 3.8, False, ''),
+ ('<h1 class="m">Guna AI atau staf,</h1><h1 class="m"><em>ayatnya kena betul dulu.</em></h1>', 2.0, False, ''),
+]
+N7_END = ('AYAT DULU, BARU LAJU', 'Guna AI atau staf, <em>ayat kena betul dulu.</em>', 'Skrip harga, “nanti saya fikir” & follow up. Boleh terus masuk dalam chatbot.')
+
+CONCEPTS = {'K1': (K1, K1_END), 'N1': (N1, N1_END), 'N2': (N2, N2_END), 'N4': (N4, N4_END), 'N3': (N3, N3_END), 'N5': (N5, N5_END), 'N7': (N7, N7_END)}
 
 ENDCSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'video-bukti', 'endcard-C-916.html')).read()
 
@@ -170,18 +183,20 @@ POSTER = {
  'N2': ('BULAN NI', 'RM3,000 iklan. 214 tanya harga. <span class="red">6 je bayar.</span>', '208 orang lagi masih dalam WhatsApp. <b>Jangan tambah bajet iklan dulu.</b>', '', 'Skrip hidupkan chat lama · dari RM37'),
  'N3': ('STAF TANYA SAYA', '“Boss, tahun depan kita <em>masih ada kerja tak?</em>”', 'Jawapan paling jujur: <b>closing bulan ni.</b>', '', 'Satu set untuk seluruh tim · RM99'),
  'N5': ('NOTA 11:52 MALAM', 'Surat berhenti untuk 2 staf dah siap. <em>Saya belum sampai hati nak bagi.</em>', 'Sebelum bagi surat tu, <b>bagi tim ayat closing dulu.</b>', '', 'Satu set untuk seluruh tim · RM99'),
+ 'N7': ('DAH PASANG AI', 'Chat dibalas 24 jam. <span class="red">Tapi duit tetap tak masuk.</span>', 'AI cuma ulang ayat yang awak bagi. <b>Betulkan ayatnya dulu.</b>', 'N7CHAT', 'Dari RM37'),
  'N4': ('TINGGAL 29 HARI', '29 hari sebelum 2026 <em>tutup buku.</em>', 'Disember tentukan 2027 bermula <b>dengan yakin, atau dengan hutang.</b>', cal(2, 31, '31 Dis · Tutup buku 2026'), 'Mula minggu ni · dari RM37'),
 }
 PK = '<div class="pk"><div><b>RM37</b><small>Asas</small></div><div><b>RM67</b><small>Toolkit</small></div><div class="on"><b>RM99</b><small>Semua 15 ebook</small></div></div><div class="cta">Tekan DAPATKAN TAWARAN ↓</div>'
 
 def poster(key, fmt):
     k, h, s, vis, badge = POSTER[key]
+    if vis == 'N7CHAT': vis = N7_CHAT.replace('class="wa"', 'class="wa" style="transform:scale(%s);margin:%s 0"' % (('.62','-70px') if fmt=='45' else ('.9','-20px')))
     H = 1920 if fmt == '916' else 1350
     if fmt == '45' and vis: vis = vis.replace('class="cal"', 'class="cal" style="transform:scale(.52);margin:-178px 0"')
     if fmt == '916' and vis: vis = vis.replace('class="cal"', 'class="cal" style="transform:scale(.85);margin:-50px 0"')
     hc = 'm' if fmt == '916' else 's'
     body = f'<img class="logo" src="{A}/logo-sirdharma.png"><span class="k">{k}</span><h1 class="{hc}">{h}</h1>{vis}<p class="sub">{s.replace("<b>","<b style=\'color:#ffd21f\'>")}</p>{PK}'
-    fine = (SCEN + ' · ' if key in ('N1','N2','K1','N3','N5') else '') + DISC
+    fine = (SCEN + ' · ' if key in ('N1','N2','K1','N3','N5','N7') else '') + DISC
     page(f'{key}-poster-{fmt}', body, H=H, dark=(key in ('N1','N5')), fine=fine, poster=True)
 
 for key, (scenes, end) in CONCEPTS.items():
