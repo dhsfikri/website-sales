@@ -130,7 +130,28 @@ N4 = [
 ]
 N4_END = ('29 HARI LAGI', 'Mula <em>minggu ni.</em>', 'Semua skrip untuk 5 langkah ni ada dalam ebook saya.')
 
-CONCEPTS = {'K1': (K1, K1_END), 'N1': (N1, N1_END), 'N2': (N2, N2_END), 'N4': (N4, N4_END)}
+
+# ---------- N3 · Staf Tanya ----------
+N3 = [
+ ('<h1 class="s">Staf tanya saya:</h1>' + wa('Staf · 11:08 PM', [('in','Boss, tahun depan kita masih ada kerja tak?','11:08 PM')]), 2.8, False, SCEN),
+ ('<div class="phone"><div class="meta">11:09 PM</div>Saya taip.. padam..<br>taip balik.. <span class="red">padam lagi.</span></div>', 2.4, True, SCEN),
+ ('<h1 class="m">Jawapan paling jujur:</h1><h1 class="m"><em>closing bulan ni.</em></h1>', 2.2, False, ''),
+ (vs('“Puan, macam mana? Jadi ambil?”', '“Puan, saya tak nak puan terlepas slot hujung tahun. Kalau puan masih nak, saya boleh hold sampai Jumaat. Kalau tak, saya faham.”'), 3.8, False, ''),
+ ('<h1 class="m">Bagi tim skrip yang sama.</h1><h1 class="m"><em>Mula esok.</em></h1>', 2.0, False, ''),
+]
+N3_END = ('SATU SET UNTUK SELURUH TIM', 'Bagi tim skrip yang sama, <em>mula esok.</em>', 'Skrip harga, “nanti saya fikir” & follow up. Satu set, seluruh tim.')
+
+# ---------- N5 · Surat Berhenti ----------
+N5 = [
+ ('<div class="phone"><div class="meta">Nota · 11:52 PM</div>Surat berhenti untuk 2 staf <span class="red">dah siap.</span></div>', 2.8, True, SCEN),
+ ('<div class="phone"><div class="meta">Nota · 11:53 PM</div>Saya belum sampai hati <em>nak bagi.</em></div>', 2.4, True, SCEN),
+ (wa('Staf · 11:58 PM', [('in','Boss, esok saya follow up lagi semua prospek tu 💪','11:58 PM')]), 2.4, False, SCEN),
+ ('<h1 class="m">Sebelum bagi surat tu,</h1><h1 class="m"><em>bagi tim ayat closing dulu.</em></h1>', 2.4, False, ''),
+ (vs('“Salam, ada update?”', '“Salam puan, saya ada simpan 1 contoh hasil client yang situasi dia sama macam puan. Nak saya share?”'), 3.8, False, ''),
+]
+N5_END = ('SEBELUM BAGI SURAT TU', 'Bagi tim <em>ayat closing dulu.</em>', 'Satu set untuk seluruh tim. Copy-paste esok pagi.')
+
+CONCEPTS = {'K1': (K1, K1_END), 'N1': (N1, N1_END), 'N2': (N2, N2_END), 'N4': (N4, N4_END), 'N3': (N3, N3_END), 'N5': (N5, N5_END)}
 
 ENDCSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'video-bukti', 'endcard-C-916.html')).read()
 
@@ -147,6 +168,8 @@ POSTER = {
  'K1': ('OWNER TANGGUNG TIM', '7 haribulan <em>gaji staf.</em> Sales bulan ni baru separuh.', 'Masalahnya bukan tim. <b>Masalahnya ayat yang tim guna.</b>', cal(0, 7, '7 Dis · Gaji staf'), 'Satu set untuk seluruh tim · RM99'),
  'N1': ('NOTA 1:14 PAGI', 'Bulan ni saya bayar gaji staf guna <em>duit simpanan sendiri.</em>', 'Enquiry ada. <b>Yang tak ada: ayat yang buat orang bayar.</b>', '', 'Betulkan ayat closing · dari RM37'),
  'N2': ('BULAN NI', 'RM3,000 iklan. 214 tanya harga. <span class="red">6 je bayar.</span>', '208 orang lagi masih dalam WhatsApp. <b>Jangan tambah bajet iklan dulu.</b>', '', 'Skrip hidupkan chat lama · dari RM37'),
+ 'N3': ('STAF TANYA SAYA', '“Boss, tahun depan kita <em>masih ada kerja tak?</em>”', 'Jawapan paling jujur: <b>closing bulan ni.</b>', '', 'Satu set untuk seluruh tim · RM99'),
+ 'N5': ('NOTA 11:52 MALAM', 'Surat berhenti untuk 2 staf dah siap. <em>Saya belum sampai hati nak bagi.</em>', 'Sebelum bagi surat tu, <b>bagi tim ayat closing dulu.</b>', '', 'Satu set untuk seluruh tim · RM99'),
  'N4': ('TINGGAL 29 HARI', '29 hari sebelum 2026 <em>tutup buku.</em>', 'Disember tentukan 2027 bermula <b>dengan yakin, atau dengan hutang.</b>', cal(2, 31, '31 Dis · Tutup buku 2026'), 'Mula minggu ni · dari RM37'),
 }
 PK = '<div class="pk"><div><b>RM37</b><small>Asas</small></div><div><b>RM67</b><small>Toolkit</small></div><div class="on"><b>RM99</b><small>Semua 15 ebook</small></div></div><div class="cta">Tekan DAPATKAN TAWARAN ↓</div>'
@@ -158,8 +181,8 @@ def poster(key, fmt):
     if fmt == '916' and vis: vis = vis.replace('class="cal"', 'class="cal" style="transform:scale(.85);margin:-50px 0"')
     hc = 'm' if fmt == '916' else 's'
     body = f'<img class="logo" src="{A}/logo-sirdharma.png"><span class="k">{k}</span><h1 class="{hc}">{h}</h1>{vis}<p class="sub">{s.replace("<b>","<b style=\'color:#ffd21f\'>")}</p>{PK}'
-    fine = (SCEN + ' · ' if key in ('N1','N2','K1') else '') + DISC
-    page(f'{key}-poster-{fmt}', body, H=H, dark=(key=='N1'), fine=fine, poster=True)
+    fine = (SCEN + ' · ' if key in ('N1','N2','K1','N3','N5') else '') + DISC
+    page(f'{key}-poster-{fmt}', body, H=H, dark=(key in ('N1','N5')), fine=fine, poster=True)
 
 for key, (scenes, end) in CONCEPTS.items():
     for i, (body, dur, dark, fine) in enumerate(scenes):
