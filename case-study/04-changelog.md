@@ -21,7 +21,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - 4 iklan V6 di-ON atas arahan Sir (masih dalam review Meta; jalan automatik bila lulus). TOP V2 T3 di-PAUSE supaya bajet TOP RM8 tak terlalu berpecah. Bajet kekal RM33/hari.
 
 - 4 iklan V6 (K1, N1, N2, N4) lulus review dan ACTIVE.
-- Intip Ad Library (ads/intip-ad-library-2026-12-02.md). Konsep baru N7 AI vs Ayat Manusia: TOP V6 · N7 (120253014440760048) dibina dan dipublish PAUSED (dalam review), multi-media sama macam V6.
+- Intip Ad Library (ads/intip-ad-library-2026-12-02.md). Konsep baru N7 AI vs Ayat Manusia: TOP V6 · N7 (120253014440760048) dibina dan dipublish PAUSED (dalam review), multi-media sama macam V6. Kemudian di-ON atas arahan Sir (jalan bila lulus review). TOP kini 5 iklan (T2, T7, N2, N4, N7); iklan TOP paling lemah akan di-pause selepas semakan esok.
 
 ## 1 Dis 2026
 
