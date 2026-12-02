@@ -2,6 +2,12 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 2 Dis 2026
+
+- Struktur follow-up WhatsApp disahkan Sir: headline hook, simple sharing (value), sentuh pain, offer solution, CTA general. Ayat follow-up Pain 3 disahkan dan direkod dalam [05-follow-up-whatsapp.md](05-follow-up-whatsapp.md).
+- Skill projek `follow-up-whatsapp` dicipta supaya semua follow-up akan datang ikut struktur dan peraturan bahasa yang sama.
+- WaKlaud MCP disambung ke Claude (nombor Sweet Cactus Sales, chatbot "Dharma - Closing Ebook" ON).
+
 ## 14 Nov 2026
 
 - Disediakan untuk retarget (minggu 2): form BCL "Preview Ebook 2026 (Retarget)" (ID 21730, /form/preview-ebook-2026), 17 item sama seperti form utama (semua dengan Protected Content), status OFF. Coupon terpakai untuk jumlah troli, jadi semua ebook & bundle dapat 10%. Page fokus isi kandungan sebenar 105 m/s (dibaca terus dari PDF), 4 petikan sebenar, siapa sesuai/tak sesuai, FAQ. Coupon PREVIEW10 (10%, ID 4343; asalnya INTIP10, ditukar kerana "intip" janggal) dicipta dalam keadaan tidak aktif dan dihadkan pada form ini sahaja.

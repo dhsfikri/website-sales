@@ -26,5 +26,6 @@ Log lengkap perjalanan jualan ebook Sir Dharma, dari setup sampai RM10,000 perta
 | [02-kempen-minggu-1.md](02-kempen-minggu-1.md) | Setting kempen, ad set, dan setiap iklan (ayat penuh + poster) |
 | [03-result-harian.md](03-result-harian.md) | Nombor harian dari Meta dan BCL, dan tindakan yang diambil |
 | [04-changelog.md](04-changelog.md) | Setiap perubahan, bila dan kenapa |
+| [05-follow-up-whatsapp.md](05-follow-up-whatsapp.md) | Ayat follow-up yang disahkan, teguran Sir, dan idea content sharing |
 
 Poster iklan: [`../ads/creative/`](../ads/creative/)
