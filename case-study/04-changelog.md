@@ -8,6 +8,10 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Semakan V4 sebelum pause (seumur hidup): C RM1.57, 60 impression, 0 klik. B RM25.72, 10 klik link, 8 LPV, 0 jualan. E2 RM24.33, 12 klik link, 8 LPV, **1 jualan**.
 - V4 C dan B di-PAUSE (tak capai peraturan pemenang). V4 E2 **dikekalkan** kerana ada jualan; kini bersaing dengan V5 E2 dan V5 E dalam ad set Retarget.
 - Bajet kekal RM33/hari: MIDDLE RM25 + TOP RM8.
+- Target market baru (arahan Sir): owner yang sangat desperate (tanggung tim / bulan penentuan teruskan atau stop). Audience Meta kekal Lookalike + custom audience; kreatif yang menapis. Brief: ads/skrip-iklan-v6-owner-penentuan.md (K1 + N1–N5, berdasarkan research emosi headline).
+- Pause iklan tak perform (seumur hidup): MID V3 R-T4 (RM26.49, 13 klik, 0 mula bayar, RM2.41/pelawat), MID V3 T1 (RM7.52, 0 mula bayar, RM2.51/pelawat), MID V3 K1 (hampir tiada delivery, RM0.04).
+- Kekal: T6 V3 (1 jualan), V4 E2 (1 jualan), TOP T2 (RM0.30/pelawat), T7 (RM0.43), T3 (RM0.58), dan 5 iklan V5 (baru, belum cukup data).
+- Kreatif V6 gelombang 1 siap (ads/v6): K1 Gaji Staf, N1 Duit Simpanan, N2 Duit Terbakar, N4 29 Hari. Setiap satu: video teks 9:16 + 4:5 (16–20s) dan poster 9:16 + 4:5. Video tidak disimpan dalam repo; zip dihantar kepada Sir untuk upload ke Media Library.
 
 ## 1 Dis 2026
 
