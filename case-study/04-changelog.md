@@ -13,6 +13,12 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Kekal: T6 V3 (1 jualan), V4 E2 (1 jualan), TOP T2 (RM0.30/pelawat), T7 (RM0.43), T3 (RM0.58), dan 5 iklan V5 (baru, belum cukup data).
 - Kreatif V6 gelombang 1 siap (ads/v6): K1 Gaji Staf, N1 Duit Simpanan, N2 Duit Terbakar, N4 29 Hari. Setiap satu: video teks 9:16 + 4:5 (16–20s) dan poster 9:16 + 4:5. Video tidak disimpan dalam repo; zip dihantar kepada Sir untuk upload ke Media Library.
 
+- V6 gelombang 1 dibina dalam draf dan dipublish PAUSED (dalam review). Setiap iklan multi-media (video 9:16 + 4:5 + poster 9:16 + 4:5; Meta pilih ikut placement). Poster dimuat naik melalui URL raw GitHub (gambar Media Library tak boleh dibaca API). CTA Get Offer, Advantage+ creative OFF, link /form/ebook-sirdharma.
+  - MIDDLE Video viewers: MID V6 · K1 Gaji Staf (120253011889270048), MID V6 · N1 Duit Simpanan (120253011889980048).
+  - TOP LAL: TOP V6 · N2 Duit Terbakar (120253011890170048), TOP V6 · N4 29 Hari (120253011890260048).
+  - Video N3, N5 dah dalam Media Library (simpanan gelombang 2).
+- Skill baca-thread ditambah ke repo sir-dharma-threads (PR #57, merged).
+
 ## 1 Dis 2026
 
 - V4 klik sikit: C dan B hampir tiada delivery (~55 impression); E2 di Retarget makan kebanyakan bajet MIDDLE. Tontonan 25% hanya 7–16%.
