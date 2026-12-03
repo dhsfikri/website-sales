@@ -7,6 +7,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Semakan berjadual pagi: tiada iklan capai ambang RM8–10, jadi tiada pause ikut peraturan pemenang.
 - TOP V2 · T7 Bila Follow Up (120252892432450048) di-PAUSE (pause-only) supaya bajet TOP RM8 tertumpu pada V6 N2/N4/N7 (kos sepelawat RM0.07–0.24 vs T7 RM0.28). TOP kini: T2, V6 N2, V6 N4, V6 N7.
 - Targeting dan bajet ad set tidak diubah. LAL Pembeli ditangguh hingga 7 hari data V6 (~9 Dis).
+- Petang: hari ni RM24.07, 21 pelawat, 0 mula bayar, 0 transaksi BCL. MID V6 · N1 Duit Simpanan (120253011889980048) di-PAUSE: RM7.49 sejak 2 Dis, 125 impression, 0 klik link (CTR link 0%). K1 kekal (CTR link 1.4%, perhati sampai RM20). V4 E2 kekal (ada jualan seumur hidup).
 
 ## 2 Dis 2026
 
