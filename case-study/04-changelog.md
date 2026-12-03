@@ -2,6 +2,12 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 3 Dis 2026
+
+- Semakan berjadual pagi: tiada iklan capai ambang RM8–10, jadi tiada pause ikut peraturan pemenang.
+- TOP V2 · T7 Bila Follow Up (120252892432450048) di-PAUSE (pause-only) supaya bajet TOP RM8 tertumpu pada V6 N2/N4/N7 (kos sepelawat RM0.07–0.24 vs T7 RM0.28). TOP kini: T2, V6 N2, V6 N4, V6 N7.
+- Targeting dan bajet ad set tidak diubah. LAL Pembeli ditangguh hingga 7 hari data V6 (~9 Dis).
+
 ## 2 Dis 2026
 
 - 5 iklan V5 lulus review dan di-ON (atas arahan Sir).
