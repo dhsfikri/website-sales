@@ -4,6 +4,9 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 4 Dis 2026
 
+- Draf kempen Click-to-WhatsApp dibina (belum live): "04Dis2026 | WA 014 | Broad | Andromeda Test RM100" (ID 120253038832440048), Engagement, CBO RM20 sehari. Ad set (ID 120253038833490048): MY, umur 25–65, Advantage+ Audience & Placement, optimize Conversations ke WhatsApp. 6 iklan dengan 6 sudut berbeza: WA1 Video T1 Tanya Harga, WA2 Video T3 Owner, WA3 Video E2 Bluetick, WA4 Video K1 Gaji Staf, WA5 Poster B Formula 110 Leads, WA6 Poster G3 Bajet Ads 2X. Semua copy ajak "beritahu bisnes apa", selari dengan welcome chatbot WaKlaud (014). Ayat lama "tulis SKRIP, dapat skrip percuma" tak digunakan sebab bot tak ada flow untuk tunaikan janji tu.
+- Rujukan: iklan WhatsApp terbaik sebelum ni "MID M1 Skrip Harga" RM56.08 → 14 chat (RM4.01 satu chat), audience retarget.
+- Penemuan tracking: Amira chat di 014 dan beli Pakej Semua Ebook (RM90.10, 1 Dis) melalui form Preview, jadi WaKlaud tak kira. Ramzan (pembeli 26 Nov) dijual semula oleh bot. Webhook WaKlaud hanya ada pada form sd-wa. Sir pilih tangguh dulu.
 - Semua iklan di-OFF atas arahan Sir: "MIDDLE · Sales Website · Video Tips V2" (RM25/hari) dan "20Nov2026 | TOP | Tips Percuma | Traffic LPV" (RM8/hari) ditukar ke PAUSED. Tiada kempen ACTIVE dalam akaun.
 - Sebab: 3 dan 4 Dis ada traffic (45 LP view, RM45.30) tapi 0 checkout dan 0 jualan. Kumulatif 14 Nov–4 Dis: 12 jualan BCL (RM683.10) lawan ~RM872 belanja iklan (ROAS ~0.78). 5 daripada 12 jualan datang dari form Retarget (Preview10), tapi semua kempen retarget sudah PAUSED sebelum ini.
 
