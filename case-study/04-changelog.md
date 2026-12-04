@@ -41,3 +41,10 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - WA6 baru `120253038880550048` · "Sangkut Dekat Mana 1-2-3": `ads/creative/iklan-wa-p2.png`, CTA merah terang.
 - Ad set kini ada 6 iklan (4 video + 2 poster), semua masih DRAF.
 - Sebelum Publish: pilih verified advertiser & sahkan nombor WhatsApp 014-771 1169 dalam Ads Manager.
+
+### Asing ad set ikut placement (4 Dis 2026)
+- Ad set VIDEO `120253038833490048`: Story sahaja (FB Story + IG Story), WA1–WA4.
+- Ad set POSTER `120253038900980048` (baru): Feed sahaja (FB Feed + IG Feed), WA5 `120253038902260048` & WA6 `120253038902420048`.
+- Kedua-dua: MY, 25-65, A+ Audience, bahasa English (US/UK) + Malay [6,24,41], WA 014-771 1169, verified advertiser 2037511550243904.
+- Bajet kekal di kempen (CBO RM20/hari), Meta agih antara 2 ad set.
+- Semua draf, tiada error. Menunggu Sir Publish.
