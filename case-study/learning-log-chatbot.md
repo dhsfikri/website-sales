@@ -14,6 +14,9 @@ Pengajaran dari chat sebenar antara chatbot dan prospek. Tiada nama atau nombor 
 | 4 Dis 2026 | Satu mesej panjang tanpa perenggan. Sir: ayat dah okay, cuma susunan perenggan dan perlu lebih pendek. | Respon / WHY / Soalan, setiap satu perenggan 1 ayat, pisah baris kosong. Maksimum 30 perkataan. | Bahagian 1: had 40 ke 30 perkataan, susunan perenggan wajib. Contoh chat ditulis semula dengan baris kosong. |
 | 4 Dis 2026 | Prospek hantar 3 mesej laju, bot balas 2 kali untuk 1 mesej dan ulang pembuka "Haah". | Balas sekali sahaja. | Tiada (isu platform, bukan rule). Cadangan: rate limit dalam Delivery & Limits. |
 | 4 Dis 2026 | Sir tambah salam dalam welcome message. Rule AI lama akan jawab salam kali kedua. | Welcome dah jawab salam, AI jangan jawab salam atau ulang intro, tunggu prospek jawab. | Bahagian 2: rule selepas welcome ditukar. |
+| 4 Dis 2026 | Lead dari iklan Click-to-WhatsApp hantar mesej automatik Meta "Hello! Can I get more info on this?". Bot balas English dan ulang soalan bisnes selepas welcome. | Sentiasa BM. Mesej automatik iklan dikira macam salam/hi: welcome dah jawab, tunggu prospek. | Bahagian 1: sentiasa BM. Bahagian 2: mesej automatik iklan. Cadangan: tukar mesej siap taip iklan ke BM dalam Ads Manager. |
+| 4 Dis 2026 | Lead coaching (team 14 orang, 2-3k lead sebulan) dah diserahkan kepada Sir, tapi dapat follow-up jualan "Tips ringkas" 3 jam kemudian. | Lead yang diserahkan kepada Sir: AI dipause, tiada follow-up automatik. | Tiada rule. Sir Pause AI secara manual, atau guna Human Takeover. |
+| 4 Dis 2026 | Balasan Sir dari app WhatsApp Business (voice note prospek) tak masuk inbox WaKlaud. | Bot perlu nampak balasan Sir. | Tiada rule. Balas dari inbox WaKlaud, Pause AI dulu, lapor kepada support WaKlaud. |
 
 ## Test tetap selepas setiap perubahan
 
@@ -21,3 +24,4 @@ Pengajaran dari chat sebenar antara chatbot dan prospek. Tiada nama atau nombor 
 |---|---|---|---|
 | 4 Dis 2026 | 6/6 lulus | 5/5 lulus | 3/3 lulus (gagal kali pertama, rule welcome diketatkan) |
 | 4 Dis 2026 (v2, 30 perkataan + perenggan) | 6/6 lulus | 5/5 lulus | 2/2 lulus |
+| 4 Dis 2026 (v3, BM + mesej iklan) | tidak diulang | 3/4 (gagal: link terus bawah "👇" tanpa baris kosong, itu memang format PAYMENT) | Mesej iklan English: 3/3 lulus |
