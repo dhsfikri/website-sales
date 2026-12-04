@@ -2,6 +2,15 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 4 Dis 2026 (petang)
+
+- AI Behaviour disusun semula ke 7 bahagian ikut turutan chat: Gaya & bahasa, Buka perbualan, Fact finding, Harga & tangga offer, Payment, Selepas beli, Serah kepada Sir Dharma. 7,649 ke 6,748 aksara. Salinan penuh: [chatbot-ai-behaviour.md](chatbot-ai-behaviour.md).
+- "Okay faham" dibuang dari senarai larangan. Rule baru: jangan mula dua mesej berturut-turut dengan pembuka yang sama.
+- Rule baru selepas welcome: prospek tulis salam/hi/test, bot balas "Waalaikumussalam ☺️" atau "Hai ☺️" sahaja, tak sebut "bot aktif".
+- Follow-up 24 jam pertama: rule lama "Appreciation 20 jam" dipadam oleh Sir. 3 rule baru live: jam ke-3 (tips jangan terus bagi harga), jam ke-10 (tips jawab mahal), jam ke-20 (Pain 3).
+- Cara update chatbot dipersetujui: pengajaran dari chat sebenar, Sir lulus setiap perubahan, log dalam [learning-log-chatbot.md](learning-log-chatbot.md).
+- Test: fashion 6/6, takaful 5/5, contact lama salam 3/3.
+
 ## 4 Dis 2026
 
 - Chatbot WaKlaud "Dharma - Closing Ebook" dilatih semula ikut cara ESKOBOT Sir: baca chat sebenar, cari punca, betulkan, test. Masalah yang dijumpai: balasan 150-200 perkataan, tegur prospek "serious", reka ciri warna Colored Brain, salah anggap pembeli dari orang lain sebagai customer.
