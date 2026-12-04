@@ -9,9 +9,14 @@ Pengajaran dari chat sebenar antara chatbot dan prospek. Tiada nama atau nombor 
 | 4 Dis 2026 | Contact lama beri salam, bot balas "Harap pagi ni berjalan lancar..." | Jawab salam dan salin intro welcome penuh. | Bahagian 2 Buka perbualan: intro contact lama. |
 | 4 Dis 2026 | Prospek tulis "Salam" atau "Hi..test". Welcome keluar, lepas tu bot hantar mesej kedua: satu ulang soalan bisnes dan sebut "Bot dah aktif ni..". (2 chat) | Balas "Waalaikumussalam ☺️" atau "Hai ☺️" sahaja, tunggu prospek jawab welcome. | Bahagian 2: rule baru selepas welcome. Cadangan: tambah salam dalam welcome message sendiri. |
 | 4 Dis 2026 | "Okay faham" diharamkan tanpa sebab kukuh. | Semua pembuka boleh, cuma jangan sama dua mesej berturut-turut. | Bahagian 1: rule pembuka. |
+| 4 Dis 2026 | Ulang 3 pilihan masalah dalam satu ayat panjang. | Senarai 1/2/3, satu baris setiap pilihan, supaya prospek boleh reply nombor. | Bahagian 3: tanya semula (b) guna senarai bernombor. |
+| 4 Dis 2026 | Ayat WHY ("prospek belum percaya") diulang dalam 2 mesej berturut-turut. (2 chat) | WHY sekali sahaja dalam satu chat. | Bahagian 1: susunan mesej, WHY sekali. |
+| 4 Dis 2026 | Satu mesej panjang tanpa perenggan. Sir: ayat dah okay, cuma susunan perenggan dan perlu lebih pendek. | Respon / WHY / Soalan, setiap satu perenggan 1 ayat, pisah baris kosong. Maksimum 30 perkataan. | Bahagian 1: had 40 ke 30 perkataan, susunan perenggan wajib. Contoh chat ditulis semula dengan baris kosong. |
+| 4 Dis 2026 | Prospek hantar 3 mesej laju, bot balas 2 kali untuk 1 mesej dan ulang pembuka "Haah". | Balas sekali sahaja. | Tiada (isu platform, bukan rule). Cadangan: rate limit dalam Delivery & Limits. |
 
 ## Test tetap selepas setiap perubahan
 
 | Tarikh | Fashion | Takaful (mahal → PREVIEW10) | Contact lama salam |
 |---|---|---|---|
 | 4 Dis 2026 | 6/6 lulus | 5/5 lulus | 3/3 lulus (gagal kali pertama, rule welcome diketatkan) |
+| 4 Dis 2026 (v2, 30 perkataan + perenggan) | 6/6 lulus | 5/5 lulus | 2/2 lulus |

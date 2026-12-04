@@ -2,6 +2,11 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 4 Dis 2026 (lewat petang)
+
+- AI Behaviour: had mesej turun ke 30 perkataan. Susunan wajib Respon / WHY / Soalan, setiap perenggan 1 ayat dipisah baris kosong. WHY sekali sahaja dalam satu chat. Tanya semula masalah guna senarai 1/2/3. Punca: chat sebenar (ayat dah okay kata Sir, cuma perenggan dan panjang).
+- Test: fashion 6/6, takaful 5/5, contact lama salam 2/2.
+
 ## 4 Dis 2026 (petang)
 
 - AI Behaviour disusun semula ke 7 bahagian ikut turutan chat: Gaya & bahasa, Buka perbualan, Fact finding, Harga & tangga offer, Payment, Selepas beli, Serah kepada Sir Dharma. 7,649 ke 6,748 aksara. Salinan penuh: [chatbot-ai-behaviour.md](chatbot-ai-behaviour.md).
