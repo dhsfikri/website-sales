@@ -34,3 +34,10 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 - Sales page dipindahkan ke dalam BCL (Custom HTML), bonus Group WhatsApp Pembeli ditambah.
 - Borang BCL dicipta dengan 17 item; Meta Pixel diaktifkan pada borang.
+
+### Poster baru masuk iklan (4 Dis 2026)
+- Draf WA5 & WA6 lama (poster lama) dibuang.
+- WA5 baru `120253038880460048` · "Nanti Saya Fikir": `ads/creative/iklan-wa-p1.png`, CTA merah terang.
+- WA6 baru `120253038880550048` · "Sangkut Dekat Mana 1-2-3": `ads/creative/iklan-wa-p2.png`, CTA merah terang.
+- Ad set kini ada 6 iklan (4 video + 2 poster), semua masih DRAF.
+- Sebelum Publish: pilih verified advertiser & sahkan nombor WhatsApp 014-771 1169 dalam Ads Manager.
