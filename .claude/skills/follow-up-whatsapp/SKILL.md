@@ -32,6 +32,10 @@ Disahkan oleh Sir Dharma pada 2 Dis 2026. Ikut semua peraturan di bawah. Jangan 
 - BM Malaysia santai: "nak", "ni", "je". Guna ".." untuk nada lembut.
 - JANGAN reka testimoni, hasil, case study atau statistik. Fakta hanya dari training data chatbot WaKlaud Sir.
 
+## Semakan akhir
+
+Sebelum beri ayat kepada Sir, semak dengan skill `humanizer` (`.claude/skills/humanizer/SKILL.md`): tiada dash panjang, tiada "bukan X, tapi Y", tiada ayat penutup yang ulang point, tiada ayat chatbot.
+
 ## Format output
 
 - Beri ayat dalam **code block** sebagai teks WhatsApp biasa (tiada markdown lain selain `*bold*`), supaya Sir terus copy dan paste.

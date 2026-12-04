@@ -2,6 +2,16 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 4 Dis 2026
+
+- Chatbot WaKlaud "Dharma - Closing Ebook" dilatih semula ikut cara ESKOBOT Sir: baca chat sebenar, cari punca, betulkan, test. Masalah yang dijumpai: balasan 150-200 perkataan, tegur prospek "serious", reka ciri warna Colored Brain, salah anggap pembeli dari orang lain sebagai customer.
+- AI Behaviour diringkaskan dan disusun semula (had 40 perkataan di atas, satu framework sahaja, terus ke harga bila dah tahu masalah dan bisnes).
+- 2 keyword rule (bot, bukan AI): soalan harga terus dapat format harga RM361/RM99/RM262; minta link terus dapat link BCL. "nak beli" tidak dijadikan keyword sebab padan dengan "tak nak beli".
+- Model chatbot ditukar oleh Sir dari Claude Haiku 4.5 ke claude-haiku-5-5. Lepas tukar, flow masalah, produk, harga, link lulus test.
+- Contact lama tak dapat welcome message, jadi bot sekarang salin ayat welcome Sir bila intro tiada dalam sejarah chat (punca: balasan "Harap pagi ni berjalan lancar" yang bunyi robot).
+- Peraturan humanizer (dari skill humanizer v4.0.0) ditambah ke AI Behaviour: tiada dash panjang, tiada "bukan X, tapi/cuma Y", tiada ayat chatbot, perkataan formal ditukar ke harian.
+- Skill humanizer dipasang dalam branch ni (sama dengan versi di main); skill follow-up-whatsapp kini rujuk humanizer untuk semakan akhir.
+
 ## 2 Dis 2026
 
 - Struktur follow-up WhatsApp disahkan Sir: headline hook, simple sharing (value), sentuh pain, offer solution, CTA general. Ayat follow-up Pain 3 disahkan dan direkod dalam [05-follow-up-whatsapp.md](05-follow-up-whatsapp.md).
