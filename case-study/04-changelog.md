@@ -2,6 +2,11 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 4 Dis 2026
+
+- Semua iklan di-OFF atas arahan Sir: "MIDDLE · Sales Website · Video Tips V2" (RM25/hari) dan "20Nov2026 | TOP | Tips Percuma | Traffic LPV" (RM8/hari) ditukar ke PAUSED. Tiada kempen ACTIVE dalam akaun.
+- Sebab: 3 dan 4 Dis ada traffic (45 LP view, RM45.30) tapi 0 checkout dan 0 jualan. Kumulatif 14 Nov–4 Dis: 12 jualan BCL (RM683.10) lawan ~RM872 belanja iklan (ROAS ~0.78). 5 daripada 12 jualan datang dari form Retarget (Preview10), tapi semua kempen retarget sudah PAUSED sebelum ini.
+
 ## 14 Nov 2026
 
 - Disediakan untuk retarget (minggu 2): form BCL "Preview Ebook 2026 (Retarget)" (ID 21730, /form/preview-ebook-2026), 17 item sama seperti form utama (semua dengan Protected Content), status OFF. Coupon terpakai untuk jumlah troli, jadi semua ebook & bundle dapat 10%. Page fokus isi kandungan sebenar 105 m/s (dibaca terus dari PDF), 4 petikan sebenar, siapa sesuai/tak sesuai, FAQ. Coupon PREVIEW10 (10%, ID 4343; asalnya INTIP10, ditukar kerana "intip" janggal) dicipta dalam keadaan tidak aktif dan dihadkan pada form ini sahaja.
