@@ -6,6 +6,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 - AI Behaviour: had mesej turun ke 30 perkataan. Susunan wajib Respon / WHY / Soalan, setiap perenggan 1 ayat dipisah baris kosong. WHY sekali sahaja dalam satu chat. Tanya semula masalah guna senarai 1/2/3. Punca: chat sebenar (ayat dah okay kata Sir, cuma perenggan dan panjang).
 - Test: fashion 6/6, takaful 5/5, contact lama salam 2/2.
+- Welcome message dikemas kini oleh Sir (salam di awal, nombor 1/2/3, jarak lepas "RM99 je."). Rule AI selepas welcome ditukar: jangan jawab salam lagi, tunggu prospek jawab.
 
 ## 4 Dis 2026 (petang)
 

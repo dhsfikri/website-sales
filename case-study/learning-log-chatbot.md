@@ -13,6 +13,7 @@ Pengajaran dari chat sebenar antara chatbot dan prospek. Tiada nama atau nombor 
 | 4 Dis 2026 | Ayat WHY ("prospek belum percaya") diulang dalam 2 mesej berturut-turut. (2 chat) | WHY sekali sahaja dalam satu chat. | Bahagian 1: susunan mesej, WHY sekali. |
 | 4 Dis 2026 | Satu mesej panjang tanpa perenggan. Sir: ayat dah okay, cuma susunan perenggan dan perlu lebih pendek. | Respon / WHY / Soalan, setiap satu perenggan 1 ayat, pisah baris kosong. Maksimum 30 perkataan. | Bahagian 1: had 40 ke 30 perkataan, susunan perenggan wajib. Contoh chat ditulis semula dengan baris kosong. |
 | 4 Dis 2026 | Prospek hantar 3 mesej laju, bot balas 2 kali untuk 1 mesej dan ulang pembuka "Haah". | Balas sekali sahaja. | Tiada (isu platform, bukan rule). Cadangan: rate limit dalam Delivery & Limits. |
+| 4 Dis 2026 | Sir tambah salam dalam welcome message. Rule AI lama akan jawab salam kali kedua. | Welcome dah jawab salam, AI jangan jawab salam atau ulang intro, tunggu prospek jawab. | Bahagian 2: rule selepas welcome ditukar. |
 
 ## Test tetap selepas setiap perubahan
 
