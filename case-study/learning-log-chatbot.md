@@ -33,3 +33,4 @@ Pengajaran dari chat sebenar antara chatbot dan prospek. Tiada nama atau nombor 
 | 5 Dis 2026 (v5, RM37 + upsell) | tidak diulang | Hartanah: tolak upsell → link Pakej Asas 5/5; "mahal" → tanya bajet 5/5 | tidak diulang |
 | 5 Dis 2026 (v6, 40 perkataan + 3 pakej) | tidak diulang | Cuckoo/follow up: semua bawah 40 perkataan, 3 pakej rekemen Toolkit, link betul 5/5 | tidak diulang |
 | 5 Dis 2026 (v7, upsell Toolkit + CTA statement) | tidak diulang | Cuckoo: 4/5 (gagal: jawapan "belajar apa" ~45 perkataan) | tidak diulang |
+| 5 Dis 2026 (v8, versi ringkas) | tidak diulang | Cuckoo: format harga, belajar apa, upsell, payment betul. "Mahal" → kod RM27 → link Asas betul. Gagal: contact tanpa welcome dapat ayat peringatan, bukan intro (syarat "intro ADA dalam sejarah chat" tercicir) | gagal |

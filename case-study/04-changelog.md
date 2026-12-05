@@ -2,6 +2,11 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 5 Dis 2026 (versi ringkas)
+
+- AI Behaviour ditulis semula: 9,032 ke 5,539 aksara. Rule bercanggah dibuang (soalan "ya?" vs CTA statement, "jangan senarai" vs format, 30 vs 40 perkataan, susunan Respon/WHY/Soalan untuk semua mesej). Contoh chat fashion dan rule kecil dibuang. Format tetap "belajar apa", larang "paling", payment salin tepat.
+- Test: flow utama lulus. Silap: syarat ayat peringatan tercicir, contact lama tanpa welcome tak dapat intro. Pembetulan menunggu kelulusan Sir.
+
 ## 5 Dis 2026 (lewat malam)
 
 - Upsell tukar dari Pakej Semua (+RM62) ke Pakej Toolkit (+RM30), sebab prospek perlukan follow up (keputusan Sir, pilihan A).
