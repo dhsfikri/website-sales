@@ -112,3 +112,6 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Deep Dive WA Retarget (pembeli, RM5): kekal OFF supaya bajet tak lebih RM33.
 - Jumlah bajet harian: RM30.
 - Bajet WA 014 naik RM20 → RM23. Jumlah harian kekal RM33 (WA 014 RM23 + BOTTOM WA RM10).
+- Setting audience baru (live):
+  - WA 014 Poster + Video: Advantage+ Audience + 4 LAL 1% (Pembeli Ebook, Kelas SD, Kenalan HP, Pelawat Web 30H), BM+EN, placement Feed+Story+Reels (sebelum: Poster Feed sahaja, Video Story sahaja). Exclude pembeli.
+  - BOTTOM WA retarget: semua custom audience (pelawat 14H/30H, mula bayar, video 50%/ThruPlay, IG/Page engaged, followers IG, liker page, kenalan HP, Kelas SD). Exclude pembeli.
