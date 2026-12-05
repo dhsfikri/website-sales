@@ -119,3 +119,4 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
   - WA10 · N2 "Kos dapat seorang customer: RM500?" (120253050472000048)
   - WA11 · N7 "Closing 3% → 6% = kos customer separuh" (120253050472550048)
   - WA7/WA8/WA9 (versi emosi) kekal PAUSED, tak guna. WA8 Surat Berhenti ditolak tuan: founder tak beli emosi, beli angka.
+- WA10 + WA11 ON (dalam semakan Meta). Seller WA1, WA3, WA5, WA6 PAUSED. WA 014 kini 100% founder: WA10, WA11, WA4 K1, WA2. Ad set Poster tiada iklan aktif (bajet CBO pergi ke Video).
