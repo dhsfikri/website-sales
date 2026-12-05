@@ -2,6 +2,11 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 5 Dis 2026
+
+- AI Behaviour: rule selepas welcome ditukar. Dulu "JANGAN balas apa-apa" (bot keluar fallback "Maaf, boleh ulang..."). Sekarang bot balas satu peringatan dengan arahan + sebab: "Reply nombor 1, 2 atau 3 je ya ☺️ / Senang saya tunjuk flow closing yang kena dengan masalah tu." Welcome kekal ada soalan. 7,230 ke 7,320 aksara.
+- Test: 4/4 lulus. Pantau chat iklan sebenar 2 hingga 3 hari.
+
 ## 4 Dis 2026 (lewat petang)
 
 - AI Behaviour: had mesej turun ke 30 perkataan. Susunan wajib Respon / WHY / Soalan, setiap perenggan 1 ayat dipisah baris kosong. WHY sekali sahaja dalam satu chat. Tanya semula masalah guna senarai 1/2/3. Punca: chat sebenar (ayat dah okay kata Sir, cuma perenggan dan panjang).
