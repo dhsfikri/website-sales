@@ -115,3 +115,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Setting audience baru (live):
   - WA 014 Poster + Video: Advantage+ Audience + 4 LAL 1% (Pembeli Ebook, Kelas SD, Kenalan HP, Pelawat Web 30H), BM+EN, placement Feed+Story+Reels (sebelum: Poster Feed sahaja, Video Story sahaja). Exclude pembeli.
   - BOTTOM WA retarget: semua custom audience (pelawat 14H/30H, mula bayar, video 50%/ThruPlay, IG/Page engaged, followers IG, liker page, kenalan HP, Kelas SD). Exclude pembeli.
+- Fokus founder (angka: untung rugi, ROI). Iklan baru dalam WA 014 Video, publish PAUSED:
+  - WA10 · N2 "Kos dapat seorang customer: RM500?" (120253050472000048)
+  - WA11 · N7 "Closing 3% → 6% = kos customer separuh" (120253050472550048)
+  - WA7/WA8/WA9 (versi emosi) kekal PAUSED, tak guna. WA8 Surat Berhenti ditolak tuan: founder tak beli emosi, beli angka.
