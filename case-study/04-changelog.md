@@ -2,6 +2,15 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 6 Dis 2026
+
+- Strategi harga baru (Sir): fokus jual Pakej Toolkit RM67 untuk semua prospek. RM37 hanya bila prospek tanya murah atau masih tak mampu lepas kod (sebab: RM37 cuma skrip closing, tiada follow up dan rejection). RM99 cuma dimaklumkan dalam mesej payment. Upsell RM37 ke RM67 dibuang.
+- Reminder lepas greeting (tulisan Sir): "Tolong saya reply antara diatas, yang mana paling serius ya ☺️ / Harini kita ada offer special untuk Team Sales Baru, ada pakej bermula RM67 sahaja."
+- Senarai 1/2/3 disync dengan welcome baru (bluetick, tak berani closing, follow up). WHY hanya untuk follow up (tiada WHY dalam training data untuk 1 dan 2).
+- Format baru: harga Toolkit, 3 pakej (rekemen Toolkit), belajar apa, murah, kod RM57, payment dengan baris RM99.
+- Rate limit dicadangkan 1 balasan / 30 saat (Sir set di dashboard).
+- Test: 5/5, 4/4.
+
 ## 5 Dis 2026 (versi ringkas)
 
 - AI Behaviour ditulis semula: 9,032 ke 5,539 aksara. Rule bercanggah dibuang (soalan "ya?" vs CTA statement, "jangan senarai" vs format, 30 vs 40 perkataan, susunan Respon/WHY/Soalan untuk semua mesej). Contoh chat fashion dan rule kecil dibuang. Format tetap "belajar apa", larang "paling", payment salin tepat.
