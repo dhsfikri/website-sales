@@ -2,6 +2,12 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 5 Dis 2026 (malam)
+
+- Had 40 perkataan setiap mesej, termasuk harga dan upsell (intro contact lama sahaja dikecualikan). Punca: mesej harga ~90 perkataan dalam chat sebenar.
+- Format harga Asas dan upsell dipendekkan. Format 3 pakej baru (Asas RM37, Toolkit RM67, Semua RM99) bila prospek tanya pakej atau harga, rekemen satu ikut keadaan. Larang catatan dalaman AI dan soalan "yang mana satu".
+- Test 5/5. Belum: Sir tukar keyword rule harga ke format 3 pakej, dan set Rate limit (bot balas setiap mesej bila prospek hantar beberapa serentak).
+
 ## 5 Dis 2026 (tengah hari)
 
 - Strategi harga baru (keputusan Sir): mula dengan Pakej Asas RM37 (Ebook 2026), upsell sekali ke Pakej Semua Ebook RM99 ("Tambah RM62 je") sebelum hantar link. Isi pakej disenaraikan dulu, baru harga. Kod PREVIEW10 untuk Asas jadi RM27, dan tiada upsell kalau bajet ketat. Toolkit tak ditawarkan oleh bot.
