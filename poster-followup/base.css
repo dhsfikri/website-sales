@@ -1,0 +1,23 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;font-family:Inter,sans-serif;background:#0B1F17;color:#F4F1E8;position:relative;overflow:hidden}
+.glow{position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,#1F6B47 0%,rgba(11,31,23,0) 65%);top:-300px;right:-300px}
+.glow2{position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,#3a2f0b 0%,rgba(11,31,23,0) 65%);bottom:-250px;left:-250px}
+.wrap{position:relative;padding:72px 76px}
+.tag{display:inline-block;background:#F5C542;color:#0B1F17;font-weight:800;font-size:26px;letter-spacing:2px;padding:12px 22px;border-radius:8px}
+h1{font-family:'Inter Display',Inter;font-weight:900;font-size:84px;line-height:.98;margin-top:30px;letter-spacing:-2px}
+h1 span{color:#5BE39B}
+.lbl{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:28px;letter-spacing:1px;margin:34px 0 14px}
+.lbl i{font-style:normal;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px}
+.x i{background:#E8573F;color:#fff}.x{color:#F29a8a}
+.ok i{background:#5BE39B;color:#0B1F17}.ok{color:#5BE39B}
+.chat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:20px 24px;display:flex;flex-direction:column;gap:10px}
+.b{max-width:80%;font-size:30px;line-height:1.3;padding:14px 20px;border-radius:18px}
+.in{background:#24352d;align-self:flex-start;border-top-left-radius:4px}
+.out{background:#1F6B47;align-self:flex-end;border-top-right-radius:4px}
+.dim{opacity:.55}
+.note{font-size:28px;color:#C9D6CF;margin-top:18px}
+.foot{position:absolute;left:76px;right:76px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font-size:26px;color:#9DB2A7;border-top:1px solid rgba(255,255,255,.15);padding-top:22px}
+.foot b{color:#F5C542;font-size:30px}
+.cov{position:absolute;right:76px;bottom:140px;display:flex}
+.cov img{height:200px;border-radius:8px;box-shadow:0 18px 40px rgba(0,0,0,.55);border:2px solid rgba(255,255,255,.25);margin-left:-40px}
+.cov img.f{height:230px;z-index:2;position:relative}
