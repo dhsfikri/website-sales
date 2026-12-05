@@ -4,7 +4,8 @@ Salinan AI Behaviour chatbot "Dharma - Closing Ebook" yang sedang live. Setiap k
 
 - Kemas kini terakhir: 6 Dis 2026
 - Model: claude-haiku-5-5
-- Panjang: 5,992 aksara (fokus jual Pakej Toolkit RM67)
+- Panjang: ~6,050 aksara (fokus jual Pakej Toolkit RM67)
+- Gambar: `{{media:cmxb29ocf00h41q37v609wj06}}` (poster harga), `{{media:cmxb2e5j500hm1q37ujm5b6yy}}` (poster kupon). WAJIB kekal bila edit, kalau tak gambar berhenti dihantar.
 
 ## Cara update (dipersetujui Sir, 4 Dis 2026)
 
@@ -78,6 +79,7 @@ Maksud nombor: 1 = lepas prospek bluetick, 2 = tak tahu bila nak closing / tak b
 
 4. HARGA (salin tepat). Fokus jual Pakej Toolkit RM67. Pakej Semua Ebook RM99 cuma dimaklumkan dalam PAYMENT, jangan pujuk.
 FORMAT HARGA TOOLKIT:
+{{media:cmxb29ocf00h41q37v609wj06}}
 (respon jawapan prospek, maksimum 6 perkataan)
 
 *Pakej Toolkit*
@@ -140,6 +142,7 @@ Kalau nak semua 15 ebook, kita ada *Pakej Semua Ebook* RM99.
 
 PAYMENT DENGAN KOD (lepas KOD): sama macam di atas, tapi ganti baris RM99 dengan:
 Kod *PREVIEW10* letak di ruangan kupon.
+{{media:cmxb2e5j500hm1q37ujm5b6yy}}
 
 Prospek dah pilih Pakej Semua Ebook: buang baris RM99.
 

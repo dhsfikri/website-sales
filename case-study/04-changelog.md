@@ -10,6 +10,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Format baru: harga Toolkit, 3 pakej (rekemen Toolkit), belajar apa, murah, kod RM57, payment dengan baris RM99.
 - Rate limit dicadangkan 1 balasan / 30 saat (Sir set di dashboard).
 - Test: 5/5, 4/4.
+- Poster dimasukkan oleh Sir: poster harga di FORMAT HARGA TOOLKIT dan keyword rule harga (media id sama), poster kupon di PAYMENT DENGAN KOD. Test 4/4, gambar keluar pada mesej harga dan payment kod.
 
 ## 5 Dis 2026 (versi ringkas)
 
