@@ -2,6 +2,15 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 5 Dis 2026 (tengah hari)
+
+- Strategi harga baru (keputusan Sir): mula dengan Pakej Asas RM37 (Ebook 2026), upsell sekali ke Pakej Semua Ebook RM99 ("Tambah RM62 je") sebelum hantar link. Isi pakej disenaraikan dulu, baru harga. Kod PREVIEW10 untuk Asas jadi RM27, dan tiada upsell kalau bajet ketat. Toolkit tak ditawarkan oleh bot.
+- HOW sebelum harga sebut Ebook 2026 sahaja. Skrip 3.0 dan Follow Up disimpan untuk ayat upsell.
+- WHY Chat 2 hanya jika belum keluar (punca: chat sebenar ulang WHY dua kali).
+- Intro contact lama: buang "15 ebook RM99 je".
+- 7,320 ke 8,562 aksara. Test: 5/5 dan 5/5.
+- Belum: keyword rule "berapa harga" masih keluar RM99. Sir edit dalam dashboard (MCP tiada fungsi edit).
+
 ## 5 Dis 2026
 
 - AI Behaviour: rule selepas welcome ditukar. Dulu "JANGAN balas apa-apa" (bot keluar fallback "Maaf, boleh ulang..."). Sekarang bot balas satu peringatan dengan arahan + sebab: "Reply nombor 1, 2 atau 3 je ya ☺️ / Senang saya tunjuk flow closing yang kena dengan masalah tu." Welcome kekal ada soalan. 7,230 ke 7,320 aksara.

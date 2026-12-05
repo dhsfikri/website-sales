@@ -18,6 +18,7 @@ Pengajaran dari chat sebenar antara chatbot dan prospek. Tiada nama atau nombor 
 | 4 Dis 2026 | Lead coaching (team 14 orang, 2-3k lead sebulan) dah diserahkan kepada Sir, tapi dapat follow-up jualan "Tips ringkas" 3 jam kemudian. | Lead yang diserahkan kepada Sir: AI dipause, tiada follow-up automatik. | Tiada rule. Sir Pause AI secara manual, atau guna Human Takeover. |
 | 4 Dis 2026 | Balasan Sir dari app WhatsApp Business (voice note prospek) tak masuk inbox WaKlaud. | Bot perlu nampak balasan Sir. | Tiada rule. Balas dari inbox WaKlaud, Pause AI dulu, lapor kepada support WaKlaud. |
 | 5 Dis 2026 | Lepas welcome, prospek beri salam. Bot balas "Maaf, boleh ulang atau terangkan sikit lagi? 😊" (kemungkinan fallback platform bila AI disuruh "JANGAN balas apa-apa"). | Ingatkan prospek jawab soalan welcome, dengan arahan + sebab. | Rule "JANGAN balas apa-apa" diganti: balas tepat "Reply nombor 1, 2 atau 3 je ya ☺️ / Senang saya tunjuk flow closing yang kena dengan masalah tu." |
+| 5 Dis 2026 | Harga keluar sebelum prospek tahu apa dia dapat. WHY diulang dua kali (chat 2 dan 3). | Isi dulu baru harga. WHY sekali je. | Strategi baru: mula Pakej Asas RM37 dengan senarai isi, upsell sekali ke RM99 sebelum link. HOW sebut Ebook 2026 sahaja. WHY Chat 2 hanya jika belum keluar. Toolkit tak ditawarkan. |
 
 ## Test tetap selepas setiap perubahan
 
@@ -27,3 +28,4 @@ Pengajaran dari chat sebenar antara chatbot dan prospek. Tiada nama atau nombor 
 | 4 Dis 2026 (v2, 30 perkataan + perenggan) | 6/6 lulus | 5/5 lulus | 2/2 lulus |
 | 4 Dis 2026 (v3, BM + mesej iklan) | tidak diulang | 3/4 (gagal: link terus bawah "👇" tanpa baris kosong, itu memang format PAYMENT) | Mesej iklan English: 3/3 lulus |
 | 5 Dis 2026 (v4, ayat peringatan) | tidak diulang | tidak diulang | Iklan English + salam lepas intro + "Fashion, 1": 4/4 lulus |
+| 5 Dis 2026 (v5, RM37 + upsell) | tidak diulang | Hartanah: tolak upsell → link Pakej Asas 5/5; "mahal" → tanya bajet 5/5 | tidak diulang |
