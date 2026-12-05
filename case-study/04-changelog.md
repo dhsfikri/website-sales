@@ -2,6 +2,13 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 5 Dis 2026 (lewat malam)
+
+- Upsell tukar dari Pakej Semua (+RM62) ke Pakej Toolkit (+RM30), sebab prospek perlukan follow up (keputusan Sir, pilihan A).
+- CTA harga, upsell dan kod jadi statement: "Boleh kan saya hantar link sekarang." / "Boleh kan saya upgrade ke pakej ni."
+- Senarai Pakej Asas ikut isi sebenar Ebook 2026, buang target dan formula 1-4-6-10. Jawapan "belajar apa": satu isi spesifik, sebut jadual follow up ada dalam Toolkit.
+- Test 4/5 (jawapan "belajar apa" 45 perkataan).
+
 ## 5 Dis 2026 (malam)
 
 - Had 40 perkataan setiap mesej, termasuk harga dan upsell (intro contact lama sahaja dikecualikan). Punca: mesej harga ~90 perkataan dalam chat sebenar.
