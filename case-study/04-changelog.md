@@ -104,3 +104,10 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 - Sales page dipindahkan ke dalam BCL (Custom HTML), bonus Group WhatsApp Pembeli ditambah.
 - Borang BCL dicipta dengan 17 item; Meta Pixel diaktifkan pada borang.
+
+## 5 Dis 2026 — Stop iklan website, semua ke WhatsApp
+- TOP (Traffic LPV, RM8) dan MIDDLE (Sales Website, RM25): PAUSED. Tiada lagi iklan ke sales page.
+- Kempen WA 014 Broad (RM20/hari, 6 iklan WA1–WA6): kekal ON.
+- BOTTOM Retarget WhatsApp (RM10/hari): ON semula. Iklan ON: MID M1 (14 chat @RM4.01, terbaik), MID M2, BOT T4, BOT T1.
+- Deep Dive WA Retarget (pembeli, RM5): kekal OFF supaya bajet tak lebih RM33.
+- Jumlah bajet harian: RM30.
