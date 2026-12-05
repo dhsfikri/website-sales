@@ -111,3 +111,4 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - BOTTOM Retarget WhatsApp (RM10/hari): ON semula. Iklan ON: MID M1 (14 chat @RM4.01, terbaik), MID M2, BOT T4, BOT T1.
 - Deep Dive WA Retarget (pembeli, RM5): kekal OFF supaya bajet tak lebih RM33.
 - Jumlah bajet harian: RM30.
+- Bajet WA 014 naik RM20 → RM23. Jumlah harian kekal RM33 (WA 014 RM23 + BOTTOM WA RM10).
