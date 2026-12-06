@@ -5,6 +5,10 @@ description: Tulis ayat follow-up WhatsApp untuk prospek Sir Dharma (ebook closi
 
 # Follow-up WhatsApp ala Sir Dharma
 
+## Kemas kini 6 Dis 2026: follow up automatik chatbot
+
+Untuk rule follow up dalam chatbot WaKlaud (FU1-FU3), Sir pilih format lebih pendek: maksimum 40 perkataan, 3 perenggan, satu teknik closing + CTA statement "Boleh kan saya hantar link sekarang." Gambar poster dari `poster-followup/`. Teknik tanya harga (Sir): tanya keperluan dulu, bagi harga, lepas tu letak reward dan dateline. Lihat skill `chatbot-waklaud`.
+
 Disahkan oleh Sir Dharma pada 2 Dis 2026. Ikut semua peraturan di bawah. Jangan kembali ke gaya lama.
 
 ## Struktur wajib (5 bahagian, ikut turutan)
