@@ -125,3 +125,11 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - PAUSED: WA2 Owner Team (RM4.34, 0 chat), WA11 N7 Closing 3%→6% (RM10.00, 0 chat walaupun CTR 5–7%), BOT T1 Tips Harga (RM15.13, 0 chat), BOT T4 Lepas Harga (RM10.25, 1 chat).
 - Kekal ON: WA10 N2 Kos Customer RM500 (2 chat @RM3.82 hari pertama), WA4 K1 (1 chat @RM3.73), M1 Skrip Harga (17 chat @~RM4), M2 Owner 3 Nombor (1 chat, RM6.22).
 - 5 Dis: RM36.05, 5 chat, 9 lead WaKlaud, 0 jualan BCL.
+
+## 6 Dis 2026 (petang) · V7 fast pace: TOP traffic + R5 retarget (PAUSED)
+- Campaign baru **TOP 015 Traffic Kalkulator V7** (120253061586980048), objektif Traffic, CBO RM7/hari, optimize Landing Page View. Status PAUSED.
+  - Ad set 120253061587450048: MY, 25-65, A+ Audience + 4 LAL 1%, BM+EN, Feed/Story/Reels, exclude pembeli. Advertiser disahkan.
+  - Link: sales page v2 `/form/ebook-sirdharma` (ada kalkulator) + UTM `utm_campaign=top015&utm_content=v7-t1..t4`.
+  - Iklan T1 Jujur, T2 Berapa, T3 97 pergi mana, T4 RM10 vs RM333. Video 4:5 untuk Feed, 9:16 untuk Story/Reels.
+- BOTTOM retarget: tambah R5 V7 3 Nombor (WA) PAUSED. RT WA10 dan RT WA5 publish PAUSED. Draf RT WA4 K1 dibuang (sudut gaji staf ditolak).
+- Belum ubah: bajet retarget masih RM10, WA 014 masih ON (RM23). Ditukar serentak bila tuan kata "on" supaya jumlah kekal ≤ RM33.
