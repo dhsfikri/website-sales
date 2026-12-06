@@ -120,3 +120,8 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
   - WA11 · N7 "Closing 3% → 6% = kos customer separuh" (120253050472550048)
   - WA7/WA8/WA9 (versi emosi) kekal PAUSED, tak guna. WA8 Surat Berhenti ditolak tuan: founder tak beli emosi, beli angka.
 - WA10 + WA11 ON (dalam semakan Meta). Seller WA1, WA3, WA5, WA6 PAUSED. WA 014 kini 100% founder: WA10, WA11, WA4 K1, WA2. Ad set Poster tiada iklan aktif (bajet CBO pergi ke Video).
+
+## 6 Dis 2026 — Pause iklan tak perform
+- PAUSED: WA2 Owner Team (RM4.34, 0 chat), WA11 N7 Closing 3%→6% (RM10.00, 0 chat walaupun CTR 5–7%), BOT T1 Tips Harga (RM15.13, 0 chat), BOT T4 Lepas Harga (RM10.25, 1 chat).
+- Kekal ON: WA10 N2 Kos Customer RM500 (2 chat @RM3.82 hari pertama), WA4 K1 (1 chat @RM3.73), M1 Skrip Harga (17 chat @~RM4), M2 Owner 3 Nombor (1 chat, RM6.22).
+- 5 Dis: RM36.05, 5 chat, 9 lead WaKlaud, 0 jualan BCL.
