@@ -133,3 +133,4 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
   - Iklan T1 Jujur, T2 Berapa, T3 97 pergi mana, T4 RM10 vs RM333. Video 4:5 untuk Feed, 9:16 untuk Story/Reels.
 - BOTTOM retarget: tambah R5 V7 3 Nombor (WA) PAUSED. RT WA10 dan RT WA5 publish PAUSED. Draf RT WA4 K1 dibuang (sudut gaji staf ditolak).
 - Belum ubah: bajet retarget masih RM10, WA 014 masih ON (RM23). Ditukar serentak bila tuan kata "on" supaya jumlah kekal ≤ RM33.
+- **ON (6 Dis, atas arahan tuan "ok on"):** TOP 015 ACTIVE RM7. WA 014 PAUSED. Retarget bajet RM10 → RM25. R5, RT WA10, RT WA5 ACTIVE (M1, M2 kekal). Jumlah RM32/hari.
