@@ -12,7 +12,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Test: 5/5, 4/4.
 - Poster dimasukkan oleh Sir: poster harga di FORMAT HARGA TOOLKIT dan keyword rule harga (media id sama), poster kupon di PAYMENT DENGAN KOD. Test 4/4, gambar keluar pada mesej harga dan payment kod.
 
-- Follow up dinaik taraf: 3 rule baru (no reply, 180/420/600 min, jam ke-3, 10, 20). Ayat bawah 40 perkataan, CTA statement. FU1 ikut teknik Sir: tanya keperluan dulu, bagi harga, kemudian reward + dateline. FU2 jangan terus diskaun. FU3 jangan berhenti follow up (80% jualan lepas 5 hingga 12 interaksi). Poster `poster-followup/fu1-3.png` untuk Sir attach di dashboard. 3 rule lama perlu Sir matikan supaya tak hantar dua kali.
+- Follow up dinaik taraf: 3 rule baru (no reply, 180/420/600 min, jam ke-3, 10, 20). Ayat bawah 40 perkataan, CTA statement. FU1 ikut teknik Sir: tanya keperluan dulu, bagi harga, kemudian reward + dateline. FU2 jangan terus diskaun. FU3 jangan berhenti follow up (80% jualan lepas 5 hingga 12 interaksi). Poster `poster-followup/fu1-3.png` untuk Sir attach di dashboard. 3 rule lama dah dipadam oleh Sir. Gambar dah diattach oleh Sir, dan FU3 ada butang.
 
 ## 5 Dis 2026 (versi ringkas)
 
