@@ -12,6 +12,8 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Test: 5/5, 4/4.
 - Poster dimasukkan oleh Sir: poster harga di FORMAT HARGA TOOLKIT dan keyword rule harga (media id sama), poster kupon di PAYMENT DENGAN KOD. Test 4/4, gambar keluar pada mesej harga dan payment kod.
 
+- Follow up dinaik taraf: 3 rule baru (no reply, 180/420/600 min, jam ke-3, 10, 20). Ayat bawah 40 perkataan, CTA statement. FU1 ikut teknik Sir: tanya keperluan dulu, bagi harga, kemudian reward + dateline. FU2 jangan terus diskaun. FU3 jangan berhenti follow up (80% jualan lepas 5 hingga 12 interaksi). Poster `poster-followup/fu1-3.png` untuk Sir attach di dashboard. 3 rule lama perlu Sir matikan supaya tak hantar dua kali.
+
 ## 5 Dis 2026 (versi ringkas)
 
 - AI Behaviour ditulis semula: 9,032 ke 5,539 aksara. Rule bercanggah dibuang (soalan "ya?" vs CTA statement, "jangan senarai" vs format, 30 vs 40 perkataan, susunan Respon/WHY/Soalan untuk semua mesej). Contoh chat fashion dan rule kecil dibuang. Format tetap "belajar apa", larang "paling", payment salin tepat.
