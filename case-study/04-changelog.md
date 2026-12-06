@@ -15,6 +15,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - Follow up dinaik taraf: 3 rule baru (no reply, 180/420/600 min, jam ke-3, 10, 20). Ayat bawah 40 perkataan, CTA statement. FU1 ikut teknik Sir: tanya keperluan dulu, bagi harga, kemudian reward + dateline. FU2 jangan terus diskaun. FU3 jangan berhenti follow up (80% jualan lepas 5 hingga 12 interaksi). Poster `poster-followup/fu1-3.png` untuk Sir attach di dashboard. 3 rule lama dah dipadam oleh Sir. Gambar dah diattach oleh Sir, dan FU3 ada butang.
 
 - Semakan chat 6 Dis: bot guna senarai 1/2/3 versi lama (salin dari intro lama dalam memori chat), dan ulang soalan masalah bila prospek jawab "tak tahu", dengan "paling". Dibetulkan (Sir luluskan): langkah 1 fact finding ada senarai baru salin tepat ("Takpe.. antara 3 ni, mana yang team selalu hadap?"), dan "tak tahu / tak pasti / ni apa" terus ke soalan bisnes. Test 4/5 (gagal: "paling dekat" bila prospek tak tahu bisnes).
+- Pembetulan kecil (Sir luluskan): "Bagus" dilarang dalam apa-apa bentuk. Prospek tak tahu bisnes: "Takpe.. team jual produk atau servis apa ya?". Test 5/5.
 
 ## 5 Dis 2026 (versi ringkas)
 
