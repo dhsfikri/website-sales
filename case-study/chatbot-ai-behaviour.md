@@ -5,7 +5,7 @@ Salinan AI Behaviour chatbot "Dharma - Closing Ebook" yang sedang live. Setiap k
 - Kemas kini terakhir: 6 Dis 2026
 - Model: claude-haiku-5-5
 - Panjang: ~6,050 aksara (fokus jual Pakej Toolkit RM67)
-- Gambar: `{{media:cmxb29ocf00h41q37v609wj06}}` (poster harga), `{{media:cmxb2e5j500hm1q37ujm5b6yy}}` (poster kupon). WAJIB kekal bila edit, kalau tak gambar berhenti dihantar.
+- Gambar AI Behaviour: `{{media:cmxb29ocf00h41q37v609wj06}}` (poster harga Toolkit), `{{media:cmxb2e5j500hm1q37ujm5b6yy}}` (poster kupon). WAJIB kekal bila edit, kalau tak gambar berhenti dihantar.
 
 ## Cara update (dipersetujui Sir, 4 Dis 2026)
 
@@ -16,15 +16,24 @@ Salinan AI Behaviour chatbot "Dharma - Closing Ebook" yang sedang live. Setiap k
 5. Lepas simpan, run 3 test tetap: fashion (masalah ke link), takaful (mahal, betul, PREVIEW10, link), contact lama beri salam.
 6. Rekod pengajaran dalam [learning-log-chatbot.md](learning-log-chatbot.md), tanpa nama atau nombor prospek.
 
-## Follow-up 24 jam pertama (live)
+## Keyword rules (live)
 
-| Bila | Delay | Isi |
+| Keyword | Balasan | Gambar |
 |---|---|---|
-| Jam ke-3 | 180 min | Tips: prospek tanya harga, jangan terus bagi. Tanya dulu "Nak guna untuk apa ya?" |
-| Jam ke-10 | 420 min | Tips: prospek kata "mahal", tanya "Produk tadi semua okay kan? Cuma part bajet je ya?" |
-| Jam ke-20 | 600 min | Pain 3 follow up (versi disahkan 2 Dis, lihat [05-follow-up-whatsapp.md](05-follow-up-whatsapp.md)) |
+| berapa harga, harga pakej, how much, price, dll | Ni pakej yang ada ya ☺️ Untuk team sales baru, saya cadang *Pakej Toolkit* RM67. Boleh kan saya hantar link *Pakej Toolkit*. | `{{media:cmxb29o7j00h31q37y6g1mh0o}}` (poster 3 pakej) |
+| hantar link, nak link, link bayar, cara bayar, dll | Ni link dia ya 👇 https://sweetcactusenterprise.bcl.my/form/sd-wa Pilih pakej yang kita bincang tadi, dan isi emel betul2 sebab ebook dihantar terus ke emel. Kalau ada kod diskaun, masukkan di ruangan kupon ya. | tiada |
 
-Delay dikira dari mesej terakhir dalam chat, jadi 180 + 420 + 600 = jam ke-3, ke-10, ke-20.
+## Follow-up 24 jam pertama (live, 6 Dis 2026)
+
+Trigger: No reply, free-form (dalam 24 jam). Gambar diattach oleh Sir dalam ruangan "Image or voice note" (tool tak tunjuk gambar ni). Poster: [`poster-followup/`](../poster-followup/).
+
+| Rule | Delay | Ayat | Poster |
+|---|---|---|---|
+| FU1 3 jam - Tanya keperluan, reward + dateline | 180 min | Tips closing harini ☺️ Prospek tanya harga, tanya keperluan dulu. / Lepas bagi harga, letak reward dan dateline. Contoh: "Ambil sebelum 12 malam ni, free postage." / Flow penuh ada dalam *Pakej Toolkit*. Boleh kan saya hantar link sekarang. | fu1.png |
+| FU2 10 jam - Jangan terus diskaun | 420 min | Prospek kata "Mahal"? Jangan terus bagi diskaun. / Tanya dulu: "Isi tadi semua okay kan? Cuma part bajet je ya?" / Ni salah satu dari 10 Framework Handle Rejection. Boleh kan saya hantar link sekarang. | fu2.png |
+| FU3 20 jam - Jangan berhenti follow up | 600 min | Prospek senyap? Jangan berhenti lepas 1 atau 2 kali. / 80% jualan berlaku lepas 5 hingga 12 interaksi. / Jadual 9x follow up ayat siap ada dalam *Pakej Toolkit*. Boleh kan saya hantar link sekarang. (ada butang) | fu3.png |
+
+Delay dikira dari mesej terakhir dalam chat, jadi 180 + 420 + 600 = jam ke-3, ke-10, ke-20. Teknik FU1 ikut Sir: tanya keperluan, bagi harga, kemudian reward + dateline. 3 rule lama (tips harga, tips mahal, pain follow up 2 Dis) dah dipadam oleh Sir.
 
 ## Teks penuh
 
