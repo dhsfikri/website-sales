@@ -8,7 +8,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
   - OFF: MID M1 Skrip Harga (RM21.52, 0 chat pada 7 Dis), MID M2 Owner 3 Nombor, R5 V7 3 Nombor, RT WA5 Poster Nanti Saya Fikir.
   - Kekal ON: RT WA10 Kos Customer RM500 (RM8.28, 2 chat = RM4.14 se-chat, paling murah).
   - ON 5 iklan V5 baru (CTA WhatsApp, video 9:16 untuk story/reels, 4:5 untuk feed, semua Advantage+ creative OFF): V5-A Testimoni Sanggul, V5-B Follow Up Sampai Beli, V5-C Ubah Cara Bagi Harga, V5-E Testimoni Bluetick, V5-E2 Bluetick Pendek. Status: dalam semakan Meta.
-  - Belum diputuskan: ON balik Andromeda Test (RM9.85 se-chat) pada RM23 sehari.
+  - Andromeda Test (04Dis2026 | WA 014) di-ON balik dengan bajet sedia ada RM23 sehari (Sir: "guna jer bajet sedia ada"). Iklan yang jalan: WA10 Kos Customer RM500, WA4 Gaji Staf Sales Separuh.
 
 ## 7 Dis 2026
 
