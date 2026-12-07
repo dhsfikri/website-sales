@@ -2,6 +2,13 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 7 Dis 2026
+
+- Semakan chat 6-7 Dis: 0 lead baru hari ni (semalam 3), 0 jualan BCL 5-7 Dis. 2 prospek dah dapat link tapi belum bayar (seorang minta kupon). Ayat follow up manual diberi kepada Sir.
+- AI Behaviour (Sir luluskan, 6,438 ke 6,758 aksara): larang sebut target / formula lead / angka lead (bot jawab "RM1,000 sehari perlukan 110 lead" dalam 1 chat); prospek tanya cara cari lead diserah kepada Sir. Prospek minta kod / kupon / diskaun terus dapat KOD (bot tanya "cuma bajet?" walaupun prospek minta kupon). Test 4/5 (gagal: "paling" dalam intro salin tepat, bukan silap).
+- Belum (cadangan, Sir buat dalam dashboard): FU2 dan FU3 masih tanya "Boleh kan saya hantar link sekarang" walaupun link dah dihantar (2 chat). Cadangan baris akhir: "Link Pakej Toolkit ada atas, atau reply je saya hantar semula." Follow up keluar 12-3 pagi sebab working hours OFF.
+- Meta Ads (akaun 1235454997962640), 30 Nov-7 Dis: Retarget WhatsApp (ACTIVE, RM25/hari) RM44.65, 4 chat (RM11.16/chat). Andromeda Test RM100 (PAUSED) RM49.24, 5 chat (RM9.85/chat). Sales Website V2 (PAUSED) RM112.28, 1 purchase. Traffic Kalkulator V7 (ACTIVE, RM7/hari) RM6.71, 53 LPV. Tips Percuma LPV (PAUSED) RM34.54, 111 LPV.
+
 ## 6 Dis 2026
 
 - Strategi harga baru (Sir): fokus jual Pakej Toolkit RM67 untuk semua prospek. RM37 hanya bila prospek tanya murah atau masih tak mampu lepas kod (sebab: RM37 cuma skrip closing, tiada follow up dan rejection). RM99 cuma dimaklumkan dalam mesej payment. Upsell RM37 ke RM67 dibuang.
