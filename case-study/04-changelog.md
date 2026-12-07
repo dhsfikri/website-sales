@@ -2,6 +2,14 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 8 Dis 2026
+
+- Meta Ads retarget (kempen "25Nov2026 | BOTTOM | Retarget Video + Pelawat | WhatsApp", RM25 sehari): Sir minta retarget guna video V5 sahaja (bukan motion graphic V6/V7/BigHook) dan OFF iklan lead mahal.
+  - OFF: MID M1 Skrip Harga (RM21.52, 0 chat pada 7 Dis), MID M2 Owner 3 Nombor, R5 V7 3 Nombor, RT WA5 Poster Nanti Saya Fikir.
+  - Kekal ON: RT WA10 Kos Customer RM500 (RM8.28, 2 chat = RM4.14 se-chat, paling murah).
+  - ON 5 iklan V5 baru (CTA WhatsApp, video 9:16 untuk story/reels, 4:5 untuk feed, semua Advantage+ creative OFF): V5-A Testimoni Sanggul, V5-B Follow Up Sampai Beli, V5-C Ubah Cara Bagi Harga, V5-E Testimoni Bluetick, V5-E2 Bluetick Pendek. Status: dalam semakan Meta.
+  - Belum diputuskan: ON balik Andromeda Test (RM9.85 se-chat) pada RM23 sehari.
+
 ## 7 Dis 2026
 
 - Semakan chat 6-7 Dis: 0 lead baru hari ni (semalam 3), 0 jualan BCL 5-7 Dis. 2 prospek dah dapat link tapi belum bayar (seorang minta kupon). Ayat follow up manual diberi kepada Sir.
