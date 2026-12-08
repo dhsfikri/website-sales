@@ -10,6 +10,10 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
   - ON 5 iklan V5 baru (CTA WhatsApp, video 9:16 untuk story/reels, 4:5 untuk feed, semua Advantage+ creative OFF): V5-A Testimoni Sanggul, V5-B Follow Up Sampai Beli, V5-C Ubah Cara Bagi Harga, V5-E Testimoni Bluetick, V5-E2 Bluetick Pendek. Status: dalam semakan Meta.
   - Andromeda Test (04Dis2026 | WA 014) di-ON balik dengan bajet sedia ada RM23 sehari (Sir: "guna jer bajet sedia ada"). Iklan yang jalan: WA10 Kos Customer RM500, WA4 Gaji Staf Sales Separuh.
   - Sir: Andromeda ni kempen TOP (audience broad, orang belum kenal), jadi bajet turun RM23 ke RM9 sehari.
+  - Sir: TOP mesti hantar ke website, WhatsApp untuk retarget sahaja. Objektif kempen live tak boleh ditukar (Meta tolak), jadi:
+    - Kempen baru "08Dis2026 | TOP 016 | Traffic | Andromeda Broad (WA10+WA4)": objektif Traffic, optimize Landing Page View, RM7 sehari, audience sama (MY 25-65, A+ Audience + 4 LAL, kecuali pembeli). Video WA10 & WA4 sama, butang "Ketahui Lagi" ke form ebook-sirdharma (UTM top016). Ayat CTA tukar dari "Tekan WhatsApp" ke "Tekan Ketahui Lagi". Advertiser berdaftar perlu diisi untuk ad set Malaysia.
+    - Andromeda Test (WhatsApp) di-OFF.
+    - Bajet sehari kini: TOP 015 Kalkulator V7 RM7 + TOP 016 RM7 + Retarget WhatsApp RM25 = RM39.
 
 ## 7 Dis 2026
 
