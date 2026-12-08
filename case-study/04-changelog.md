@@ -9,6 +9,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
   - Kekal ON: RT WA10 Kos Customer RM500 (RM8.28, 2 chat = RM4.14 se-chat, paling murah).
   - ON 5 iklan V5 baru (CTA WhatsApp, video 9:16 untuk story/reels, 4:5 untuk feed, semua Advantage+ creative OFF): V5-A Testimoni Sanggul, V5-B Follow Up Sampai Beli, V5-C Ubah Cara Bagi Harga, V5-E Testimoni Bluetick, V5-E2 Bluetick Pendek. Status: dalam semakan Meta.
   - Andromeda Test (04Dis2026 | WA 014) di-ON balik dengan bajet sedia ada RM23 sehari (Sir: "guna jer bajet sedia ada"). Iklan yang jalan: WA10 Kos Customer RM500, WA4 Gaji Staf Sales Separuh.
+  - Sir: Andromeda ni kempen TOP (audience broad, orang belum kenal), jadi bajet turun RM23 ke RM9 sehari.
 
 ## 7 Dis 2026
 
