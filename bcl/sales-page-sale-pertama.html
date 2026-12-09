@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sale Pertama dari Threads · Sir Dharma</title>
+<meta name="description" content="Sale Pertama dari Threads: pelan 14 hari untuk pilih satu produk utama, tulis post yang orang baca habis dan sediakan pintu untuk orang beli. PDF + fail untuk AI. RM13.70.">
+<meta property="og:title" content="Threads ialah jalan raya, bukan kedai.">
+<meta property="og:description" content="Ebook Sale Pertama dari Threads. Pelan 14 hari untuk seller baru. PDF + fail untuk AI. RM13.70.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+color-scheme:light;
+--paper:#faf8f6;
+--tint:#f3eee8;
+--card:#ffffff;
+--ink:#14110f;
+--muted:#5c534c;
+--line:#e4dbd2;
+--pink:#e86ca0;
+--pink-deep:#c93a7a;
+--pink-soft:#fde8f1;
+--cta:#e86ca0;
+--cta-ink:#14110f;
+--cta-edge:#b24877;
+--no:#b3261e;
+--body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--col:720px;
+--fs-h1:clamp(2rem,7.4vw,3.4rem);
+--fs-h2:clamp(1.55rem,5.2vw,2.2rem);
+--fs-h3:1.15rem;
+--fs-body:1rem;
+--fs-sm:.9375rem;
+--fs-xs:.8125rem;
+--r-lg:20px;
+--r-md:14px;
+--gutter-l:max(16px, env(safe-area-inset-left, 0px));
+--gutter-r:max(16px, env(safe-area-inset-right, 0px));
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--fs-body)/1.65 var(--body);-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+@media (min-width:821px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--body);font-weight:800;line-height:1.15;letter-spacing:-.02em;text-wrap:balance;margin:0}
+p{margin:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.col{max-width:var(--col);margin-inline:auto;padding-inline:var(--gutter-l) var(--gutter-r)}
+.center{text-align:center}
+.band{padding-block:56px}
+.band.tint{background:var(--tint)}
+.band.pink{background:var(--pink);color:var(--ink)}
+.h2{font-size:var(--fs-h2)}
+.lead{color:var(--muted);font-size:1.0625rem;margin-top:12px}
+.lead strong{color:var(--ink)}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgb(250 248 246 / .94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .col{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.word{font:800 1.25rem/1 var(--body);letter-spacing:-.03em}
+.word i{font-style:normal;color:var(--pink-deep)}
+.mini{background:var(--ink);color:var(--paper);text-decoration:none;font:700 .875rem/1 var(--body);padding:11px 16px;border-radius:999px;white-space:nowrap}
+
+/* hero */
+.hero{padding-block:44px 52px}
+.pill{display:inline-block;background:var(--pink-soft);color:var(--pink-deep);font:700 .8125rem/1 var(--body);padding:8px 14px;border-radius:999px;margin-bottom:18px}
+.title-block{font:800 clamp(2.6rem,13vw,5rem)/.92 var(--body);letter-spacing:-.045em;text-transform:uppercase;color:var(--pink);margin:0 0 22px;text-wrap:balance}
+.title-block span{display:block}
+.title-block .by{font:600 .9375rem/1.4 var(--body);letter-spacing:0;text-transform:none;color:var(--muted);margin-top:14px}
+h1{font-size:var(--fs-h1);margin-bottom:16px}
+.sub{color:var(--muted);font-size:1.0625rem}
+.sub strong{color:var(--ink)}
+.btn-buy{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:26px;background:var(--cta);color:var(--cta-ink);text-decoration:none;font:800 1.0625rem/1.2 var(--body);padding:18px 22px;border-radius:999px;box-shadow:0 5px 0 var(--cta-edge)}
+.btn-buy small{font:700 .8125rem/1 var(--body)}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:var(--fs-xs);font-weight:600;color:var(--muted)}
+.ticks span::before{content:"✓ ";color:var(--pink-deep);font-weight:800}
+.fine{margin-top:16px;font-size:var(--fs-xs);color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 8px;text-align:center}
+.facts b{display:block;font:800 1.5rem/1 var(--body)}
+.facts span{font-size:var(--fs-xs);color:var(--muted)}
+
+/* kad */
+.story{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-top:22px;border-left:6px solid var(--pink)}
+.story p+p{margin-top:12px}
+.mistakes{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.mistakes li{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 18px}
+.mistakes b{display:block;margin-bottom:2px}
+.mistakes span{color:var(--muted);font-size:var(--fs-sm)}
+.stops{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.stop{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px}
+.stop small{display:inline-block;background:var(--ink);color:var(--paper);font:700 .75rem/1 var(--body);padding:6px 10px;border-radius:999px;margin-bottom:10px}
+.stop h3{font-size:var(--fs-h3);margin-bottom:6px}
+.stop p{color:var(--muted);font-size:var(--fs-sm)}
+.bonus{margin-top:14px;background:var(--pink-soft);border:1px dashed var(--pink-deep);border-radius:var(--r-lg);padding:18px 20px}
+.bonus b{display:block;margin-bottom:4px}
+
+/* bukti */
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.proof div{background:var(--card);border:1px solid var(--ink);border-radius:var(--r-md);padding:18px 12px;text-align:center}
+.proof b{display:block;font:800 clamp(1.5rem,6vw,2.1rem)/1 var(--body)}
+.proof span{display:block;margin-top:6px;font-size:var(--fs-xs);color:var(--muted)}
+.honest{margin-top:16px;font-size:var(--fs-sm);color:var(--ink)}
+
+/* untuk siapa */
+.fit{display:grid;gap:14px;margin-top:22px}
+.fit div{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px}
+.fit h3{font-size:var(--fs-h3);margin-bottom:10px}
+.fit ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:var(--fs-sm)}
+.fit .yes li::before{content:"✓ ";color:var(--pink-deep);font-weight:800}
+.fit .no li::before{content:"✕ ";color:var(--no);font-weight:800}
+@media (min-width:700px){.fit{grid-template-columns:1fr 1fr}}
+
+/* sir */
+.sir{display:grid;gap:18px;align-items:center}
+.sir img{border-radius:var(--r-lg);width:100%;height:auto;border:1px solid var(--line)}
+@media (min-width:700px){.sir{grid-template-columns:1fr 1.2fr}}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 18px}
+details+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-weight:800;color:var(--pink-deep)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted);font-size:var(--fs-sm)}
+
+/* kita tutup */
+.close h2{margin-bottom:10px}
+.close .btn-buy{background:var(--ink);color:var(--paper);box-shadow:0 5px 0 #000}
+
+footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:var(--muted)}
+
+/* sticky */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:9;background:rgb(250 248 246 / .97);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sticky .p{line-height:1.2}
+.sticky .p small{display:block;font-size:.75rem;color:var(--muted)}
+.sticky .p b{font:800 1.25rem/1 var(--body);color:var(--pink-deep)}
+.sticky a{background:var(--cta);color:var(--cta-ink);text-decoration:none;font:800 var(--fs-sm)/1 var(--body);padding:14px 18px;border-radius:999px;white-space:nowrap}
+@media (min-width:821px){.sticky{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="col">
+<span class="word">Sir<i>Dharma</i></span>
+<a class="mini" href="#bayar">Dapatkan ebook</a>
+</div>
+</header>
+<main>
+
+<section class="hero">
+<div class="col">
+<span class="pill">Ebook baru · PDF + fail untuk AI</span>
+<p class="title-block"><span>Sale</span><span>Pertama</span><span>Dari</span><span>Threads.</span><span class="by">Oleh Sir Dharma (@dharmasyamim)</span></p>
+<h1>Threads ialah jalan raya, bukan kedai.</h1>
+<p class="sub">Views tak jadi duit kalau kedai belum ada. Ebook ni bantu awak <strong>pilih satu produk utama</strong>, tulis post yang orang baca sampai habis, dan sediakan <strong>satu pintu</strong> untuk orang beli. Semua dalam pelan 14 hari.</p>
+<a class="btn-buy" href="#bayar"><span>Dapatkan ebook</span><small>RM13.70</small></a>
+<div class="ticks"><span>Dihantar terus selepas bayar</span><span>Tugasan 5 minit setiap bab</span><span>Bahasa mudah, contoh harian</span></div>
+<p class="fine">*Ebook ini bahan latihan. Hasil berbeza ikut produk, offer dan konsistensi awak. Bukan jaminan views atau jualan.</p>
+<div class="facts">
+<div><b>8</b><span>bab + lampiran</span></div>
+<div><b>14</b><span>hari pelan tindakan</span></div>
+<div><b>2</b><span>format: PDF + AI</span></div>
+</div>
+</div>
+</section>
+
+<section class="band tint">
+<div class="col">
+<h2 class="h2">Ramai orang jerit tepi jalan, meja gerai belum pasang</h2>
+<div class="story">
+<p>Ali berdiri tepi jalan pagi-pagi, jerit ajak orang singgah. Ramai berhenti. Tapi bila orang tanya "Ali jual apa?", Ali garu kepala.</p>
+<p>Itu yang berlaku pada ramai orang baru di Threads. Semangat buka akaun, kejar views, tapi bila orang mula suka tulisan, tak ada satu benda jelas pun untuk ditawarkan.</p>
+</div>
+<p class="lead" style="margin-top:22px"><strong>3 kesilapan seller yang buat post sangkut sekitar 300 views</strong> (dari akaun Sir sendiri):</p>
+<ul class="mistakes">
+<li><b>Mula dengan iklan terus</b><span>Pembaca belum kenal awak, terus rasa dikejar jurujual.</span></li>
+<li><b>Headline macam buku teks</b><span>Kering, tak rasa macam orang bercakap.</span></li>
+<li><b>Cerita latar yang lambat</b><span>Pembaca nak nampak isi dulu, bukan mukadimah.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="band">
+<div class="col">
+<h2 class="h2">Apa awak dapat dalam ebook</h2>
+<p class="lead">Baca ikut urutan. Setiap bab habis dengan tugasan 5 minit, supaya habis baca, sistem awak dah mula jalan.</p>
+<ol class="stops">
+<li class="stop"><small>HENTIAN 1 · BAB 1-2</small><h3>Produk yang betul dulu</h3><p>Tapis banyak idea sampai tinggal satu produk utama guna 3 penapis, semak sama ada orang betul-betul nak, dan kira untung sebelum penat buat kandungan.</p></li>
+<li class="stop"><small>HENTIAN 2 · BAB 3-4</small><h3>Topik luas dan persona sendiri</h3><p>Cara pilih topik yang cukup luas untuk trafik besar tanpa lari daripada jualan, dan bina persona dengan prompt AI siap salin.</p></li>
+<li class="stop"><small>HENTIAN 3 · BAB 5-7</small><h3>Tulis, balas, ukur</h3><p>4 bahagian post, 5 jenis headline, 6 jenis CTA dan 5 templat siap isi. Rutin 30 minit sehari untuk reply, dan cara uji, ukur dan ulang apa yang menjadi.</p></li>
+<li class="stop"><small>HENTIAN 4 · BAB 8</small><h3>Tukar perhatian jadi duit</h3><p>3 pintu yang boleh dipilih (affiliate, group WhatsApp, atau borang bayaran) dan cara susun bio supaya pelawat tahu apa nak buat.</p></li>
+</ol>
+<div class="bonus"><b>Lampiran</b>Pelan tindakan 14 hari dengan senarai semak harian, dan bank 10 teknik pembuka post yang Sir guna.</div>
+</div>
+</section>
+
+<section class="band pink">
+<div class="col center">
+<h2 class="h2">Angka sebenar dari akaun Sir</h2>
+<p style="margin-top:10px;font-weight:600">@dharmasyamim, 9 Nov hingga 8 Dis 2026 (30 hari)</p>
+<div class="proof">
+<div><b>590,869</b><span>views akaun</span></div>
+<div><b>65,747</b><span>views post terbaik</span></div>
+</div>
+<p class="honest">Sir pun tulis bahagian yang tak jadi: views banyak, tapi follower bersih naik +215 sahaja dalam tempoh yang sama. Sebab itu ebook ni bermula dengan kedai, bukan views.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="col">
+<h2 class="h2">Sesuai untuk siapa</h2>
+<div class="fit">
+<div class="yes"><h3>Sesuai</h3><ul>
+<li>Seller baru yang belum ada pembeli dari Threads</li>
+<li>Yang nak pelan langkah demi langkah, bukan teori</li>
+<li>Yang sanggup siapkan tugasan 5 minit setiap bab</li>
+</ul></div>
+<div class="no"><h3>Kurang sesuai</h3><ul>
+<li>Yang nak views tanpa produk untuk dijual</li>
+<li>Yang cari jaminan hasil</li>
+<li>Yang nak teknik closing di WhatsApp (ebook ni fokus Threads)</li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<section class="band tint">
+<div class="col">
+<div class="sir">
+<img src="https://platform-bcl.bsb-cdn.com/media/2026/11/inline-image-0q26Y7vj-6af6f713d3b61.jpg" alt="Sir Dharma mengajar di depan whiteboard" width="1200" height="900">
+<div>
+<h2 class="h2">Saya Sir Dharma</h2>
+<p class="lead">Saya seller dan trainer closing di WhatsApp. Ebook ni saya tulis macam bersembang di kedai kopi: ayat pendek, contoh harian, terus boleh buat.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="col">
+<h2 class="h2">Soalan biasa</h2>
+<div style="margin-top:20px">
+<details><summary>Macam mana saya dapat ebook?</summary><p>Lepas bayar, link ada dalam resit. Ia mengandungi PDF untuk dibaca dan fail teks untuk dimuat naik ke ChatGPT, Gemini atau Claude.</p></details>
+<details><summary>Boleh baca guna telefon?</summary><p>Boleh. Buka guna WiFi, kemudian simpan dalam telefon.</p></details>
+<details><summary>Ebook ni ajar teknik closing WhatsApp?</summary><p>Tidak. Fokusnya Threads: produk, tulis, balas, ukur dan duit masuk. Untuk bahagian bila orang dah tanya dan awak nak teruskan perbualan di WhatsApp, Sir ada Ebook 2026 yang dicadangkan selepas awak beli.</p></details>
+<details><summary>Link ebook tak sampai, apa nak buat?</summary><p>Semak resit dan emel (termasuk Spam atau Promotions). Kalau masih tiada, WhatsApp Sir bersama nombor resit.</p></details>
+</div>
+</div>
+</section>
+
+<section class="band tint close">
+<div class="col center">
+<h2 class="h2">Bina kedai dulu, baru kejar views</h2>
+<p class="lead">Satu ebook, satu pelan 14 hari. Mula dengan satu produk.</p>
+<a class="btn-buy" href="#bayar"><span>Dapatkan ebook</span><small>RM13.70</small></a>
+</div>
+</section>
+
+</main>
+<footer class="site"><div class="col">Sir Dharma Sales System · Sweet Cactus Enterprise (002760123-T)</div></footer>
+<div id="bayar" class="band" style="padding-block:36px 28px;border-top:1px solid var(--line)"><div class="col center"><h2 class="h2">Borang bayaran</h2><p class="lead" style="margin-top:10px">Isi maklumat dan bayar. Link ebook ada dalam resit.</p></div></div>
+<div class="sticky" role="region" aria-label="Beli Sale Pertama dari Threads">
+<div class="p"><small>PDF + fail untuk AI</small><b>RM13.70</b></div>
+<a href="#bayar">Beli sekarang</a>
+</div>
+</body>
+</html>
