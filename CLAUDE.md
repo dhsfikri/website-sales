@@ -33,3 +33,22 @@ Jual Ebook 2026 "Wassap Masih Relevan?" (RM37, asal RM67) + framework/bundle. Sa
 - Report: minta field yang perlu sahaja (amount_spent, ctr, link_click, landing_page_view, IC, purchase). Guna `hide_ui: true` untuk banyak create.
 - Jangan baca `03-result-harian.md` / `04-changelog.md` penuh; guna `tail`.
 - Jangan baca semula fail yang dah ada dalam konteks.
+
+## Chatbot WaKlaud dan skill lain
+
+Sir Dharma, trainer sales closing WhatsApp. Balas dalam BM Malaysia santai, ringkas dan tersusun.
+
+### Skill dalam repo (`.claude/skills/`)
+
+- `chatbot-waklaud` - urus chatbot WaKlaud "Dharma - Closing Ebook": semak chat, ubah AI Behaviour, keyword, follow up, test, rekod. **Baca dulu sebelum sentuh chatbot.**
+- `poster-jualan` - buat poster PNG untuk chatbot (pakej, kupon, follow up).
+- `follow-up-whatsapp` - ayat follow up gaya Sir.
+- `humanizer` - semak ayat supaya tak bunyi AI.
+- `grilling` / `grill-me` - soal Sir sampai faham sebelum ubah benda besar.
+
+### Peraturan chatbot
+
+- Preview dulu, simpan hanya lepas Sir sahkan.
+- Sentiasa mula dari versi live (get_chatbot).
+- Rekod perubahan dalam `case-study/` (chatbot-ai-behaviour.md, 04-changelog.md, learning-log-chatbot.md), tanpa nama/nombor prospek.
+- Murpati (016) nombor peribadi Sir: jangan baca chat peribadi.

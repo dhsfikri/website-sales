@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tulis Post Threads Yang Tak Macam Robot AI · Sir Dharma</title>
+<meta name="description" content="Ebook Sale Pertama dari Threads: bina suara tulisan sendiri dan suruh AI ikut, supaya post tak macam robot. Pelan 14 hari, PDF + fail untuk AI. RM13.70.">
+<meta property="og:title" content="Awak baca balik post sendiri. Bunyi macam robot.">
+<meta property="og:description" content="Ebook Sale Pertama dari Threads. Guna AI untuk draf, kekalkan suara awak. Pelan 14 hari untuk seller baru. RM13.70.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+color-scheme:light;
+--paper:#faf8f6;
+--tint:#f3eee8;
+--card:#ffffff;
+--ink:#14110f;
+--muted:#5c534c;
+--line:#e4dbd2;
+--pink:#e86ca0;
+--pink-deep:#c93a7a;
+--pink-soft:#fde8f1;
+--cta:#e86ca0;
+--cta-ink:#14110f;
+--cta-edge:#b24877;
+--no:#b3261e;
+--body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--col:720px;
+--fs-h1:clamp(2rem,7.4vw,3.4rem);
+--fs-h2:clamp(1.55rem,5.2vw,2.2rem);
+--fs-h3:1.15rem;
+--fs-body:1rem;
+--fs-sm:.9375rem;
+--fs-xs:.8125rem;
+--r-lg:20px;
+--r-md:14px;
+--gutter-l:max(16px, env(safe-area-inset-left, 0px));
+--gutter-r:max(16px, env(safe-area-inset-right, 0px));
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--fs-body)/1.65 var(--body);-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+@media (min-width:821px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--body);font-weight:800;line-height:1.15;letter-spacing:-.02em;text-wrap:balance;margin:0}
+p{margin:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.col{max-width:var(--col);margin-inline:auto;padding-inline:var(--gutter-l) var(--gutter-r)}
+.center{text-align:center}
+.band{padding-block:56px}
+.band.tint{background:var(--tint)}
+.band.pink{background:var(--pink);color:var(--ink)}
+.h2{font-size:var(--fs-h2)}
+.lead{color:var(--muted);font-size:1.0625rem;margin-top:12px}
+.lead strong{color:var(--ink)}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgb(250 248 246 / .94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .col{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.word{font:800 1.25rem/1 var(--body);letter-spacing:-.03em}
+.word i{font-style:normal;color:var(--pink-deep)}
+.mini{background:var(--ink);color:var(--paper);text-decoration:none;font:700 .875rem/1 var(--body);padding:11px 16px;border-radius:999px;white-space:nowrap}
+
+/* hero */
+.hero{padding-block:44px 52px}
+.pill{display:inline-block;background:var(--pink-soft);color:var(--pink-deep);font:700 .8125rem/1 var(--body);padding:8px 14px;border-radius:999px;margin-bottom:18px}
+.title-block{font:800 clamp(2.6rem,13vw,5rem)/.92 var(--body);letter-spacing:-.045em;text-transform:uppercase;color:var(--pink);margin:0 0 22px;text-wrap:balance}
+.title-block span{display:block}
+.title-block .by{font:600 .9375rem/1.4 var(--body);letter-spacing:0;text-transform:none;color:var(--muted);margin-top:14px}
+h1{font-size:var(--fs-h1);margin-bottom:16px}
+.sub{color:var(--muted);font-size:1.0625rem}
+.sub strong{color:var(--ink)}
+.btn-buy{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:26px;background:var(--cta);color:var(--cta-ink);text-decoration:none;font:800 1.0625rem/1.2 var(--body);padding:18px 22px;border-radius:999px;box-shadow:0 5px 0 var(--cta-edge)}
+.btn-buy small{font:700 .8125rem/1 var(--body)}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:var(--fs-xs);font-weight:600;color:var(--muted)}
+.ticks span::before{content:"✓ ";color:var(--pink-deep);font-weight:800}
+.fine{margin-top:16px;font-size:var(--fs-xs);color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 8px;text-align:center}
+.facts b{display:block;font:800 1.5rem/1 var(--body)}
+.facts span{font-size:var(--fs-xs);color:var(--muted)}
+
+/* kad */
+.story{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-top:22px;border-left:6px solid var(--pink)}
+.story p+p{margin-top:12px}
+.mistakes{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.mistakes li{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 18px}
+.mistakes b{display:block;margin-bottom:2px}
+.mistakes span{color:var(--muted);font-size:var(--fs-sm)}
+.stops{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.stop{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px}
+.stop small{display:inline-block;background:var(--ink);color:var(--paper);font:700 .75rem/1 var(--body);padding:6px 10px;border-radius:999px;margin-bottom:10px}
+.stop h3{font-size:var(--fs-h3);margin-bottom:6px}
+.stop p{color:var(--muted);font-size:var(--fs-sm)}
+.bonus{margin-top:14px;background:var(--pink-soft);border:1px dashed var(--pink-deep);border-radius:var(--r-lg);padding:18px 20px}
+.bonus b{display:block;margin-bottom:4px}
+
+/* bukti */
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.proof div{background:var(--card);border:1px solid var(--ink);border-radius:var(--r-md);padding:18px 12px;text-align:center}
+.proof b{display:block;font:800 clamp(1.5rem,6vw,2.1rem)/1 var(--body)}
+.proof span{display:block;margin-top:6px;font-size:var(--fs-xs);color:var(--muted)}
+.honest{margin-top:16px;font-size:var(--fs-sm);color:var(--ink)}
+
+/* untuk siapa */
+.fit{display:grid;gap:14px;margin-top:22px}
+.fit div{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px}
+.fit h3{font-size:var(--fs-h3);margin-bottom:10px}
+.fit ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:var(--fs-sm)}
+.fit .yes li::before{content:"✓ ";color:var(--pink-deep);font-weight:800}
+.fit .no li::before{content:"✕ ";color:var(--no);font-weight:800}
+@media (min-width:700px){.fit{grid-template-columns:1fr 1fr}}
+
+/* sir */
+.sir{display:grid;gap:18px;align-items:center}
+.sir img{border-radius:var(--r-lg);width:100%;height:auto;border:1px solid var(--line)}
+@media (min-width:700px){.sir{grid-template-columns:1fr 1.2fr}}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 18px}
+details+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-weight:800;color:var(--pink-deep)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted);font-size:var(--fs-sm)}
+
+.shots{display:grid;gap:10px;margin-top:14px}
+.shots.two{grid-template-columns:1fr 1fr}
+.shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgb(20 17 15 / .10);background:#fff}
+.cap{margin-top:8px!important;font-size:var(--fs-xs)!important;color:var(--muted)!important}
+
+.mock{width:min(62vw,300px);height:auto;margin:0 auto 22px;filter:drop-shadow(0 14px 18px rgb(20 17 15 / .12))}
+
+/* kita tutup */
+.close h2{margin-bottom:10px}
+.close .btn-buy{background:var(--ink);color:var(--paper);box-shadow:0 5px 0 #000}
+
+footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:var(--muted)}
+
+/* sticky */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:9;background:rgb(250 248 246 / .97);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sticky .p{line-height:1.2}
+.sticky .p small{display:block;font-size:.75rem;color:var(--muted)}
+.sticky .p b{font:800 1.25rem/1 var(--body);color:var(--pink-deep)}
+.sticky a{background:var(--cta);color:var(--cta-ink);text-decoration:none;font:800 var(--fs-sm)/1 var(--body);padding:14px 18px;border-radius:999px;white-space:nowrap}
+@media (min-width:821px){.sticky{display:none}}
+
+/* ===== Modul interaktif (sd-) ===== */
+.sd-hero-3d-wrap{perspective:1100px;display:flex;justify-content:center;margin:0 auto 18px;max-width:560px}
+.sd-hero-3d{width:100%;height:auto;display:block;animation:sdFloat 4.8s ease-in-out infinite;transition:transform .35s cubic-bezier(.22,1,.36,1),filter .35s ease;will-change:transform,translate}
+.sd-hero-3d:hover,.sd-hero-3d:active{animation-play-state:paused;transform:rotateY(-6deg) rotateX(3deg) scale(1.03);filter:drop-shadow(0 26px 32px rgb(20 17 15 / .16))}
+@keyframes sdFloat{0%,100%{translate:0 0}50%{translate:0 -9px}}
+.sd-widget{max-width:680px;margin:24px auto}
+.sd-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.sd-tab-btn{appearance:none;border:1.5px solid #e4dbd2;background:#fff;color:#5c534c;font-family:inherit;font-size:.875rem;font-weight:700;padding:9px 15px;border-radius:999px;cursor:pointer;transition:all .2s ease}
+.sd-tab-btn:hover{border-color:#e86ca0;color:#14110f;transform:translateY(-1px)}
+.sd-tab-btn.is-active{background:#14110f;border-color:#14110f;color:#fff;box-shadow:0 6px 14px rgb(20 17 15 / .14)}
+.sd-tab-btn.is-active[data-tone="robot"]{background:#b3261e;border-color:#b3261e}
+.sd-threads-card{background:#fff;border:1.5px solid #e4dbd2;border-radius:20px;padding:20px 22px;box-shadow:0 10px 26px rgb(20 17 15 / .05)}
+.sd-threads-card[data-state="robot"]{border-left:5px solid #b3261e}
+.sd-threads-card[data-state="human"]{border-left:5px solid #e86ca0}
+.sd-th-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 12px;margin-bottom:14px}
+.sd-th-user{display:flex;align-items:center;gap:11px;min-width:0}
+.sd-th-avatar{width:40px;height:40px;border-radius:50%;background:#14110f;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;flex-shrink:0}
+.sd-th-name{font-weight:800;font-size:.95rem;line-height:1.2}
+.sd-th-time{font-size:.78rem;color:#5c534c}
+.sd-th-badge{font-size:.75rem;font-weight:700;padding:5px 11px;border-radius:999px;background:#fde8f1;color:#c93a7a;white-space:nowrap}
+.sd-threads-card[data-state="robot"] .sd-th-badge{background:#fdeceb;color:#b3261e}
+.sd-th-body{font-size:1rem;line-height:1.65;color:#14110f;white-space:pre-line;min-height:148px;animation:sdFadeIn .25s ease}
+@keyframes sdFadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.sd-th-note{margin-top:14px;font-size:.875rem;color:#5c534c;background:#faf8f6;border-radius:12px;padding:10px 14px}
+.sd-th-eg{margin-top:8px;font-size:.75rem;color:#5c534c}
+.sd-check-box{background:#fff;border:1.5px solid #e4dbd2;border-radius:20px;padding:22px}
+.sd-check-title{font-size:1.15rem;font-weight:800;margin:0 0 6px}
+.sd-check-sub{font-size:.9rem;color:#5c534c;margin:0 0 14px}
+.sd-check-item{display:flex;align-items:flex-start;gap:12px;padding:11px 14px;border:1.5px solid #f0e8e0;border-radius:14px;margin-bottom:9px;cursor:pointer;transition:all .2s ease;user-select:none}
+.sd-check-item:hover{border-color:#e86ca0;background:#fff9fb}
+.sd-check-item input{width:19px;height:19px;accent-color:#c93a7a;margin-top:2px;cursor:pointer;flex-shrink:0}
+.sd-check-item.is-checked{border-color:#e86ca0;background:#fde8f1;font-weight:600}
+.sd-check-result{margin-top:14px;padding:13px 16px;border-radius:14px;background:#14110f;color:#fff;font-size:.92rem;line-height:1.55;display:none}
+.sd-check-result.is-visible{display:block;animation:sdFadeIn .25s ease}
+.sd-check-result strong{color:#e86ca0}
+.sd-peek-card{background:#fff;border:1.5px solid #e4dbd2;border-radius:20px;padding:18px;text-align:center}
+.sd-peek-frame{position:relative;border-radius:14px;overflow:hidden;border:1px solid #e4dbd2;background:#faf8f6;cursor:zoom-in}
+.sd-peek-frame img{width:100%;max-height:520px;object-fit:contain;display:block;margin:0 auto;transition:transform .25s ease}
+.sd-peek-frame:hover img{transform:scale(1.015)}
+.sd-peek-hint{margin-top:10px;font-size:.82rem;color:#5c534c;font-weight:600}
+.sd-lightbox{position:fixed;inset:0;background:rgb(20 17 15 / .88);display:none;align-items:center;justify-content:center;padding:20px;z-index:99999;cursor:zoom-out}
+.sd-lightbox.is-open{display:flex;animation:sdFadeIn .2s ease}
+.sd-lightbox img{max-width:94vw;max-height:90vh;border-radius:12px;box-shadow:0 24px 60px rgb(0 0 0 / .45)}
+.sd-stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media (max-width:560px){.sd-stats-grid{grid-template-columns:1fr}}
+.sd-stat-card{background:#fff;border:1.5px solid #e4dbd2;border-radius:18px;padding:18px 14px;text-align:center;transition:transform .22s ease,border-color .22s ease}
+.sd-stat-card:hover{transform:translateY(-3px);border-color:#e86ca0}
+.sd-stat-num{font-size:1.75rem;font-weight:800;color:#c93a7a;letter-spacing:-.02em;line-height:1.15}
+.sd-stat-lbl{margin-top:4px;font-size:.84rem;font-weight:600;color:#5c534c}
+@media (prefers-reduced-motion:reduce){.sd-hero-3d{animation:none}.sd-th-body,.sd-check-result.is-visible,.sd-lightbox.is-open{animation:none}}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="col">
+<span class="word">Sir<i>Dharma</i></span>
+<a class="mini" href="#bayar">Dapatkan ebook</a>
+</div>
+</header>
+<main>
+
+<section class="hero">
+<div class="col">
+<div class="sd-hero-3d-wrap"><img class="sd-hero-3d" src="sale-pertama-img/hero-3d-bundle.webp" alt="Ebook Sale Pertama dari Threads bersama fail SOUL.md untuk AI dan data akaun sebenar" width="1100" height="932"></div>
+<span class="pill">Ebook · PDF + fail untuk AI · RM13.70</span>
+<h1>Awak baca balik post sendiri. Bunyi macam robot.</h1>
+<p class="sub"><strong>Tulis post Threads yang tak macam robot AI.</strong> Ebook ni tunjuk cara bina suara tulisan awak sendiri dan suruh AI ikut. Belum ada produk pun boleh mula (Bab 1 dan 2 bantu awak pilih satu).</p>
+<p class="sub" style="margin-top:12px">Saya sendiri guna AI untuk draf. Lepas tu saya semak dan betulkan dengan tangan sendiri. Ebook ni tunjuk cara yang sama.</p>
+<a class="btn-buy" href="#bayar"><span>Dapatkan ebook</span><small>RM13.70</small></a>
+<div class="ticks"><span>Dihantar terus selepas bayar</span><span>Tugasan 5 minit setiap bab</span><span>Bahasa mudah</span></div>
+<p class="fine">*Ebook ini bahan latihan. Hasil berbeza ikut produk, offer dan konsistensi awak. Bukan jaminan views atau jualan.</p>
+</div>
+</section>
+
+<section class="band tint">
+<div class="col">
+<h2 class="h2">Topik sama. Dua bunyi yang jauh beza.</h2>
+<p class="lead">Contoh dari Bab 4. Topik: <strong>"Newbie takut buat post pertama."</strong></p>
+<div class="sd-widget" id="sd-voice-demo">
+<div class="sd-tabs" role="group" aria-label="Pilih gaya suara Threads">
+<button type="button" class="sd-tab-btn is-active" data-tone="robot">AI Biasa (Skema)</button>
+<button type="button" class="sd-tab-btn" data-tone="educator">Gaya Educator</button>
+<button type="button" class="sd-tab-btn" data-tone="story">Gaya Storyteller</button>
+<button type="button" class="sd-tab-btn" data-tone="santai">Gaya Santai</button>
+</div>
+<div class="sd-threads-card" id="sd-th-card" data-state="robot">
+<div class="sd-th-head">
+<div class="sd-th-user"><div class="sd-th-avatar">@</div><div><div class="sd-th-name">akaun_awak</div><div class="sd-th-time">Topik: Newbie takut buat post pertama</div></div></div>
+<span class="sd-th-badge" id="sd-th-badge">Tanpa SOUL.md</span>
+</div>
+<div class="sd-th-body" id="sd-th-body" aria-live="polite">Memulakan perjalanan media sosial anda di Threads adalah langkah strategik yang sangat penting untuk membina jenama peribadi.</div>
+<div class="sd-th-note" id="sd-th-note">Bunyi macam karangan sekolah atau iklan robot.</div>
+</div>
+<p class="sd-th-eg">Contoh ilustrasi gaya penulisan. Bukan hasil jaminan.</p>
+</div>
+<p class="honest">Beza dia bukan AI yang lagi pandai. Beza dia ialah satu nota pendek (SOUL.md) yang awak isi sekali, lepas tu tampal setiap kali suruh AI menulis.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="col">
+<h2 class="h2">Apa awak boleh jangka</h2>
+<div class="fit">
+<div class="yes"><h3>Boleh jangka</h3><ul>
+<li>Draf AI yang bunyi lebih macam awak</li>
+<li>Satu kad suara (SOUL.md) yang awak guna berulang kali</li>
+<li>Pelan 14 hari dan tugasan 5 minit setiap bab</li>
+<li>Cara pilih satu produk utama kalau awak belum ada</li>
+</ul></div>
+<div class="no"><h3>Jangan jangka</h3><ul>
+<li>Jaminan views atau jualan</li>
+<li>Bot yang post sendiri tanpa awak</li>
+<li>Teknik closing di WhatsApp (ebook ni fokus Threads)</li>
+</ul></div>
+</div>
+<p class="lead">Sesuai untuk seller baru di Threads, atau yang dah cuba AI tapi post bunyi kaku.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="col">
+<div class="sd-widget" style="margin-top:0">
+<div class="sd-check-box">
+<h3 class="sd-check-title">Semak 5 saat: Post awak ada tanda ni?</h3>
+<p class="sd-check-sub">Tanda mana yang selalu jadi pada awak:</p>
+<label class="sd-check-item"><input type="checkbox" class="sd-diag-cb"><span>Baca balik draf AI, rasa malu nak post sebab bunyi terlalu skema.</span></label>
+<label class="sd-check-item"><input type="checkbox" class="sd-diag-cb"><span>Dah tulis panjang-panjang bagi tips, tapi views sangkut bawah 100 dan 0 komen.</span></label>
+<label class="sd-check-item"><input type="checkbox" class="sd-diag-cb"><span>Termenung depan skrin 20 minit sebab tak tahu nak mula baris pertama apa.</span></label>
+<div class="sd-check-result" id="sd-diag-result" aria-live="polite"></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band tint">
+<div class="col">
+<h2 class="h2">Apa dalam ebook</h2>
+<ol class="stops">
+<li class="stop"><small>BAB 1-2</small><h3>Produk yang betul dulu</h3><p>Tapis idea sampai tinggal satu produk utama, semak orang betul-betul nak, dan kira untung.</p></li>
+<li class="stop"><small>BAB 3-4</small><h3>Topik luas dan suara sendiri</h3><p>Pilih topik yang cukup luas, bina SOUL.md, dan guna 5 prompt gaya siap salin.</p></li>
+<li class="stop"><small>BAB 5-7</small><h3>Tulis, balas, ukur</h3><p>4 bahagian post, 5 jenis headline, 6 jenis CTA, 5 templat, dan rutin 30 minit sehari untuk reply.</p></li>
+<li class="stop"><small>BAB 8</small><h3>Tukar perhatian jadi duit</h3><p>3 pintu yang boleh dipilih dan cara susun bio.</p></li>
+</ol>
+<div class="sd-widget" id="sd-peek-viewer">
+<div class="sd-tabs">
+<button type="button" class="sd-tab-btn is-active" data-peek="0">Bab 1: 3 Filter HERO</button>
+<button type="button" class="sd-tab-btn" data-peek="1">Bab 4: Apa itu SOUL.md</button>
+<button type="button" class="sd-tab-btn" data-peek="2">Bab 5: 5 Templat Siap Isi</button>
+</div>
+<div class="sd-peek-card">
+<div class="sd-peek-frame" id="sd-peek-open" title="Klik untuk besarkan"><img id="sd-peek-img" src="sale-pertama-img/bab-p8.jpg" alt="Contoh muka surat ebook: 3 Filter cari HERO produk" width="595" height="842" loading="lazy"></div>
+<div class="sd-peek-hint" id="sd-peek-caption">Bab 1 · 3 Filter cari HERO produk · Klik gambar untuk zoom</div>
+</div>
+</div>
+<div class="sd-lightbox" id="sd-lightbox" aria-hidden="true"><img id="sd-lightbox-img" src="" alt="Paparan besar muka surat ebook"></div>
+<div class="bonus"><b>Lampiran</b>Pelan tindakan 14 hari dengan senarai semak harian, bank 10 teknik pembuka post, dan 3 hook yang Sir guna.</div>
+
+<h2 class="h2" style="margin-top:44px">Kenapa ebook ni lain</h2>
+<div class="sd-widget" id="sd-stats">
+<div class="sd-stats-grid" id="sd-stats-grid">
+<div class="sd-stat-card"><div class="sd-stat-num" data-count="590869">590,869</div><div class="sd-stat-lbl">Views sebenar (@dharmasyamim)</div></div>
+<div class="sd-stat-card"><div class="sd-stat-num" data-count="30" data-suffix=" Hari">30 Hari</div><div class="sd-stat-lbl">Tempoh data yang dipaparkan</div></div>
+<div class="sd-stat-card"><div class="sd-stat-num">RM13.70</div><div class="sd-stat-lbl">PDF + fail SOUL.md + pelan 14 hari</div></div>
+</div>
+</div>
+<ul class="mistakes">
+<li><b>Bina suara dulu, baru suruh AI menulis</b><span>Kebanyakan panduan terus bagi prompt. Di sini awak isi SOUL.md dulu supaya AI ada suara awak untuk diikut.</span></li>
+<li><b>Ada fail untuk AI</b><span>Selain PDF, awak dapat fail teks yang boleh dimuat naik ke ChatGPT, Gemini atau Claude.</span></li>
+<li><b>Contoh dari akaun Sir sendiri</b><span>Ayat dan data dari @dharmasyamim: 590,869 views dalam 30 hari pertama. Follower bersih naik +215 sahaja, sebab itu Bab 1 bermula dengan produk, bukan views.</span></li>
+<li><b>Satu tugasan 5 minit setiap bab</b><span>Habis baca, awak dah ada sesuatu yang siap, bukan sekadar ilmu.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="band">
+<div class="col">
+<div class="sir">
+<img src="https://platform-bcl.bsb-cdn.com/media/2026/11/inline-image-0q26Y7vj-6af6f713d3b61.jpg" alt="Sir Dharma mengajar di depan whiteboard" width="1200" height="900">
+<div>
+<h2 class="h2">Saya Sir Dharma</h2>
+<p class="lead">Saya seller dan trainer closing di WhatsApp. Ebook ni saya tulis macam bersembang di kedai kopi: ayat pendek, contoh harian, terus boleh buat.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band tint">
+<div class="col">
+<h2 class="h2">Soalan biasa</h2>
+<div style="margin-top:20px">
+<details><summary>Saya kena bayar AI berbayar ke?</summary><p>Tak semestinya. Ebook ada prompt yang boleh guna dalam versi percuma ChatGPT atau Gemini. Fail teks untuk AI hanya memudahkan, bukan wajib.</p></details>
+<details><summary>Ebook ni ditulis oleh AI ke?</summary><p>Sir guna AI untuk bantu draf, lepas tu semak dan betulkan sendiri. Itu juga cara yang ebook ajar awak buat dengan post awak.</p></details>
+<details><summary>Boleh baca guna telefon?</summary><p>Boleh. Buka guna WiFi, kemudian simpan dalam telefon.</p></details>
+<details><summary>Link ebook tak sampai, apa nak buat?</summary><p>Semak resit dan emel (termasuk Spam atau Promotions). Kalau masih tiada, WhatsApp Sir bersama nombor resit.</p></details>
+</div>
+</div>
+</section>
+
+<section class="band close">
+<div class="col center">
+<h2 class="h2">Guna AI, kekalkan suara awak</h2>
+<p class="lead">Satu ebook, satu pelan 14 hari.</p>
+<a class="btn-buy" href="#bayar"><span>Dapatkan ebook</span><small>RM13.70</small></a>
+</div>
+</section>
+
+</main>
+<div id="bayar" class="band" style="padding-block:36px 28px;border-top:1px solid var(--line)"><div class="col center"><h2 class="h2">Borang bayaran</h2><p class="lead" style="margin-top:10px">Isi maklumat dan bayar. Link ebook ada dalam resit.</p></div></div>
+<footer class="site"><div class="col">Sir Dharma Sales System · Sweet Cactus Enterprise (002760123-T)</div></footer>
+<div class="sticky" role="region" aria-label="Beli Sale Pertama dari Threads">
+<div class="p"><small>PDF + fail untuk AI</small><b>RM13.70</b></div>
+<a href="#bayar">Beli sekarang</a>
+</div>
+<script>
+(function(){
+var tones={
+robot:{state:"robot",badge:"Tanpa SOUL.md",body:"Memulakan perjalanan media sosial anda di Threads adalah langkah strategik yang sangat penting untuk membina jenama peribadi.",note:"Bunyi macam karangan sekolah atau iklan robot."},
+educator:{state:"human",badge:"Dengan SOUL.md · Educator",body:"Ramai newbie rasa berat jari nak tekan Post pertama.\n\nCuba 3 langkah:\n1. Tulis 3 baris tentang benda yang awak baru belajar.\n2. Bayangkan awak mesej kawan baik.\n3. Tekan Post.",note:"Jelas dan padat. Terus bagi langkah kecil yang boleh dibuat hari ini."},
+story:{state:"human",badge:"Dengan SOUL.md · Storyteller",body:"Ada seorang seller baru simpan 14 draf dalam Notes. Satu pun tak ditekan Post sebab takut kawan-kawan baca.\n\nSatu malam dia tekan post 4 baris saja. Esoknya ada yang komen, cakap mereka pun rasa benda sama.",note:"Bermula dengan babak, bukan nasihat. Pembaca nampak diri sendiri dalam cerita."},
+santai:{state:"human",badge:"Dengan SOUL.md · Santai",body:"Jujur sikit.\n\nBerapa lama awak tenung skrin nak tulis post pertama, lepas 15 minit awak padam balik semua?\n\nKalau sama, tulis 'SAMA' kat bawah.",note:"Pendek, terus kena pada pembaca, dan senang untuk dibalas."}
+};
+var vw=document.getElementById("sd-voice-demo");
+if(vw){var btns=vw.querySelectorAll(".sd-tab-btn"),card=document.getElementById("sd-th-card"),badge=document.getElementById("sd-th-badge"),body=document.getElementById("sd-th-body"),note=document.getElementById("sd-th-note");
+btns.forEach(function(b){b.addEventListener("click",function(){btns.forEach(function(x){x.classList.remove("is-active")});b.classList.add("is-active");var t=tones[b.getAttribute("data-tone")];card.setAttribute("data-state",t.state);badge.textContent=t.badge;body.style.animation="none";void body.offsetWidth;body.style.animation="";body.textContent=t.body;note.textContent=t.note;});});}
+
+var cbs=document.querySelectorAll(".sd-diag-cb"),res=document.getElementById("sd-diag-result");
+function upd(){var c=0;cbs.forEach(function(cb){cb.closest(".sd-check-item").classList.toggle("is-checked",cb.checked);if(cb.checked)c++;});
+if(!res)return;
+if(c===0){res.classList.remove("is-visible");}
+else if(c===1){res.innerHTML="<strong>1 tanda dikesan.</strong> Awak dah dekat. Kad suara <strong>SOUL.md</strong> (Bab 4) bantu draf AI bunyi lebih macam awak.";res.classList.add("is-visible");}
+else{res.innerHTML="<strong>"+c+" tanda dikesan.</strong> Ebook ni memang untuk situasi awak sekarang. Mula dengan Bab 4 dan pelan 14 hari.";res.classList.add("is-visible");}}
+cbs.forEach(function(cb){cb.addEventListener("change",upd);});
+
+var peeks=[
+{src:"sale-pertama-img/bab-p8.jpg",alt:"Contoh muka surat ebook: 3 Filter cari HERO produk",cap:"Bab 1 · 3 Filter cari HERO produk · Klik gambar untuk zoom"},
+{src:"sale-pertama-img/bab-p29.jpg",alt:"Contoh muka surat ebook: Apa itu SOUL.md",cap:"Bab 4 · Apa itu SOUL.md · Klik gambar untuk zoom"},
+{src:"sale-pertama-img/bab-p42.jpg",alt:"Contoh muka surat ebook: 5 templat siap isi",cap:"Bab 5 · 5 templat siap isi · Klik gambar untuk zoom"}];
+var pw=document.getElementById("sd-peek-viewer"),pi=document.getElementById("sd-peek-img"),pc=document.getElementById("sd-peek-caption"),lb=document.getElementById("sd-lightbox"),li=document.getElementById("sd-lightbox-img");
+if(pw){var pb=pw.querySelectorAll(".sd-tab-btn");
+pb.forEach(function(b){b.addEventListener("click",function(){pb.forEach(function(x){x.classList.remove("is-active")});b.classList.add("is-active");var p=peeks[parseInt(b.getAttribute("data-peek"),10)];pi.src=p.src;pi.alt=p.alt;pc.textContent=p.cap;});});
+document.getElementById("sd-peek-open").addEventListener("click",function(){li.src=pi.src;lb.classList.add("is-open");});
+lb.addEventListener("click",function(){lb.classList.remove("is-open");});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("is-open");});}
+
+var grid=document.getElementById("sd-stats-grid");
+if(grid&&"IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+var ran=false,io=new IntersectionObserver(function(en){if(ran||!en[0].isIntersecting)return;ran=true;
+grid.querySelectorAll("[data-count]").forEach(function(el){var t=parseInt(el.getAttribute("data-count"),10),sf=el.getAttribute("data-suffix")||"",st=performance.now();
+function tick(n){var pr=Math.min(1,(n-st)/1100),e=1-Math.pow(1-pr,3);el.textContent=Math.round(t*e).toLocaleString("en-US")+sf;if(pr<1)requestAnimationFrame(tick);}
+requestAnimationFrame(tick);});},{threshold:.35});
+io.observe(grid);}
+})();
+</script>
+</body>
+</html>
