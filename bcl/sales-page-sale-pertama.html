@@ -152,8 +152,19 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 .sticky a{background:var(--cta);color:var(--cta-ink);text-decoration:none;font:800 var(--fs-sm)/1 var(--body);padding:14px 18px;border-radius:999px;white-space:nowrap}
 @media (min-width:821px){.sticky{display:none}}
 
-.guar{margin-top:14px;background:var(--pink-soft);border:1px dashed var(--pink-deep);border-radius:var(--r-md);padding:12px 16px;font-size:var(--fs-sm);color:var(--ink)}
-.guar b{color:var(--pink-deep)}
+.guar{display:flex;gap:14px;align-items:flex-start;margin-top:18px;text-align:left;background:#fff;border:2px solid var(--pink-deep);border-radius:var(--r-lg);padding:16px 18px;box-shadow:0 5px 0 var(--pink-soft)}
+.guar-ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--pink-deep);color:#fff;display:grid;place-items:center}
+.guar-ic svg{width:24px;height:24px}
+.guar h3{font-size:1.05rem;line-height:1.3;margin-bottom:4px}
+.guar p{font-size:var(--fs-sm);color:var(--muted)}
+.guar a{color:var(--pink-deep);font-weight:700}
+.guar-lg{padding:22px 20px}
+.guar-lg .guar-ic{width:52px;height:52px}
+.guar-lg .guar-ic svg{width:28px;height:28px}
+.guar-lg h2{font-size:1.4rem;line-height:1.2;margin-bottom:8px}
+.guar-lg p{font-size:1rem}
+.guar-steps{margin:12px 0 0;padding-left:20px;font-size:var(--fs-sm);color:var(--ink)}
+.guar-steps li+li{margin-top:4px}
 /* ===== Modul interaktif (sd-) ===== */
 .sd-hero-3d-wrap{perspective:1100px;display:flex;justify-content:center;margin:0 auto 18px;max-width:560px}
 .sd-hero-3d{width:100%;height:auto;display:block;animation:sdFloat 4.8s ease-in-out infinite;transition:transform .35s cubic-bezier(.22,1,.36,1),filter .35s ease;will-change:transform,translate}
@@ -223,7 +234,7 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 <p class="sub"><strong>Tulis post Threads yang tak macam robot AI.</strong> Ebook ni tunjuk cara bina suara tulisan awak sendiri dan suruh AI ikut. Belum ada produk pun boleh mula (Bab 1 dan 2 bantu awak pilih satu).</p>
 <p class="sub" style="margin-top:12px">Saya sendiri guna AI untuk draf. Lepas tu saya semak dan betulkan dengan tangan sendiri. Ebook ni tunjuk cara yang sama.</p>
 <a class="btn-buy" href="#bayar"><span>Dapatkan ebook</span><small>RM13.70</small></a>
-<p class="guar"><b>Jaminan refund.</b> Kalau isi ebook ni sama sebiji dengan ebook orang lain yang keluar lebih awal, saya pulangkan RM13.70.</p>
+<div class="guar"><span class="guar-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Duit balik 100% kalau isi ebook ni sama sebiji dengan ebook orang lain.</h3><p>Saya yakin ebook ni asli. <a href="#jaminan">Lihat cara tuntut</a></p></div></div>
 <div class="ticks"><span>Dihantar terus selepas bayar</span><span>Tugasan 5 minit setiap bab</span><span>Bahasa mudah</span></div>
 <p class="fine">*Ebook ini bahan latihan. Hasil berbeza ikut produk, offer dan konsistensi awak. Bukan jaminan views atau jualan.</p>
 </div>
@@ -354,6 +365,16 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 </div>
 </section>
 
+<section class="band" id="jaminan">
+<div class="col">
+<div class="guar guar-lg"><span class="guar-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div>
+<h2>Jaminan duit balik 100%</h2>
+<p>Isi ebook ni datang dari akaun dan pengalaman saya sendiri. Kalau awak jumpa ebook lain yang isinya sama sebiji dan keluar lebih awal, saya pulangkan penuh RM13.70.</p>
+<ol class="guar-steps"><li>WhatsApp saya dalam 7 hari selepas beli.</li><li>Hantar nombor resit dan pautan ebook tu.</li><li>Saya semak, dan duit awak dipulangkan.</li></ol>
+</div></div>
+</div>
+</section>
+
 <section class="band close">
 <div class="col center">
 <h2 class="h2">Guna AI, kekalkan suara awak</h2>
@@ -363,7 +384,7 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 </section>
 
 </main>
-<div id="bayar" class="band" style="padding-block:36px 28px;border-top:1px solid var(--line)"><div class="col center"><h2 class="h2">Borang bayaran</h2><p class="lead" style="margin-top:10px">Isi maklumat dan bayar. Link ebook ada dalam resit.</p><p class="guar" style="margin-top:12px;text-align:left"><b>Jaminan refund.</b> Isi ebook sama sebiji dengan ebook orang lain yang keluar lebih awal, kami pulangkan wang awak.</p></div></div>
+<div id="bayar" class="band" style="padding-block:36px 28px;border-top:1px solid var(--line)"><div class="col center"><h2 class="h2">Borang bayaran</h2><p class="lead" style="margin-top:10px">Isi maklumat dan bayar. Link ebook ada dalam resit.</p><div class="guar"><span class="guar-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Duit balik 100% kalau isi ebook ni sama sebiji dengan ebook orang lain.</h3><p><a href="#jaminan">Lihat cara tuntut</a></p></div></div></div></div>
 <footer class="site"><div class="col">Sir Dharma Sales System · Sweet Cactus Enterprise (002760123-T)</div></footer>
 <div class="sticky" role="region" aria-label="Beli Sale Pertama dari Threads">
 <div class="p"><small>PDF + fail untuk AI</small><b>RM13.70</b></div>
