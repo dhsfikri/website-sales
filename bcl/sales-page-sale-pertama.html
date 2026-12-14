@@ -152,19 +152,49 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 .sticky a{background:var(--cta);color:var(--cta-ink);text-decoration:none;font:800 var(--fs-sm)/1 var(--body);padding:14px 18px;border-radius:999px;white-space:nowrap}
 @media (min-width:821px){.sticky{display:none}}
 
-.guar{display:flex;gap:14px;align-items:flex-start;margin-top:18px;text-align:left;background:#fff;border:2px solid var(--pink-deep);border-radius:var(--r-lg);padding:16px 18px;box-shadow:0 5px 0 var(--pink-soft)}
-.guar-ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--pink-deep);color:#fff;display:grid;place-items:center}
-.guar-ic svg{width:24px;height:24px}
-.guar h3{font-size:1.05rem;line-height:1.3;margin-bottom:4px}
-.guar p{font-size:var(--fs-sm);color:var(--muted)}
-.guar a{color:var(--pink-deep);font-weight:700}
-.guar-lg{padding:22px 20px}
-.guar-lg .guar-ic{width:52px;height:52px}
-.guar-lg .guar-ic svg{width:28px;height:28px}
-.guar-lg h2{font-size:1.4rem;line-height:1.2;margin-bottom:8px}
-.guar-lg p{font-size:1rem}
-.guar-steps{margin:12px 0 0;padding-left:20px;font-size:var(--fs-sm);color:var(--ink)}
-.guar-steps li+li{margin-top:4px}
+/* ===== Jaminan (cop 3D) ===== */
+.seal{width:150px;height:150px;perspective:700px;flex:none;animation:sealFloat 4s ease-in-out infinite;filter:drop-shadow(0 18px 28px rgb(232 108 160 / .45))}
+.seal-tilt{width:100%;height:100%;transform-style:preserve-3d;transition:transform .25s ease-out}
+.seal-in{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:sealSpin 7s cubic-bezier(.65,0,.35,1) infinite}
+.seal-f,.seal-b{position:absolute;inset:0;border-radius:50%;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;overflow:hidden;color:#fff;text-align:center}
+.seal-f{background:radial-gradient(circle at 32% 26%,#ffb3d3 0%,#e86ca0 42%,#c93a7a 72%,#7d1c4a 100%);box-shadow:inset 0 0 0 5px rgb(255 255 255 / .45),inset 0 0 0 9px #b02f6a,inset 0 -12px 22px rgb(0 0 0 / .28)}
+.seal-b{transform:rotateY(180deg);background:radial-gradient(circle at 32% 26%,#4a3f3a 0%,#14110f 72%);box-shadow:inset 0 0 0 5px var(--pink),inset 0 0 0 9px #14110f,inset 0 -12px 22px rgb(0 0 0 / .4)}
+.seal-f::before,.seal-b::before{content:"";position:absolute;inset:15px;border-radius:50%;border:2px dashed rgb(255 255 255 / .55)}
+.seal-f::after{content:"";position:absolute;top:-60%;left:-70%;width:45%;height:220%;background:linear-gradient(90deg,transparent,rgb(255 255 255 / .6),transparent);transform:rotate(22deg);animation:sealShine 3.5s ease-in-out infinite}
+.seal b{font:800 2.5rem/1 var(--body);letter-spacing:-.05em;text-shadow:0 2px 0 rgb(0 0 0 / .2)}
+.seal small{font:800 .62rem/1.1 var(--body);letter-spacing:.16em}
+.seal-b b{color:var(--pink)}
+.seal.sm{width:68px;height:68px;filter:drop-shadow(0 8px 14px rgb(232 108 160 / .45))}
+.seal.sm b{font-size:1.15rem}
+.seal.sm small{font-size:.4rem;letter-spacing:.08em}
+.seal.sm .seal-f::before,.seal.sm .seal-b::before{inset:7px;border-width:1px}
+.seal.sm .seal-f{box-shadow:inset 0 0 0 3px rgb(255 255 255 / .45),inset 0 0 0 5px #b02f6a}
+.seal.sm .seal-b{box-shadow:inset 0 0 0 3px var(--pink),inset 0 0 0 5px #14110f}
+@keyframes sealSpin{0%,30%{transform:rotateY(0)}50%,80%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+@keyframes sealFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@keyframes sealShine{0%,55%{left:-70%}100%{left:130%}}
+.guar{display:flex;gap:14px;align-items:center;margin-top:18px;text-align:left;background:var(--ink);color:#fff;border-radius:var(--r-lg);padding:14px 18px 14px 14px;box-shadow:0 12px 26px rgb(201 58 122 / .28);border:1px solid rgb(232 108 160 / .5)}
+.guar h3{font-size:1.02rem;line-height:1.3;color:#fff}
+.guar h3 em{font-style:normal;color:var(--pink)}
+.guar p{font-size:var(--fs-sm);color:#d9cfc7;margin-top:4px}
+.guar a{color:var(--pink);font-weight:700}
+.g-band{position:relative;overflow:hidden;padding-block:68px;color:var(--paper);background:radial-gradient(120% 70% at 50% 0%,#4a1d33 0%,#14110f 62%)}
+.g-band::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgb(232 108 160 / .05) 0 2px,transparent 2px 26px);pointer-events:none}
+.g-card{position:relative;text-align:center;transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.g-card.g-pre{opacity:0;transform:translateY(28px) scale(.96)}
+.g-card .seal{margin:0 auto 24px}
+.g-kick{display:inline-block;font:800 .75rem/1 var(--body);letter-spacing:.22em;color:var(--ink);background:var(--pink);padding:7px 12px;border-radius:999px}
+.g-h{font-size:clamp(1.6rem,6.2vw,2.5rem);margin-top:16px;color:#fff}
+.g-h span{display:block;margin-top:6px;color:var(--pink);font-size:1.2em;text-shadow:0 0 26px rgb(232 108 160 / .5)}
+.g-p{color:#d9cfc7;margin:16px auto 0;max-width:560px;font-size:1.0625rem}
+.g-p strong{color:#fff}
+.g-steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:10px;text-align:left}
+@media (min-width:700px){.g-steps{grid-template-columns:repeat(3,1fr)}}
+.g-steps li{background:rgb(255 255 255 / .06);border:1px solid rgb(232 108 160 / .4);border-radius:var(--r-md);padding:14px 16px;font-weight:600;color:#fff;font-size:var(--fs-sm)}
+.g-steps b{display:block;font:800 1.5rem/1 var(--body);color:var(--pink);margin-bottom:6px}
+.g-btn{margin-top:28px;animation:gPulse 2.2s ease-out infinite}
+@keyframes gPulse{0%{box-shadow:0 5px 0 var(--cta-edge),0 0 0 0 rgb(232 108 160 / .6)}70%,100%{box-shadow:0 5px 0 var(--cta-edge),0 0 0 18px rgb(232 108 160 / 0)}}
+@media (prefers-reduced-motion:reduce){.seal,.seal-in,.seal-f::after,.g-btn{animation:none}.g-card.g-pre{opacity:1;transform:none}}
 /* ===== Modul interaktif (sd-) ===== */
 .sd-hero-3d-wrap{perspective:1100px;display:flex;justify-content:center;margin:0 auto 18px;max-width:560px}
 .sd-hero-3d{width:100%;height:auto;display:block;animation:sdFloat 4.8s ease-in-out infinite;transition:transform .35s cubic-bezier(.22,1,.36,1),filter .35s ease;will-change:transform,translate}
@@ -234,7 +264,7 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 <p class="sub"><strong>Tulis post Threads yang tak macam robot AI.</strong> Ebook ni tunjuk cara bina suara tulisan awak sendiri dan suruh AI ikut. Belum ada produk pun boleh mula (Bab 1 dan 2 bantu awak pilih satu).</p>
 <p class="sub" style="margin-top:12px">Saya sendiri guna AI untuk draf. Lepas tu saya semak dan betulkan dengan tangan sendiri. Ebook ni tunjuk cara yang sama.</p>
 <a class="btn-buy" href="#bayar"><span>Dapatkan ebook</span><small>RM13.70</small></a>
-<div class="guar"><span class="guar-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Duit balik 100% kalau isi ebook ni sama sebiji dengan ebook orang lain.</h3><p>Saya yakin ebook ni asli. <a href="#jaminan">Lihat cara tuntut</a></p></div></div>
+<div class="guar"><div class="seal sm" aria-hidden="true"><div class="seal-tilt"><div class="seal-in"><div class="seal-f"><small>JAMINAN</small><b>100%</b><small>DUIT BALIK</small></div><div class="seal-b"><small>ISI</small><b>ASLI</b><small>SIR DHARMA</small></div></div></div></div><div><h3>Isi sama sebiji dengan ebook orang lain? <em>Duit balik 100%.</em></h3><p>Saya berani jamin. <a href="#jaminan">Lihat jaminan</a></p></div></div>
 <div class="ticks"><span>Dihantar terus selepas bayar</span><span>Tugasan 5 minit setiap bab</span><span>Bahasa mudah</span></div>
 <p class="fine">*Ebook ini bahan latihan. Hasil berbeza ikut produk, offer dan konsistensi awak. Bukan jaminan views atau jualan.</p>
 </div>
@@ -365,13 +395,20 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 </div>
 </section>
 
-<section class="band" id="jaminan">
+<section class="g-band" id="jaminan">
 <div class="col">
-<div class="guar guar-lg"><span class="guar-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div>
-<h2>Jaminan duit balik 100%</h2>
-<p>Isi ebook ni datang dari akaun dan pengalaman saya sendiri. Kalau awak jumpa ebook lain yang isinya sama sebiji dan keluar lebih awal, saya pulangkan penuh RM13.70.</p>
-<ol class="guar-steps"><li>WhatsApp saya dalam 7 hari selepas beli.</li><li>Hantar nombor resit dan pautan ebook tu.</li><li>Saya semak, dan duit awak dipulangkan.</li></ol>
-</div></div>
+<div class="g-card" id="g-card">
+<div class="seal" aria-hidden="true"><div class="seal-tilt"><div class="seal-in"><div class="seal-f"><small>JAMINAN</small><b>100%</b><small>DUIT BALIK</small></div><div class="seal-b"><small>ISI</small><b>ASLI</b><small>SIR DHARMA</small></div></div></div></div>
+<span class="g-kick">JAMINAN SIR DHARMA</span>
+<h2 class="g-h">Jumpa isi ebook ni sama sebiji dengan ebook orang lain?<span>Duit awak balik. Penuh.</span></h2>
+<p class="g-p">Saya berani cakap macam ni sebab isi ebook ni datang dari <strong>akaun dan pengalaman saya sendiri</strong>. Tunjuk pada saya ebook lain yang sama sebiji dan keluar lebih awal, <strong>RM13.70 awak saya pulangkan penuh.</strong></p>
+<ol class="g-steps">
+<li><b>01</b>WhatsApp saya dalam 7 hari selepas beli.</li>
+<li><b>02</b>Hantar nombor resit dan pautan ebook tu.</li>
+<li><b>03</b>Saya semak, duit RM13.70 masuk balik.</li>
+</ol>
+<a class="btn-buy g-btn" href="#bayar"><span>Saya nak ebook ni</span><small>RM13.70</small></a>
+</div>
 </div>
 </section>
 
@@ -384,7 +421,7 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 </section>
 
 </main>
-<div id="bayar" class="band" style="padding-block:36px 28px;border-top:1px solid var(--line)"><div class="col center"><h2 class="h2">Borang bayaran</h2><p class="lead" style="margin-top:10px">Isi maklumat dan bayar. Link ebook ada dalam resit.</p><div class="guar"><span class="guar-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Duit balik 100% kalau isi ebook ni sama sebiji dengan ebook orang lain.</h3><p><a href="#jaminan">Lihat cara tuntut</a></p></div></div></div></div>
+<div id="bayar" class="band" style="padding-block:36px 28px;border-top:1px solid var(--line)"><div class="col center"><h2 class="h2">Borang bayaran</h2><p class="lead" style="margin-top:10px">Isi maklumat dan bayar. Link ebook ada dalam resit.</p><div class="guar"><div class="seal sm" aria-hidden="true"><div class="seal-tilt"><div class="seal-in"><div class="seal-f"><small>JAMINAN</small><b>100%</b><small>DUIT BALIK</small></div><div class="seal-b"><small>ISI</small><b>ASLI</b><small>SIR DHARMA</small></div></div></div></div><div><h3>Isi sama sebiji dengan ebook orang lain? <em>Duit balik 100%.</em></h3><p><a href="#jaminan">Lihat jaminan</a></p></div></div></div></div>
 <footer class="site"><div class="col">Sir Dharma Sales System · Sweet Cactus Enterprise (002760123-T)</div></footer>
 <div class="sticky" role="region" aria-label="Beli Sale Pertama dari Threads">
 <div class="p"><small>PDF + fail untuk AI</small><b>RM13.70</b></div>
@@ -428,6 +465,15 @@ grid.querySelectorAll("[data-count]").forEach(function(el){var t=parseInt(el.get
 function tick(n){var pr=Math.min(1,(n-st)/1100),e=1-Math.pow(1-pr,3);el.textContent=Math.round(t*e).toLocaleString("en-US")+sf;if(pr<1)requestAnimationFrame(tick);}
 requestAnimationFrame(tick);});},{threshold:.35});
 io.observe(grid);}
+
+var seals=document.querySelectorAll(".seal-tilt"),gb=document.getElementById("jaminan"),gc=document.getElementById("g-card");
+var rm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(gb&&!rm){var big=gb.querySelector(".seal-tilt");
+function tilt(e){var r=gb.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;big.style.transform="rotateX("+(-y*28)+"deg) rotateY("+(x*36)+"deg)";}
+gb.addEventListener("pointermove",tilt);gb.addEventListener("pointerdown",tilt);
+gb.addEventListener("pointerleave",function(){big.style.transform="";});}
+if(gc&&!rm&&"IntersectionObserver" in window){gc.classList.add("g-pre");
+var gio=new IntersectionObserver(function(en){if(en[0].isIntersecting){gc.classList.remove("g-pre");gio.disconnect();}},{threshold:.2});gio.observe(gc);}
 })();
 </script>
 </body>
