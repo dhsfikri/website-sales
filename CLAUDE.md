@@ -17,6 +17,7 @@ Jual Ebook 2026 "Wassap Masih Relevan?" (RM37, asal RM67) + framework/bundle. Sa
 - Senarai iklan, ayat & link video: `case-study/17-iklan-live.md`
 - Pantau CTR: sasaran ≥1% TOP/MIDDLE, ≥1.5% BOTTOM.
 - BCL forms: 21578 ebook-sirdharma · 21730 preview-ebook-2026 · 22024 sd-wa · 22025 sd-th · Kupon PREVIEW10 (10%), SD01 (25%)
+- Sale Pertama dari Threads (LIVE 15 Dis): BCL form 24416 RM13.70, kupon EARLYBIRD (100) + REPEAT47, Clarity ztbmc1j4bg, link `dhsfikri.github.io/website-sales/salespertama/` / `klik.vip/salespertama`. Status penuh + fasa iklan: `bcl/SERAH-TUGAS-SALE-PERTAMA.md`
 - Murpati 014-771 1169: auto-reply SKRIP 1/3–3/3 ON, template /harga /kupon /link /detail /kenapa /terima
 
 ## Fail mana untuk tugas apa (baca yang perlu sahaja)
@@ -27,6 +28,7 @@ Jual Ebook 2026 "Wassap Masih Relevan?" (RM37, asal RM67) + framework/bundle. Sa
 | Video motion | `ads/video-tips/tips.html` + `ads/video-tips/tools/` |
 | Poster | `case-study/10-garis-panduan-poster.md` |
 | Sales page BCL | `bcl/` |
+| Sale Pertama (status, iklan) | `bcl/SERAH-TUGAS-SALE-PERTAMA.md` |
 | Tindakan tertangguh | `HANDOFF-COWORK.md` bahagian "Tindakan tertangguh" |
 
 ## Jimat token
