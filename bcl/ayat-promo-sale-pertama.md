@@ -1,7 +1,7 @@
 # Ayat promo lancar: Sale Pertama dari Threads (15 Dis)
 
 Link asas: https://sweetcactusenterprise.bcl.my/form/sale-pertama-threads
-Short link Threads: https://klik.vip/salespertama-th (dicipta Sir 15 Dis)
+Short link (satu untuk semua saluran, keputusan Sir 15 Dis): https://klik.vip/salespertama-th. Sumber trafik dikesan melalui pixel.
 Kupon: EARLYBIRD (RM3 off, 100 guna pertama, jadi RM10.70)
 
 ## 1. WhatsApp group (group seeding)
@@ -22,13 +22,13 @@ Harga RM13.70. *100 orang pertama* guna kod *EARLYBIRD*, jadi RM10.70.
 
 Kalau isi dia sama sebiji dengan ebook orang lain, saya refund.
 
-https://sweetcactusenterprise.bcl.my/form/sale-pertama-threads?utm_source=whatsapp&utm_campaign=sale-pertama&utm_content=group
+https://klik.vip/salespertama-th
 
 ## 2. Status WhatsApp (3 keping)
 
 1) Baca balik post Threads sendiri. Bunyi macam robot AI.
 2) Ebook baru saya dah keluar: Sale Pertama dari Threads. 100 orang pertama, kod EARLYBIRD: RM10.70.
-3) https://sweetcactusenterprise.bcl.my/form/sale-pertama-threads?utm_source=whatsapp&utm_campaign=sale-pertama&utm_content=status
+3) https://klik.vip/salespertama-th
 
 ## 3. Threads (2 post, Jadual-cadang)
 
