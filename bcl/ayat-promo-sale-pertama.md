@@ -1,6 +1,7 @@
 # Ayat promo lancar: Sale Pertama dari Threads (15 Dis)
 
 Link asas: https://sweetcactusenterprise.bcl.my/form/sale-pertama-threads
+Short link Threads: https://klik.vip/salespertama-th (dicipta Sir 15 Dis)
 Kupon: EARLYBIRD (RM3 off, 100 guna pertama, jadi RM10.70)
 
 ## 1. WhatsApp group (group seeding)
@@ -52,7 +53,7 @@ Apa ada dalam ebook ni:
 100 orang pertama guna kod EARLYBIRD.
 Isi sama sebiji dengan ebook orang lain? Saya refund.
 
-https://sweetcactusenterprise.bcl.my/form/sale-pertama-threads?utm_source=threads&utm_campaign=sale-pertama&utm_content=lancar
+https://klik.vip/salespertama-th
 
 Semak (Sir):
 - Peraturan lama: link ebook di Threads = sd-th sahaja, dan promo tanpa harga. Ebook ni ada link sendiri; post 2 tak sebut RM.
