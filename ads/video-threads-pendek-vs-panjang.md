@@ -1,47 +1,21 @@
-# Video: Post Pendek vs Post Panjang (Threads) - arahan Gemini
+# Video animasi: Post Pendek vs Post Panjang (Threads) - arahan Gemini
 
-Data: median akaun @dharmasyamim, post single pendek 9,902 views vs thread panjang 546 views (~18x). Angka median, bukan satu post.
-Format: 9:16, 24 saat, 3 klip Veo x 8 saat, cantum di CapCut. Tangan + telefon sahaja (elak muka berubah antara klip).
+Data: median akaun @dharmasyamim, post single pendek 9,902 views vs thread panjang 546 views (~18x). Angka median.
+Cara: Gemini Canvas buat animasi HTML (teks tepat, tiada huruf rosak). Rakam skrin / eksport jadi MP4 9:16.
+Hook: "Tulis KURANG. Views naik 18 kali."
 
-## Hook (0-2 saat, teks CapCut)
-"Tulis KURANG. Views naik 18 kali."
+Prompt penuh: lihat mesej sesi 15 Dis (disalin di bawah).
 
-## Brief induk (tampal dulu ke Gemini)
-You will create three 8-second vertical (9:16) video clips that I will join into one 24-second video for Threads and Instagram Reels.
-Consistency rules for ALL clips:
-- Show only hands and a smartphone. No faces.
-- Same hands in every clip: a man's hands, light brown Malaysian skin tone, plain black watch on the left wrist, dark navy long-sleeve shirt cuff.
-- Same phone: black smartphone, screen glowing white.
-- Color palette: cream background (#faf8f6), soft pink accents (#e86ca0), near-black (#14110f).
-- Realistic, cinematic, shallow depth of field, soft warm light.
-- Do NOT render readable words, letters or numbers anywhere. Screen content must be abstract grey lines and blocks only. I will add all text myself.
-- No music, no voice. Light natural sound only (taps, swipes, soft pops).
-Reply "ready" and wait for my first clip prompt.
+## Prompt Gemini (Canvas)
+Build a single self-contained HTML file (HTML + CSS + vanilla JS, no external libraries except Google Fonts "Plus Jakarta Sans") that plays a 24-second animated motion-graphics video in a vertical 1080x1920 frame (scale to fit the browser window, keep 9:16, centered, black letterbox outside).
+Style: flat 2D motion graphics, clean and premium. Colors: cream background #faf8f6, pink #e86ca0, deep pink #c93a7a, near-black #14110f, grey #5c534c. Font: Plus Jakarta Sans, weights 600-800. Smooth easing (cubic-bezier(.22,1,.36,1)), bouncy pops for numbers. All text must be exactly as written below, in Malay. Do not add any other words.
+Add a "Main semula" button below the frame (outside the video area) to replay. Autoplay on load.
 
-## Klip 1 (0-8 s): Hook + masalah
-Vertical 9:16, 8 seconds. Extreme close-up, fast push-in. A thumb scrolls very fast up the phone screen through an endless wall of dense grey text-block lines that never ends, like a very long post. The scrolling feels tiring. Around second 5, the thumb stops, hesitates, then flicks the whole wall away. Cream desk background, soft pink rim light. Abstract grey lines only, no readable text.
-
-Teks CapCut:
-- 0-2 s: "Tulis KURANG. Views naik 18 kali."
-- 3-8 s: "Thread panjang saya: purata 546 views"
-
-## Klip 2 (8-16 s): Pusingan
-Vertical 9:16, 8 seconds. Same hands, same phone. The thumb deletes long blocks of grey lines until only three short lines remain on a clean white screen. The thumb taps a pink button. Immediately, many small pink hearts and round reply bubbles pop up and float upward from the screen, gentle and satisfying. Camera slowly pulls back. Abstract lines only, no readable text.
-
-Teks CapCut:
-- 8-11 s: "Saya buang semua. Tinggal 3 baris + 1 soalan."
-- 12-16 s: "Post pendek: purata 9,902 views"
-
-## Klip 3 (16-24 s): Penutup (upload gambar mockup ebook sebagai rujukan)
-Vertical 9:16, 8 seconds. Use the uploaded image as the exact reference for the ebook cover. The ebook floats above a cream background and rotates slowly in 3D, soft pink glow behind it. A few small pink hearts and reply bubbles drift around it. Premium product lighting, soft shadow. Keep the cover design exactly as in the reference. No extra text.
-
-Teks CapCut:
-- 16-20 s: "Cara tulis post Threads macam ni ada dalam ebook saya"
-- 20-24 s: "Sale Pertama dari Threads · Link di bio"
-
-## Voiceover (rakam suara Sir sendiri, ~22 saat)
-"Purata thread panjang saya, 546 views. Purata post pendek, 9,902. Lapan belas kali ganda. Bila saya tulis kurang, orang baca sampai habis, dan orang nak balas. Tiga baris, satu soalan. Cara tulis macam ni saya kongsi dalam ebook Sale Pertama dari Threads. Link di bio."
-
-## Caption Threads
-Thread panjang saya purata 546 views. Post pendek, 9,902.
-Awak lebih selesa tulis panjang atau pendek?
+TIMELINE
+Scene 1, HOOK (0.0-3.0s): Cream background. Huge bold text slams in word by word, centered: "Tulis" / "KURANG." (KURANG in pink, larger, slight shake on landing) / then "Views naik 18 kali." appears below with the number "18" scaling up big in deep pink. A quick pink flash ring behind "18".
+Scene 2, PROBLEM (3.0-8.0s): A simple flat phone outline (near-black, rounded corners) slides up to center. Inside the phone, an endless stack of grey text-line bars scrolls upward fast, feels tiring. Small eye icon with a view counter at the bottom of the phone counts up slowly and stops at "546". Caption above phone: "Thread panjang saya". Caption below: "purata 546 views" (546 in grey). The phone gets a slight sad wobble.
+Scene 3, TURN (8.0-12.0s): A pink eraser/swipe sweeps across the phone and the grey bars disappear, leaving only 3 short bars and one bar ending with a pink "?" bubble. Caption: "Saya buang semua." then changes to "Tinggal 3 baris + 1 soalan."
+Scene 4, RESULT (12.0-17.0s): A pink "Post" button inside the phone is tapped (ripple). Pink hearts and white reply bubbles burst out and float upward. The view counter races from 0 to "9,902" with a bouncy pop, in deep pink. Caption below: "Post pendek: purata 9,902 views".
+Scene 5, COMPARE (17.0-20.5s): Two bars side by side grow from the bottom: a short grey bar labelled "Panjang 546" and a very tall pink bar labelled "Pendek 9,902". Above them: "18x" in big deep pink.
+Scene 6, END CARD (20.5-24.0s): Background turns near-black #14110f. White text: "Cara tulis post Threads macam ni" then pink text: "ada dalam ebook saya". Below, a pill badge in pink with black text: "Sale Pertama dari Threads". Bottom small grey text: "Link di bio · @dharmasyamim". Gentle pulse on the pill.
+Keep every text inside a safe area (80px side margins, 200px top and bottom) so Threads/Reels buttons do not cover it. Make all animations run from a single timeline so replay is exact.
