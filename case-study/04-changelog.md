@@ -250,3 +250,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - 25 Nov: **Sir: "Okay publish".** Struktur baru live: TOP RM10 (T2/T3/T7 V2), MIDDLE Sales Website RM25 (T4/T6/T5), BOTTOM WhatsApp RM10 (T1/T4 V2). Dipause: iklan TOP lama T1/T2/T3, kempen Retarget Sales 120252750115110048. Jumlah RM45/hari. 8 iklan baru dalam review Meta (IN_PROCESS). Pantau 48 jam.
 - 25 Nov: Senarai iklan live penuh (ayat, headline, link video Drive, ID) di `17-iklan-live.md`. Skill iklan dikemas kini: struktur funnel baru + peraturan pantau CTR (arahan Sir). HANDOFF-COWORK dikemas kini.
 - 25 Nov: `CLAUDE.md` dibuat (dibaca automatik setiap sesi): keadaan semasa, peraturan Sir, peta fail ikut tugas, tip jimat token.
+- 15 Dis: Kupon EARLYBIRD (id 5454) dibuat: RM3 off (RM13.70 jadi RM10.70), had 100 guna, tiada tarikh tamat. Dipasang pada form 24416 Sale Pertama sahaja (kupon lain tak boleh guna di form ni).
+- 15 Dis: Draf ayat promo lancar Sale Pertama (group WA, status WA, Threads 2 post) di `bcl/ayat-promo-sale-pertama.md`.
+- 15 Dis: Preview link klik.vip/salespertama-th keluar iklan klik.vip; BCL default pula logo bcl.my. Gambar preview 1200x630 dibuat: `bcl/sale-pertama-img/og-sale-pertama.jpg` (Sir pasang di klik.vip > Seo).
+- 15 Dis: Short link baru klik.vip/salespertama (redirect terus ke form 24416, tiada pixel/cloaking). Ganti salespertama-th dalam ayat promo.

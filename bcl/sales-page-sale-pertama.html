@@ -152,6 +152,29 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 .sticky a{background:var(--cta);color:var(--cta-ink);text-decoration:none;font:800 var(--fs-sm)/1 var(--body);padding:14px 18px;border-radius:999px;white-space:nowrap}
 @media (min-width:821px){.sticky{display:none}}
 
+/* ===== Jaminan ===== */
+.guar{display:block;margin-top:18px;text-align:left;background:var(--ink);color:#fff;border-radius:var(--r-lg);padding:16px 18px;box-shadow:0 12px 26px rgb(201 58 122 / .28);border:1.5px solid var(--pink)}
+.guar h3{font-size:1.02rem;line-height:1.3;color:#fff}
+.guar h3 em{font-style:normal;color:var(--pink)}
+.guar p{font-size:var(--fs-sm);color:#d9cfc7;margin-top:4px}
+.guar a{color:var(--pink);font-weight:700}
+.g-band{position:relative;overflow:hidden;padding-block:68px;color:var(--paper);background:radial-gradient(120% 70% at 50% 0%,#4a1d33 0%,#14110f 62%)}
+.g-band::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgb(232 108 160 / .05) 0 2px,transparent 2px 26px);pointer-events:none}
+.g-card{position:relative;text-align:center;transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.g-card.g-pre{opacity:0;transform:translateY(28px) scale(.96)}
+.g-kick{display:inline-block;margin-bottom:4px;font:800 .75rem/1 var(--body);letter-spacing:.22em;color:var(--ink);background:var(--pink);padding:7px 12px;border-radius:999px}
+.g-h{font-size:clamp(1.6rem,6.2vw,2.5rem);margin-top:16px;color:#fff}
+.g-h span{display:block;margin-top:6px;font-size:1.25em;color:var(--pink);background:linear-gradient(100deg,#e86ca0 0%,#e86ca0 40%,#ffd1e4 50%,#e86ca0 60%,#e86ca0 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:gShine 3.2s linear infinite;filter:drop-shadow(0 0 22px rgb(232 108 160 / .45))}
+@keyframes gShine{0%{background-position:100% 0}100%{background-position:-150% 0}}
+.g-p{color:#d9cfc7;margin:16px auto 0;max-width:560px;font-size:1.0625rem}
+.g-p strong{color:#fff}
+.g-steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:10px;text-align:left}
+@media (min-width:700px){.g-steps{grid-template-columns:repeat(3,1fr)}}
+.g-steps li{background:rgb(255 255 255 / .06);border:1px solid rgb(232 108 160 / .4);border-radius:var(--r-md);padding:14px 16px;font-weight:600;color:#fff;font-size:var(--fs-sm)}
+.g-steps b{display:block;font:800 1.5rem/1 var(--body);color:var(--pink);margin-bottom:6px}
+.g-btn{margin-top:28px;animation:gPulse 2.2s ease-out infinite}
+@keyframes gPulse{0%{box-shadow:0 5px 0 var(--cta-edge),0 0 0 0 rgb(232 108 160 / .6)}70%,100%{box-shadow:0 5px 0 var(--cta-edge),0 0 0 18px rgb(232 108 160 / 0)}}
+@media (prefers-reduced-motion:reduce){.g-btn,.g-h span{animation:none}.g-card.g-pre{opacity:1;transform:none}}
 /* ===== Modul interaktif (sd-) ===== */
 .sd-hero-3d-wrap{perspective:1100px;display:flex;justify-content:center;margin:0 auto 18px;max-width:560px}
 .sd-hero-3d{width:100%;height:auto;display:block;animation:sdFloat 4.8s ease-in-out infinite;transition:transform .35s cubic-bezier(.22,1,.36,1),filter .35s ease;will-change:transform,translate}
@@ -221,6 +244,7 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 <p class="sub"><strong>Tulis post Threads yang tak macam robot AI.</strong> Ebook ni tunjuk cara bina suara tulisan awak sendiri dan suruh AI ikut. Belum ada produk pun boleh mula (Bab 1 dan 2 bantu awak pilih satu).</p>
 <p class="sub" style="margin-top:12px">Saya sendiri guna AI untuk draf. Lepas tu saya semak dan betulkan dengan tangan sendiri. Ebook ni tunjuk cara yang sama.</p>
 <a class="btn-buy" href="#bayar"><span>Dapatkan ebook</span><small>RM13.70</small></a>
+<div class="guar"><div><h3>Isi sama sebiji dengan ebook orang lain? <em>Duit awak, kami refund.</em></h3><p>Saya berani jamin. <a href="#jaminan">Lihat jaminan</a></p></div></div>
 <div class="ticks"><span>Dihantar terus selepas bayar</span><span>Tugasan 5 minit setiap bab</span><span>Bahasa mudah</span></div>
 <p class="fine">*Ebook ini bahan latihan. Hasil berbeza ikut produk, offer dan konsistensi awak. Bukan jaminan views atau jualan.</p>
 </div>
@@ -345,7 +369,24 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 <details><summary>Saya kena bayar AI berbayar ke?</summary><p>Tak semestinya. Ebook ada prompt yang boleh guna dalam versi percuma ChatGPT atau Gemini. Fail teks untuk AI hanya memudahkan, bukan wajib.</p></details>
 <details><summary>Ebook ni ditulis oleh AI ke?</summary><p>Sir guna AI untuk bantu draf, lepas tu semak dan betulkan sendiri. Itu juga cara yang ebook ajar awak buat dengan post awak.</p></details>
 <details><summary>Boleh baca guna telefon?</summary><p>Boleh. Buka guna WiFi, kemudian simpan dalam telefon.</p></details>
+<details><summary>Boleh dapat balik duit?</summary><p>Boleh, dalam 7 hari. Kalau isi ebook ni sama sebiji dengan ebook orang lain yang keluar lebih awal, WhatsApp Sir bersama nombor resit dan pautan ebook tu. Sir pulangkan RM13.70.</p></details>
 <details><summary>Link ebook tak sampai, apa nak buat?</summary><p>Semak resit dan emel (termasuk Spam atau Promotions). Kalau masih tiada, WhatsApp Sir bersama nombor resit.</p></details>
+</div>
+</div>
+</section>
+
+<section class="g-band" id="jaminan">
+<div class="col">
+<div class="g-card" id="g-card">
+<span class="g-kick">JAMINAN SIR DHARMA</span>
+<h2 class="g-h">Jumpa isi ebook ni sama sebiji dengan ebook orang lain?<span>Duit awak, kami refund.</span></h2>
+<p class="g-p">Saya berani cakap macam ni sebab isi ebook ni datang dari <strong>akaun dan pengalaman saya sendiri</strong>. Tunjuk pada saya ebook lain yang sama sebiji dan keluar lebih awal, <strong>RM13.70 awak saya pulangkan penuh.</strong></p>
+<ol class="g-steps">
+<li><b>01</b>WhatsApp saya dalam 7 hari selepas beli.</li>
+<li><b>02</b>Hantar nombor resit dan pautan ebook tu.</li>
+<li><b>03</b>Saya semak, duit RM13.70 masuk balik.</li>
+</ol>
+<a class="btn-buy g-btn" href="#bayar"><span>Saya nak ebook ni</span><small>RM13.70</small></a>
 </div>
 </div>
 </section>
@@ -359,7 +400,7 @@ footer.site{padding-block:28px;text-align:center;font-size:var(--fs-xs);color:va
 </section>
 
 </main>
-<div id="bayar" class="band" style="padding-block:36px 28px;border-top:1px solid var(--line)"><div class="col center"><h2 class="h2">Borang bayaran</h2><p class="lead" style="margin-top:10px">Isi maklumat dan bayar. Link ebook ada dalam resit.</p></div></div>
+<div id="bayar" class="band" style="padding-block:36px 28px;border-top:1px solid var(--line)"><div class="col center"><h2 class="h2">Borang bayaran</h2><p class="lead" style="margin-top:10px">Isi maklumat dan bayar. Link ebook ada dalam resit.</p><div class="guar"><div><h3>Isi sama sebiji dengan ebook orang lain? <em>Duit awak, kami refund.</em></h3><p><a href="#jaminan">Lihat jaminan</a></p></div></div></div></div>
 <footer class="site"><div class="col">Sir Dharma Sales System · Sweet Cactus Enterprise (002760123-T)</div></footer>
 <div class="sticky" role="region" aria-label="Beli Sale Pertama dari Threads">
 <div class="p"><small>PDF + fail untuk AI</small><b>RM13.70</b></div>
@@ -403,6 +444,10 @@ grid.querySelectorAll("[data-count]").forEach(function(el){var t=parseInt(el.get
 function tick(n){var pr=Math.min(1,(n-st)/1100),e=1-Math.pow(1-pr,3);el.textContent=Math.round(t*e).toLocaleString("en-US")+sf;if(pr<1)requestAnimationFrame(tick);}
 requestAnimationFrame(tick);});},{threshold:.35});
 io.observe(grid);}
+
+var gc=document.getElementById("g-card"),rm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(gc&&!rm&&"IntersectionObserver" in window){gc.classList.add("g-pre");
+var gio=new IntersectionObserver(function(en){if(en[0].isIntersecting){gc.classList.remove("g-pre");gio.disconnect();}},{threshold:.2});gio.observe(gc);}
 })();
 </script>
 </body>
