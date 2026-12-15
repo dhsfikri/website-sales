@@ -255,3 +255,4 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - 15 Dis: Preview link klik.vip/salespertama-th keluar iklan klik.vip; BCL default pula logo bcl.my. Gambar preview 1200x630 dibuat: `bcl/sale-pertama-img/og-sale-pertama.jpg` (Sir pasang di klik.vip > Seo).
 - 15 Dis: Short link baru klik.vip/salespertama (redirect terus ke form 24416, tiada pixel/cloaking). Ganti salespertama-th dalam ayat promo.
 - 15 Dis: PR #4 merge. Page preview dhsfikri.github.io/website-sales/salespertama/ live (gambar ebook, terus ke BCL). Ayat promo group WA + Threads guna link ni.
+- 15 Dis: Gambar preview v2: isi penting di tengah (petak) supaya WhatsApp crop petak tetap nampak ebook + kod.
