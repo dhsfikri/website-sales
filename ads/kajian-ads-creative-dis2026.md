@@ -1,5 +1,7 @@
 # Kajian Ads: Apa Kita Ada, Apa Kita Kena Ada (15 Dis 2026)
 
+> **Nota (15 Dis, lewat):** Fail ni audit untuk Ebook 2026. Fokus semasa ialah ebook baru **Sale Pertama dari Threads** (RM13.70). Pelan khas ada di [pelan-iklan-sale-pertama.md](pelan-iklan-sale-pertama.md). Soalan offer (Toolkit RM67 atau RM37) dalam fail ni berkait dengan Ebook 2026 sahaja.
+
 Sumber data: akaun iklan Meta 1235454997962640 (angka sehingga 15 Dis), transaksi BCL 14 Nov hingga 15 Dis, repo ni, Meta Ad Library (MY), dan carian web. Angka dari blog vendor ditanda "rujukan kasar". Bukan data rasmi Meta.
 
 ---
