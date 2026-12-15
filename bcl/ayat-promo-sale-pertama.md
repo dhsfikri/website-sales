@@ -1,7 +1,7 @@
 # Ayat promo lancar: Sale Pertama dari Threads (15 Dis)
 
 Link asas: https://sweetcactusenterprise.bcl.my/form/sale-pertama-threads
-Short link (satu untuk semua saluran, keputusan Sir 15 Dis): https://klik.vip/salespertama-th. Sumber trafik dikesan melalui pixel.
+Short link (satu untuk semua saluran, keputusan Sir 15 Dis): https://klik.vip/salespertama (redirect terus 302, tiada pixel/cloaking). Sumber trafik dikesan melalui pixel BCL.
 Kupon: EARLYBIRD (RM3 off, 100 guna pertama, jadi RM10.70)
 
 ## 1. WhatsApp group (group seeding)
@@ -22,13 +22,13 @@ Harga RM13.70. *100 orang pertama* guna kod *EARLYBIRD*, jadi RM10.70.
 
 Kalau isi dia sama sebiji dengan ebook orang lain, saya refund.
 
-https://klik.vip/salespertama-th
+https://klik.vip/salespertama
 
 ## 2. Status WhatsApp (3 keping)
 
 1) Baca balik post Threads sendiri. Bunyi macam robot AI.
 2) Ebook baru saya dah keluar: Sale Pertama dari Threads. 100 orang pertama, kod EARLYBIRD: RM10.70.
-3) https://klik.vip/salespertama-th
+3) https://klik.vip/salespertama
 
 ## 3. Threads (2 post, Jadual-cadang)
 
@@ -53,7 +53,7 @@ Apa ada dalam ebook ni:
 100 orang pertama guna kod EARLYBIRD.
 Isi sama sebiji dengan ebook orang lain? Saya refund.
 
-https://klik.vip/salespertama-th
+https://klik.vip/salespertama
 
 Semak (Sir):
 - Peraturan lama: link ebook di Threads = sd-th sahaja, dan promo tanpa harga. Ebook ni ada link sendiri; post 2 tak sebut RM.
