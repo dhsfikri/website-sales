@@ -256,3 +256,6 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - 15 Dis: Short link baru klik.vip/salespertama (redirect terus ke form 24416, tiada pixel/cloaking). Ganti salespertama-th dalam ayat promo.
 - 15 Dis: PR #4 merge. Page preview dhsfikri.github.io/website-sales/salespertama/ live (gambar ebook, terus ke BCL). Ayat promo group WA + Threads guna link ni.
 - 15 Dis: Gambar preview v2: isi penting di tengah (petak) supaya WhatsApp crop petak tetap nampak ebook + kod.
+- 15 Dis: Microsoft Clarity (ztbmc1j4bg) dipasang dalam salespage BCL form 24416.
+- 15 Dis: Kupon REPEAT47 (id 5457) dibuat untuk repeat order pembeli Sale Pertama dari Threads: 47% off, 1 guna, 15-18 Dis. Dipasang pada form sd-th (22025) bersama PREVIEW10. Pakej Semua Ebook RM99 jadi RM52.47.
+- 15 Dis: PDF ebook dimuat naik semula dalam protected content 1UP8J3RE (sebelum ni pembeli hanya nampak .docx). Salespage BCL (#bayar + FAQ) dan page terima kasih: nota "2 fail" + link WhatsApp 016-767 7759.
