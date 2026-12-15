@@ -2,6 +2,10 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 15 Dis 2026 (malam)
+
+- Pixel borang BCL 24416 (Sale Pertama) ditukar ke dataset baru SD Fikri2026 (1333063138694259) dengan CAPI ON (token dalam tetapan BCL, bukan dalam repo). Sebab: mulakan audience bersih untuk website baru. Belum: halaman terima kasih masih pixel lama, test beli di Test Events, audience pixel baru, iklan.
+
 ## 6 Dis 2026
 
 - Strategi harga baru (Sir): fokus jual Pakej Toolkit RM67 untuk semua prospek. RM37 hanya bila prospek tanya murah atau masih tak mampu lepas kod (sebab: RM37 cuma skrip closing, tiada follow up dan rejection). RM99 cuma dimaklumkan dalam mesej payment. Upsell RM37 ke RM67 dibuang.
