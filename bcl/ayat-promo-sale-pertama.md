@@ -2,6 +2,7 @@
 
 Link asas: https://sweetcactusenterprise.bcl.my/form/sale-pertama-threads
 Short link (satu untuk semua saluran, keputusan Sir 15 Dis): https://klik.vip/salespertama (redirect terus 302, tiada pixel/cloaking). Sumber trafik dikesan melalui pixel BCL.
+Link dengan preview ebook (group WA + Threads): https://dhsfikri.github.io/website-sales/salespertama/ (terus ke BCL). klik.vip untuk status/bio (preview BCL default).
 Kupon: EARLYBIRD (RM3 off, 100 guna pertama, jadi RM10.70)
 
 ## 1. WhatsApp group (group seeding)
@@ -22,7 +23,7 @@ Harga RM13.70. *100 orang pertama* guna kod *EARLYBIRD*, jadi RM10.70.
 
 Kalau isi dia sama sebiji dengan ebook orang lain, saya refund.
 
-https://klik.vip/salespertama
+https://dhsfikri.github.io/website-sales/salespertama/
 
 ## 2. Status WhatsApp (3 keping)
 
@@ -53,7 +54,7 @@ Apa ada dalam ebook ni:
 100 orang pertama guna kod EARLYBIRD.
 Isi sama sebiji dengan ebook orang lain? Saya refund.
 
-https://klik.vip/salespertama
+https://dhsfikri.github.io/website-sales/salespertama/
 
 Semak (Sir):
 - Peraturan lama: link ebook di Threads = sd-th sahaja, dan promo tanpa harga. Ebook ni ada link sendiri; post 2 tak sebut RM.
