@@ -4,7 +4,8 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 15 Dis 2026 (malam)
 
-- Pixel borang BCL 24416 (Sale Pertama) ditukar ke dataset baru SD Fikri2026 (1333063138694259) dengan CAPI ON (token dalam tetapan BCL, bukan dalam repo). Sebab: mulakan audience bersih untuk website baru. Belum: halaman terima kasih masih pixel lama, test beli di Test Events, audience pixel baru, iklan.
+- Pixel borang BCL 24416 (Sale Pertama) ditukar ke dataset baru SD Fikri2026 (1333063138694259) dengan CAPI ON (token dalam tetapan BCL, bukan dalam repo). Sebab: mulakan audience bersih untuk website baru. Belum: test beli di Test Events, audience pixel baru, iklan.
+- `terima-kasih-sale-pertama.html`: pixel ditukar ke 1333063138694259 (PageView dan UpsellClick). Live selepas branch dimerge ke main.
 
 ## 6 Dis 2026
 
