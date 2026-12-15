@@ -252,3 +252,4 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - 25 Nov: `CLAUDE.md` dibuat (dibaca automatik setiap sesi): keadaan semasa, peraturan Sir, peta fail ikut tugas, tip jimat token.
 - 15 Dis: Kupon EARLYBIRD (id 5454) dibuat: RM3 off (RM13.70 jadi RM10.70), had 100 guna, tiada tarikh tamat. Dipasang pada form 24416 Sale Pertama sahaja (kupon lain tak boleh guna di form ni).
 - 15 Dis: Draf ayat promo lancar Sale Pertama (group WA, status WA, Threads 2 post) di `bcl/ayat-promo-sale-pertama.md`.
+- 15 Dis: Preview link klik.vip/salespertama-th keluar iklan klik.vip; BCL default pula logo bcl.my. Gambar preview 1200x630 dibuat: `bcl/sale-pertama-img/og-sale-pertama.jpg` (Sir pasang di klik.vip > Seo).
