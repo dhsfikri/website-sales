@@ -2,6 +2,15 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 17 Dis 2026
+
+- Produk baru: ebook *Sale Pertama dari Threads*, borang BCL "Sale Pertama dari Threads (Ebook)" (ID 24416, /form/sale-pertama-threads). Harga RM13.70, kupon EARLYBIRD (ID 5454, potong RM3, 100 pembeli pertama) jadi RM10.70. Pixel borang: SD Fikri2026 (1333063138694259), Conversions API hidup.
+- Audience baru: "180 Hari Pembeli Threads (Purchase SD Fikri2026)" (ID 120253214150580048) untuk exclude pembeli produk ni.
+- Draf kempen dicipta (belum live): "17Dis2026 | TOP 017 | Traffic | Sale Pertama Threads (4 Video)" (ID 120253214152470048), RM30 sehari, CBO. Ad set TOP 017 (ID 120253214153640048): MY, 25-65, A+ Audience + 4 LAL 1%, exclude pembeli lama dan baru, BM+EN, Feed+Story+Reels, optimize Landing Page View.
+- 4 video Threads (Drive) belum boleh dimuat naik ke Meta: Drive connector had 10 MB, upload tempatan tak disokong. Iklan belum dicipta. Menunggu video masuk akaun iklan.
+- Penutup copy diubah supaya tak sama antara 4 iklan (isyarat Andromeda), harga seragam "bawah RM12", tambah disclaimer hasil.
+- Startup hook RTK dan skill i-have-adhd ditambah (PR #8) untuk jimat token.
+
 ## 6 Dis 2026
 
 - Strategi harga baru (Sir): fokus jual Pakej Toolkit RM67 untuk semua prospek. RM37 hanya bila prospek tanya murah atau masih tak mampu lepas kod (sebab: RM37 cuma skrip closing, tiada follow up dan rejection). RM99 cuma dimaklumkan dalam mesej payment. Upsell RM37 ke RM67 dibuang.
