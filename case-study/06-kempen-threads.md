@@ -6,10 +6,10 @@ Produk: ebook *Sale Pertama dari Threads*. Borang: https://sweetcactusenterprise
 
 | Setting | Nilai |
 |---|---|
-| Kempen | 17Dis2026 \| TOP 017 \| Traffic \| Sale Pertama Threads (4 Video) · ID 120253214152470048 |
+| Kempen | 17Dis2026 \| TOP 017 \| Sales \| Sale Pertama Threads (4 Video) · ID 120253214152470048 |
 | Bajet | RM30 sehari, peringkat kempen (CBO) |
-| Ad set | TOP · Feed+Story+Reels \| MY \| 25-65 \| A+ Audience + LAL \| BM+EN \| Landing Page View 017 · ID 120253214153640048 |
-| Optimize | Landing Page View |
+| Ad set | TOP · Feed+Story+Reels \| MY \| 25-65 \| A+ Audience + LAL \| BM+EN \| Purchase (Pixel SD Fikri2026) 017 · ID 120253214153640048 |
+| Objektif | Sales, optimize Purchase (pixel SD Fikri2026). Ditukar daripada Traffic/LPV atas arahan Sir |
 | Audience (cadangan A+) | LAL 1% Group Kelas SD, Kenalan HP Sir, Pelawat Website 30H, Pembeli Ebook |
 | Exclude | 180 Hari Pembeli (SD2026), Murpati Dah Beli Ebook, 180 Hari Pembeli Threads (baru) |
 | Pixel borang | SD Fikri2026 (1333063138694259) |
@@ -38,5 +38,7 @@ Penutup baru (unik setiap iklan) dan baris disclaimer: "Hasil berbeza ikut usaha
 - Jangan ubah apa-apa dalam 3 hari pertama.
 
 ## Status
+
+Ad set draf ada ralat "Advertiser is missing" (verified advertiser Malaysia). Sir perlu pilih advertiser dan payer dalam Ads Manager.
 
 Menunggu 4 video masuk akaun iklan (Drive had 10 MB, upload tempatan tak disokong dalam sesi ni). Lepas itu iklan dicipta PAUSED dan Sir ON sendiri.
