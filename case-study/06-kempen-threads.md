@@ -39,4 +39,4 @@ Penutup baru (unik setiap iklan) dan baris disclaimer: "Hasil berbeza ikut usaha
 
 ## Status
 
-Semua draf siap (kempen, ad set, 4 iklan). Satu ralat tinggal: "Advertiser is missing" (verified advertiser Malaysia). Sir pilih advertiser dan payer pada ad set dalam Ads Manager, kemudian Publish. Selepas ON: jangan ubah apa-apa 3 hari pertama.
+17 Dis 2026: Sir publish. Kempen dan ad set ACTIVE, 4 iklan Pending Review. Bajet harian RM33 (diset RM30). Link disahkan pada keempat-empat creative. Belum disahkan: video dalam Story/Reels dan event Purchase pixel. Semak semula keputusan review kemudian; jangan ubah apa-apa 3 hari pertama.

@@ -11,6 +11,10 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - 4 video Threads dimuat naik oleh Sir ke Ads Manager (ready: 36.9s, 38.7s, 35.9s, 23.2s). Claude cipta 4 creative (video, Shop Now, Advantage+ enhancements OFF, Page Sir Dharma Syamim + IG dharmasyamim) dan 4 iklan draf dalam ad set TOP 017: Threads 1 (ad 120253214235760048), Threads 2 (120253214236120048), Threads 3 (120253214236250048), Threads 4 (120253214236670048). Link: /form/sale-pertama-threads.
 - Penutup copy diubah supaya tak sama antara 4 iklan (isyarat Andromeda), harga seragam "bawah RM12", tambah disclaimer hasil.
 - Startup hook RTK dan skill i-have-adhd ditambah (PR #8) untuk jimat token.
+- Sir publish kempen TOP 017. Semakan status: kempen dan ad set ACTIVE (Sales, optimize Purchase, pixel SD Fikri2026), 4 iklan Pending Review (in_review), belum ada penghantaran. Link /form/sale-pertama-threads dan butang Shop Now disahkan ada pada keempat-empat creative selepas publish. Ralat "Advertiser is missing" hilang.
+- Bajet harian kempen kini RM33 (asal diset RM30), tidak diubah oleh Claude. Belum sahkan siapa yang tukar.
+- Belum disahkan: paparan video dalam Story/Reels, dan event Purchase pixel SD Fikri2026.
+- Ruang Website URL kosong dalam editor draf Ads Manager untuk iklan yang dicipta melalui API, Sir tampal manual pada keempat-empat iklan. Peraturan baru dalam CLAUDE.md: semak balik draf iklan selepas cipta.
 
 ## 6 Dis 2026
 
