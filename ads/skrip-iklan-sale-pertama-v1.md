@@ -15,18 +15,55 @@
 - Rakam 3 hook berbeza, badan video sama. Meta uji mana paling ramai berhenti tengok.
 - Bahan visual: `bcl/sale-pertama-img/mockup.png` atau `hero-3d-bundle.webp` (mockup 3D), `bab-p29.jpg` (muka surat Bab 4). **Jangan guna cover PDF asal** (ada ayat "capai 1M views").
 
-## Skrip
+## Skrip (versi mudah baca)
 
-| Saat | Visual | Teks skrin | Cakap |
-|---|---|---|---|
-| 0-3 | Sir pandang kamera, pegang phone, zoom perlahan | **Post awak bunyi macam robot?** | "Baca balik post Threads awak. Bunyi macam robot?" |
-| 3-8 | Grafik post Threads, kad merah berlabel "AI biasa". Ayat: *Memulakan perjalanan media sosial anda di Threads adalah langkah strategik yang sangat penting untuk membina jenama peribadi.* | AI biasa ❌ | "Ayat macam ni, orang scroll lepas." |
-| 8-14 | Potong ke kad hijau berlabel "AI + SOUL.md". Ayat: *Jujur sikit. Berapa lama awak tenung skrin nak tulis post pertama, lepas 15 minit awak padam balik semua? Kalau sama, tulis 'SAMA' kat bawah.* | AI + SOUL.md ✅ | "Yang ni pun AI tulis. Beza dia, saya bagi AI satu nota pendek tentang suara saya. Nama dia SOUL.md." |
-| 14-19 | Gambar muka surat Bab 4 (zoom ke tajuk "Apa itu SOUL.md"), kemudian Sir tunjuk jari ke nota | SOUL.md = nota suara awak | "Awak isi sekali je. Lepas tu tampal setiap kali suruh AI menulis." |
-| 19-23 | Mockup 3D ebook, berputar perlahan | Sale Pertama dari Threads · PDF + fail untuk AI · RM13.70 | "Semua ada dalam ebook Sale Pertama dari Threads. Satu PDF, satu fail untuk AI. RM13.70." |
-| 23-27 | Sir tunjuk ke bawah | **Link kat bawah** · Isi sama sebiji dengan ebook lain? Refund | "Kalau isi dia sama sebiji dengan ebook lain, saya refund. Link kat bawah." |
+**Teks bacaan (cakap sahaja, baca berturut-turut):**
 
-Semua contoh dalam kad dua ayat itu diambil terus dari demo "Tukar Suara AI" di sales page.
+> Baca balik post Threads awak. Bunyi macam robot?
+>
+> Ayat macam ni, orang scroll lepas.
+>
+> Yang ni pun AI tulis. Beza dia, saya bagi AI satu nota pendek tentang suara saya. Nama dia SOUL.md.
+>
+> Awak isi sekali je. Lepas tu tampal setiap kali suruh AI menulis.
+>
+> Semua ada dalam ebook Sale Pertama dari Threads. Satu PDF, satu fail untuk AI. RM13.70.
+>
+> Kalau isi dia sama sebiji dengan ebook lain, saya refund. Link kat bawah.
+
+**Babak demi babak:**
+
+**Babak 1 (0-3 saat)**
+- Tunjuk: Sir pandang kamera, pegang phone
+- Tulisan: **Post awak bunyi macam robot?**
+- Cakap: "Baca balik post Threads awak. Bunyi macam robot?"
+
+**Babak 2 (3-8 saat)**
+- Tunjuk: kad merah "AI biasa", ayat: *Memulakan perjalanan media sosial anda di Threads adalah langkah strategik yang sangat penting untuk membina jenama peribadi.*
+- Tulisan: AI biasa ❌
+- Cakap: "Ayat macam ni, orang scroll lepas."
+
+**Babak 3 (8-14 saat)**
+- Tunjuk: kad hijau "AI + SOUL.md", ayat: *Jujur sikit. Berapa lama awak tenung skrin nak tulis post pertama, lepas 15 minit awak padam balik semua? Kalau sama, tulis 'SAMA' kat bawah.*
+- Tulisan: AI + SOUL.md ✅
+- Cakap: "Yang ni pun AI tulis. Beza dia, saya bagi AI satu nota pendek tentang suara saya. Nama dia SOUL.md."
+
+**Babak 4 (14-19 saat)**
+- Tunjuk: muka surat Bab 4, Sir tunjuk jari ke nota
+- Tulisan: SOUL.md = nota suara awak
+- Cakap: "Awak isi sekali je. Lepas tu tampal setiap kali suruh AI menulis."
+
+**Babak 5 (19-23 saat)**
+- Tunjuk: mockup 3D ebook berputar perlahan
+- Tulisan: Sale Pertama dari Threads · PDF + fail untuk AI · RM13.70
+- Cakap: "Semua ada dalam ebook Sale Pertama dari Threads. Satu PDF, satu fail untuk AI. RM13.70."
+
+**Babak 6 (23-27 saat)**
+- Tunjuk: Sir tunjuk ke bawah
+- Tulisan: **Link kat bawah** · Refund jika isi sama sebiji
+- Cakap: "Kalau isi dia sama sebiji dengan ebook lain, saya refund. Link kat bawah."
+
+Dua ayat contoh dalam kad diambil terus dari demo "Tukar Suara AI" di sales page.
 
 ## 3 hook untuk diuji (ganti 0-3 saat sahaja)
 
