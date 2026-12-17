@@ -15,14 +15,14 @@ Produk: ebook *Sale Pertama dari Threads*. Borang: https://sweetcactusenterprise
 | Pixel borang | SD Fikri2026 (1333063138694259) |
 | Creative enhancements | OFF |
 
-## 4 iklan (video 9:16 dalam Drive, belum dimuat naik ke Meta)
+## 4 iklan (draf dalam ad set TOP 017, video dimuat naik oleh Sir)
 
-| # | Video | Headline | Sudut |
+| # | Video (ID Meta) | Headline | Sudut |
 |---|---|---|---|
-| 1 | threads_collage_ad1_views-sale | Sale Pertama Dari Threads (bawah RM12) | Views dan sale pertama tanpa duit iklan |
-| 2 | threads_collage_ad2_anti-ai-slop | Elak Ayat AI Slop Di Threads (bawah RM12) | Ayat AI terlalu sempurna, ajar ikut suara sendiri |
-| 3 | threads_collage_v4_ad1_keyword-viral | Trik Keyword Viral Threads (bawah RM12) | Keyword viral, Thread 2 twist ke bisnes |
-| 4 | threads_collage_v4_ad2_threads-fb | 1 Ilmu Persona AI Untuk Threads & Facebook (bawah RM12) | Persona AI, boleh guna untuk Facebook |
+| 1 | threads_collage_ad1_views-sale (1702864667849916) · creative 1686364572890515 · ad 120253214235760048 | Sale Pertama Dari Threads (bawah RM12) | Views dan sale pertama tanpa duit iklan |
+| 2 | threads_collage_ad2_anti-ai-slop (1187611017125294) · creative 1773073504390574 · ad 120253214236120048 | Elak Ayat AI Slop Di Threads (bawah RM12) | Ayat AI terlalu sempurna, ajar ikut suara sendiri |
+| 3 | threads_collage_v4_ad1_keyword-viral (1698932268435777) · creative 1725181545612607 · ad 120253214236250048 | Trik Keyword Viral Threads (bawah RM12) | Keyword viral, Thread 2 twist ke bisnes |
+| 4 | threads_collage_v4_ad2_threads-fb (1171283355871618) · creative 1841604403777622 · ad 120253214236670048 | 1 Ilmu Persona AI Untuk Threads & Facebook (bawah RM12) | Persona AI, boleh guna untuk Facebook |
 
 Penutup baru (unik setiap iklan) dan baris disclaimer: "Hasil berbeza ikut usaha, bukan jaminan pendapatan."
 
@@ -39,6 +39,4 @@ Penutup baru (unik setiap iklan) dan baris disclaimer: "Hasil berbeza ikut usaha
 
 ## Status
 
-Ad set draf ada ralat "Advertiser is missing" (verified advertiser Malaysia). Sir perlu pilih advertiser dan payer dalam Ads Manager.
-
-Menunggu 4 video masuk akaun iklan (Drive had 10 MB, upload tempatan tak disokong dalam sesi ni). Lepas itu iklan dicipta PAUSED dan Sir ON sendiri.
+Semua draf siap (kempen, ad set, 4 iklan). Satu ralat tinggal: "Advertiser is missing" (verified advertiser Malaysia). Sir pilih advertiser dan payer pada ad set dalam Ads Manager, kemudian Publish. Selepas ON: jangan ubah apa-apa 3 hari pertama.
