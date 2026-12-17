@@ -4,6 +4,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 17 Dis 2026
 
+- 18 Dis: TOP 017 mula menghantar. Threads 1 aktif (RM4.04, 76 impression, 5 klik, 5 LP view, 3 checkout, 3 Purchase Meta, kos per Purchase RM1.35). Threads 2, 3, 4 status active tapi 0 impression lagi. Jualan BCL sebenar untuk Sale Pertama dari Threads pada 17 Dis: 3 bayaran berjaya, RM11.70 setiap satu (RM13.70 tolak kupon EARLYBIRD RM3, tambah yuran RM1), jumlah RM35.10. Kupon EARLYBIRD terpakai 26/100. Meta lapor nilai Purchase RM41.10 (guna harga RM13.70 tanpa kupon), jadi ROAS Meta 10.17 terlebih; ROAS ikut BCL lebih kurang 8.7. Sumber jualan (iklan atau organik) belum pasti, dua jualan pertama mungkin sebelum iklan mula.
 - Produk baru: ebook *Sale Pertama dari Threads*, borang BCL "Sale Pertama dari Threads (Ebook)" (ID 24416, /form/sale-pertama-threads). Harga RM13.70, kupon EARLYBIRD (ID 5454, potong RM3, 100 pembeli pertama) jadi RM10.70. Pixel borang: SD Fikri2026 (1333063138694259), Conversions API hidup.
 - Audience baru: "180 Hari Pembeli Threads (Purchase SD Fikri2026)" (ID 120253214150580048) untuk exclude pembeli produk ni.
 - Draf kempen dicipta (belum live): "17Dis2026 | TOP 017 | Sales | Sale Pertama Threads (4 Video)" (ID 120253214152470048), RM30 sehari, CBO. Ad set TOP 017 (ID 120253214153640048): MY, 25-65, A+ Audience + 4 LAL 1%, exclude pembeli lama dan baru, BM+EN, Feed+Story+Reels, optimize Purchase (pixel SD Fikri2026). Asalnya Traffic/Landing Page View, ditukar ke Sales/Purchase atas arahan Sir (objektif iklan = purchase).

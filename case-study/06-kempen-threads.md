@@ -40,3 +40,12 @@ Penutup baru (unik setiap iklan) dan baris disclaimer: "Hasil berbeza ikut usaha
 ## Status
 
 17 Dis 2026: Sir publish. Kempen dan ad set ACTIVE, 4 iklan Pending Review. Bajet harian RM33 (diset RM30). Link disahkan pada keempat-empat creative. Belum disahkan: video dalam Story/Reels dan event Purchase pixel. Semak semula keputusan review kemudian; jangan ubah apa-apa 3 hari pertama.
+
+## Result (18 Dis 2026)
+
+| Iklan | Belanja | Impression | Klik | LP view | Checkout | Purchase Meta |
+|---|---|---|---|---|---|---|
+| Threads 1 | RM4.04 | 76 | 5 | 5 | 3 | 3 (RM41.10, kos RM1.35) |
+| Threads 2, 3, 4 | RM0 | 0 | – | – | – | – |
+
+BCL (17 Dis): 3 jualan berjaya, RM11.70 setiap satu, jumlah RM35.10. Padan dengan 3 Purchase Meta. Nilai Meta RM41.10 guna harga asal RM13.70. Sampel masih sangat kecil, sumber jualan belum pasti.
