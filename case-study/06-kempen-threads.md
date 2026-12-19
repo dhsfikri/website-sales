@@ -49,3 +49,14 @@ Penutup baru (unik setiap iklan) dan baris disclaimer: "Hasil berbeza ikut usaha
 | Threads 2, 3, 4 | RM0 | 0 | – | – | – | – |
 
 BCL (17 Dis): 3 jualan berjaya, RM11.70 setiap satu, jumlah RM35.10. Padan dengan 3 Purchase Meta. Nilai Meta RM41.10 guna harga asal RM13.70. Sampel masih sangat kecil, sumber jualan belum pasti.
+
+## Result 19 Dis 2026 (ujian TOP 018, 019, 020 baru mula)
+
+| Iklan | Belanja | Impression | Klik pautan | CTR pautan | LP view | Purchase |
+|---|---|---|---|---|---|---|
+| Threads 1 (TOP 017) | RM76.07 | 2,278 | 99 | 4.35% | 83 | 9 (Meta) |
+| Threads 2 (TOP 018) | RM0.81 | 51 | 2 | 3.9% | 2 | – |
+| Threads 3 (TOP 019) | RM0.91 | 55 | 4 | 7.3% | 3 | – |
+| Threads 4 (TOP 020) | RM1.61 | 48 | 3 | 6.3% | 2 | – |
+
+BCL 17-19 Dis: 8 jualan berjaya, RM93.60. ROAS kasar lebih kurang 1.18x. Ujian dibanding pada hari ke-7 guna CTR pautan.
