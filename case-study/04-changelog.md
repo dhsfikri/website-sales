@@ -4,6 +4,8 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 19 Dis 2026
 
+- Sir minta Claude publish (sedang memandu) dan pilih advertiser dan payer: SWEET CACTUS ENTERPRISE (ID 1394577703742685), ditetapkan pada ad set TOP 018, 019, 020. Publish pertama gagal: "Catalog is missing" kerana creative yang digunakan semula membawa product set. Claude cipta creative baru tanpa product set untuk tiga iklan (1157688746854419, 1492174992434776, 4565157210480011) dan tukar dalam draf. Ciri website summary tiada dalam creative baru.
+- Publish berjaya: TOP 018, 019, 020 ACTIVE, RM7 sehari setiap satu, iklan IN_PROCESS (belum menghantar). Link /form/sale-pertama-threads dan Shop Now disahkan pada ketiga-tiga creative. Belum disahkan: paparan video dalam Story/Reels. Banding CTR pada hari ke-7 (sekitar 26 Dis), kemudian naikkan bajet pemenang.
 - TOP 017 prestasi (hari ke-3): RM66.60 belanja pada Threads 1, 8 Purchase Meta, kos RM8.33 setiap satu. BCL: 7 jualan berjaya x RM11.70 = RM81.90 (17-19 Dis). Threads 2, 3, 4 kekal 0 impression.
 - Keputusan Sir: Threads 1 dan TOP 017 diteruskan. Threads 2, 3, 4 dalam TOP 017 di-PAUSE (ID 120253214236120048, 120253214236250048, 120253214236670048). Semuanya 0 belanja sebelum dipause.
 - Draf kempen baru "19Dis2026 | TOP 018 | Sales | Sale Pertama Threads (Video Anti AI-Slop)" (ID 120253247349230048), RM7 sehari (CBO). Ad set TOP 018 (ID 120253247350510048): setting sama TOP 017 (MY, 25-65, A+ Audience + 4 LAL 1%, exclude pembeli lama dan Threads, BM+EN, Feed/Story/Reels, Purchase pixel SD Fikri2026). Satu iklan: Threads 2 · Anti AI-Slop (ID 120253247351240048), guna semula creative 1181376271526547. Belum Publish.
