@@ -2,6 +2,13 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 19 Dis 2026
+
+- TOP 017 prestasi (hari ke-3): RM66.60 belanja pada Threads 1, 8 Purchase Meta, kos RM8.33 setiap satu. BCL: 7 jualan berjaya x RM11.70 = RM81.90 (17-19 Dis). Threads 2, 3, 4 kekal 0 impression.
+- Keputusan Sir: Threads 1 dan TOP 017 diteruskan. Threads 2, 3, 4 dalam TOP 017 di-PAUSE (ID 120253214236120048, 120253214236250048, 120253214236670048). Semuanya 0 belanja sebelum dipause.
+- Draf kempen baru "19Dis2026 | TOP 018 | Sales | Sale Pertama Threads (Video Anti AI-Slop)" (ID 120253247349230048), RM7 sehari (CBO). Ad set TOP 018 (ID 120253247350510048): setting sama TOP 017 (MY, 25-65, A+ Audience + 4 LAL 1%, exclude pembeli lama dan Threads, BM+EN, Feed/Story/Reels, Purchase pixel SD Fikri2026). Satu iklan: Threads 2 · Anti AI-Slop (ID 120253247351240048), guna semula creative 1181376271526547. Belum Publish.
+- Semakan draf: link /form/sale-pertama-threads dan Shop Now ada. Ralat tinggal: "Advertiser is missing" (Sir pilih advertiser dan payer). Creative ni ada "website summary / selling points" OPT_IN yang dijana Meta (contoh "Jaminan refund 7 hari", status tak setia/ditolak kualiti). Perlu Sir matikan dalam Ads Manager sebelum Publish.
+
 ## 17 Dis 2026
 
 - 18 Dis: TOP 017 mula menghantar. Threads 1 aktif (RM4.04, 76 impression, 5 klik, 5 LP view, 3 checkout, 3 Purchase Meta, kos per Purchase RM1.35). Threads 2, 3, 4 status active tapi 0 impression lagi. Jualan BCL sebenar untuk Sale Pertama dari Threads pada 17 Dis: 3 bayaran berjaya, RM11.70 setiap satu (RM13.70 tolak kupon EARLYBIRD RM3, tambah yuran RM1), jumlah RM35.10. Kupon EARLYBIRD terpakai 26/100. Meta lapor nilai Purchase RM41.10 (guna harga RM13.70 tanpa kupon), jadi ROAS Meta 10.17 terlebih; ROAS ikut BCL lebih kurang 8.7. Sumber jualan (iklan atau organik) belum pasti, dua jualan pertama mungkin sebelum iklan mula.
