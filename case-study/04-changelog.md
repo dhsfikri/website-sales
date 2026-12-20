@@ -2,6 +2,14 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 20 Dis 2026
+
+- Report pagi (hari ke-4 TOP 017, hari ke-2 ujian TOP 018-020). Hari ini setakat pagi: belanja RM24.64 (Threads 1 RM16.57, Threads 2 RM2.57, Threads 3 RM3.17, Threads 4 RM2.33), 3 Purchase Meta (Threads 1 dua, Threads 4 satu). BCL 20 Dis: 3 jualan (RM11.70, RM11.70, RM14.70), 1 pending.
+- Kumulatif: belanja RM113.84, 15 Purchase Meta (Threads 1 = 12, Threads 2/3/4 = 1 setiap satu), nilai Meta RM202.50 (ROAS 1.8x). BCL: 22 jualan berjaya, 10 x RM11.70 dan 12 x RM14.70 = RM293.40 (blended 2.6x, termasuk jualan bukan iklan). Kupon EARLYBIRD 34/100.
+- Per iklan (kumulatif): Threads 1 RM95.35, 3,261 impression, CTR pautan 3.8%, kos per klik pautan RM0.76, 84% klik sampai halaman, kos per Purchase RM7.95, CPM RM29. Threads 2 RM6.06, 328 imp, CTR pautan 4.3%, kos per Purchase RM6.06. Threads 3 RM6.68, 343 imp, CTR pautan 5.5%, kos per Purchase RM6.68. Threads 4 RM5.75, 205 imp, CTR pautan 4.4%, kos per Purchase RM5.75. Tonton penuh (ThruPlay / tontonan): Threads 3 12.9%, Threads 2 11.4%, Threads 1 sekitar 10.8%, Threads 4 6.3%.
+- Analisis: (1) Threads 1 ialah tulang belakang, kos per Purchase stabil sekitar RM8, sampel terbesar. (2) Tiga ujian semuanya menghantar dan masing-masing 1 Purchase pada RM6-7, tapi n=1 dan 200-340 impression, belum boleh disimpulkan. (3) Petunjuk awal: Threads 3 paling kuat (CTR pautan dan tonton video terbaik), Threads 4 paling lemah pada video. (4) Jangan naikkan bajet sebelum 1,000 impression setiap iklan, banding pada hari ke-7 (sekitar 26 Dis) guna CTR pautan. (5) 12 daripada 22 pembeli bayar RM14.70 tanpa kupon, jadi kod EARLYBIRD tidak dipakai separuh pembeli; pertimbang kupon automatik atau ubah ayat iklan "bawah RM12 dengan kod". (6) Frequency Threads 1 1.58, pantau.
+- Pembetulan: nilai Purchase Meta sepadan dengan jumlah bayaran sebenar (campuran RM14.70 dan RM11.70), bukan harga asal seperti dinyatakan sebelum ini. ROAS Meta boleh dipercayai.
+
 ## 19 Dis 2026
 
 - 19 Dis (malam): Purchase Meta naik ke 12: Threads 1 = 10 (+1), Threads 2 (TOP 018) = 1, Threads 3 (TOP 019) = 1, Threads 4 (TOP 020) = 0. Kos per Purchase Threads 2 RM3.12 dan Threads 3 RM3.35 pada ~200 impression setiap satu, sampel terlalu kecil.
