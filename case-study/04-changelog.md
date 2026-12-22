@@ -2,6 +2,13 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 22 Dis 2026
+
+- Result kumulatif 17-22 Dis (22 Dis separuh hari): belanja RM216.07, 28 Purchase Meta (nilai RM381.60, ROAS Meta 1.77x). Per iklan: Threads 1 RM155.27 / 17 Purchase / RM9.13 setiap satu, CTR pautan 2.7% (turun dari 3.8%), frequency 1.77; Threads 2 RM19.72 / 1 / RM19.72, CTR pautan 3.4%; Threads 3 RM19.19 / 5 / RM3.84, CTR pautan 4.5%, tontonan terbaik; Threads 4 RM21.89 / 5 / RM4.38, CTR pautan 3.4%, ThruPlay terendah 6.3%.
+- BCL 17-22 Dis: 35 jualan berjaya, RM472.50 (14 x RM11.70 dengan kupon, 21 x RM14.70 harga penuh, 60% tanpa kupon). Hasil berbanding belanja lebih kurang 2.2x, Meta kaitkan 28 daripada 35. Untung kasar lebih kurang RM256 sebelum yuran. Purata belanja 18-21 Dis RM51.10 sehari (dalam bajet RM54), 20 Dis RM73.97.
+- Analisis: Threads 3 terbaik pada semua ukuran; Threads 4 menukar baik walau tontonan lemah; Threads 2 lemah; Threads 1 menunjuk tanda penat. Beza antara tiga ujian masih kecil secara statistik (sekitar 1,000 impression setiap satu), keputusan akhir selepas 26 Dis.
+- Keputusan Sir: TOP 018 (Threads 2 · Anti AI-Slop, ID 120253247349230048) di-PAUSE atas arahan Sir. Disahkan PAUSED. Aktif: TOP 017 (RM33), TOP 019 (RM7), TOP 020 (RM7), jumlah RM47 sehari.
+
 ## 20 Dis 2026
 
 - Update tengah hari 20 Dis: belanja hari ini RM47.00 daripada bajet RM54 (Threads 1 RM31.02, Threads 2 RM4.42, Threads 3 RM5.51, Threads 4 RM6.05), 6 Purchase Meta hari ini (Threads 1 lima, Threads 4 satu).
