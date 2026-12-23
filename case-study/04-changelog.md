@@ -4,6 +4,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 23 Dis 2026
 
+- Halaman terima kasih ebook Threads (terima-kasih-sale-pertama.html): ditambah kad "Sertai group komuniti" dengan butang WhatsApp (link group Pembeli sedia ada, sama dengan halaman Ebook 2026), diletak selepas langkah-langkah dan sebelum seksyen Ebook 2026. Disemak dalam pelayar mudah alih 390px, susunan kemas. Perubahan dibuat pada branch claude/keen-cray-uktiib; halaman hidup di branch main (GitHub Pages), jadi perlu di-merge ke main supaya sampai ke pembeli. Perhatian: group ini dikongsi dengan pembeli Ebook 2026.
 - Status report pagi (Meta dan BCL). Kumulatif 17-23 Dis: belanja RM257.01, 33 Purchase Meta (nilai RM446.10, ROAS Meta 1.74x). BCL: 41 jualan berjaya, RM548.70 (18 x RM11.70 dengan kupon, 23 x RM14.70 harga penuh, 56% tanpa kupon). Hasil BCL berbanding belanja 2.13x, untung kasar lebih kurang RM292 sebelum yuran. Meta kaitkan 33 daripada 41 jualan (80%). Kupon EARLYBIRD 41/100.
 - Per iklan (kumulatif): Threads 1 (TOP 017, RM33) RM173.92, 9,933 imp, CTR pautan 2.4%, 20 Purchase, RM8.70 setiap satu, frequency 1.86. Threads 3 (TOP 019, RM17) RM33.50, 1,808 imp, CTR pautan 4.6%, 7 Purchase, RM4.79. Threads 4 (TOP 020, RM7) RM28.67, 1,199 imp, CTR pautan 3.3%, 5 Purchase, RM5.73. Threads 2 (TOP 018, dipause) RM20.92, 1 Purchase, RM20.92.
 - Hari ke hari: 22 Dis belanja RM38.58, 6 Purchase Meta, 7 jualan BCL (RM93.90). 23 Dis setakat pagi belanja RM11.53, 1 Purchase Meta, 1 jualan BCL (RM11.70). Bajet aktif RM57 sehari (RM33 + RM17 + RM7).
