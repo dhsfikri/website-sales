@@ -4,7 +4,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 23 Dis 2026
 
-- Sir cipta audience video "Thread Video batch 01" (120253300614380048): 4 video, tonton 50%/75%/habis, 365 hari, status Normal. ID video dalam audience (1834323907786699, 1826183318631293, 4760342674203545, 1727545458787141) tidak sama dengan ID video iklan yang dihantar dan tidak boleh dibaca melalui alat, jadi belum disahkan sama ada ia 4 video iklan Threads.
+- Sir cipta audience video "Thread Video batch 01" (120253300614380048): 4 video, tonton 50%/75%/habis, 365 hari, status Normal. ID video dalam audience (1834323907786699, 1826183318631293, 4760342674203545, 1727545458787141) tidak sama dengan ID video iklan yang dihantar dan tidak boleh dibaca melalui alat, tetapi Sir sahkan audience dibina dengan 4 ID video iklan Threads yang diberi. Meta nampaknya simpan ID lain untuk video yang sama.
 - Lookalike dicipta daripadanya: "LAL 1% · Penonton Video Threads batch 01 (MY)" (120253300822020048), status Updating. Belum dipasang pada mana-mana ad set.
 - PR #9 di-merge ke main atas arahan Sir. Halaman terima kasih Threads disahkan live (group komuniti, kulit Ebook 2026, RM18.50 dengan CLOSING50, RM67 dibuang). Belum diuji: kod CLOSING50 di borang sd-th dan link group.
 - Halaman terima kasih Threads (PR #9): kulit Ebook 2026 (merah) ditambah, headline kad ditukar dari "Lepas kedai awak siap" ke "Sebelum prospek awak mula PM, baik ready dengan skrip closing."
