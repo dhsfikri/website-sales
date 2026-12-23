@@ -4,6 +4,8 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 23 Dis 2026
 
+- Sir cipta audience video "Thread Video batch 01" (120253300614380048): 4 video, tonton 50%/75%/habis, 365 hari, status Normal. ID video dalam audience (1834323907786699, 1826183318631293, 4760342674203545, 1727545458787141) tidak sama dengan ID video iklan yang dihantar dan tidak boleh dibaca melalui alat, jadi belum disahkan sama ada ia 4 video iklan Threads.
+- Lookalike dicipta daripadanya: "LAL 1% · Penonton Video Threads batch 01 (MY)" (120253300822020048), status Updating. Belum dipasang pada mana-mana ad set.
 - PR #9 di-merge ke main atas arahan Sir. Halaman terima kasih Threads disahkan live (group komuniti, kulit Ebook 2026, RM18.50 dengan CLOSING50, RM67 dibuang). Belum diuji: kod CLOSING50 di borang sd-th dan link group.
 - Halaman terima kasih Threads (PR #9): kulit Ebook 2026 (merah) ditambah, headline kad ditukar dari "Lepas kedai awak siap" ke "Sebelum prospek awak mula PM, baik ready dengan skrip closing."
 - Kupon CLOSING50 (id 5722) dibuat atas arahan Sir: 50% jumlah troli, minimum RM37, had 50 guna, tiada tarikh tamat. Dipasang pada form sd-th (22025) bersama PREVIEW10 dan REPEAT47. Ebook 2026 RM37 jadi RM18.50, Toolkit RM67 jadi RM33.50, Semua Ebook RM99 jadi RM49.50 (belum campur FPX RM1). Belum diuji dengan bayaran sebenar.
