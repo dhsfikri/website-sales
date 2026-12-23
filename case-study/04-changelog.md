@@ -4,6 +4,8 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 23 Dis 2026
 
+- Umur pembeli (Meta, 17-23 Dis, 37 Purchase): 25-34 = 4, 35-44 = 17, 45-54 = 12, 55-64 = 4, 65+ = 0. TOP 019 dan TOP 020: semua 15 Purchase daripada 35-54; umur lain makan RM21.10 tanpa jualan. TOP 017 berbeza: 25-34 (RM7.16/Purchase) dan 55-64 (RM6.56) lebih murah daripada 35-44 (RM9.84) dan 45-54 (RM10.28), jadi umur TOP 017 tidak diubah.
+- TOP 019: cadangan umur ditukar daripada 25-65 ke 35-54 atas arahan Sir (sekitar 3.09 petang). Advantage+ Audience kekal hidup, jadi ini cadangan dan bukan had tetap. Tetapan lain sama, bajet kekal RM17. TOP 020 dan TOP 017 tidak diubah.
 - Nota "Ruang kod ada di bawah sekali, sebelum butang bayar" ditambah pada halaman terima kasih Threads. PR #10 di-merge ke main atas arahan Sir.
 - Kupon CLOSING50 diuji oleh Sir di form sd-th: RM37 tolak RM18.50 tambah caj RM1 = RM19.50, berfungsi. Gambar ringkasan bayaran (assets/kupon-closing50.png) ditambah pada halaman terima kasih Threads, antara kotak harga dan butang.
 - Sir cipta audience video "Thread Video batch 01" (120253300614380048): 4 video, tonton 50%/75%/habis, 365 hari, status Normal. ID video dalam audience (1834323907786699, 1826183318631293, 4760342674203545, 1727545458787141) tidak sama dengan ID video iklan yang dihantar dan tidak boleh dibaca melalui alat, tetapi Sir sahkan audience dibina dengan 4 ID video iklan Threads yang diberi. Meta nampaknya simpan ID lain untuk video yang sama.
