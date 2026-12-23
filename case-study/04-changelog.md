@@ -4,6 +4,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 23 Dis 2026
 
+- PR #9 di-merge ke main atas arahan Sir. Halaman terima kasih Threads disahkan live (group komuniti, kulit Ebook 2026, RM18.50 dengan CLOSING50, RM67 dibuang). Belum diuji: kod CLOSING50 di borang sd-th dan link group.
 - Halaman terima kasih Threads (PR #9): kulit Ebook 2026 (merah) ditambah, headline kad ditukar dari "Lepas kedai awak siap" ke "Sebelum prospek awak mula PM, baik ready dengan skrip closing."
 - Kupon CLOSING50 (id 5722) dibuat atas arahan Sir: 50% jumlah troli, minimum RM37, had 50 guna, tiada tarikh tamat. Dipasang pada form sd-th (22025) bersama PREVIEW10 dan REPEAT47. Ebook 2026 RM37 jadi RM18.50, Toolkit RM67 jadi RM33.50, Semua Ebook RM99 jadi RM49.50 (belum campur FPX RM1). Belum diuji dengan bayaran sebenar.
 - Halaman terima kasih Threads (PR #9 ke main): kotak tawaran 50%, harga dibetulkan (dulu tulis RM67, harga sebenar RM37), butang jadi "Nak Ebook Closing Sekali", nota cara guna kod. Asas: 21 klik ke Ebook 2026 (16-21 Dis), 0 jualan.
