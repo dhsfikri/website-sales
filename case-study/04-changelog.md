@@ -4,6 +4,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
 ## 23 Dis 2026
 
+- Nota "Ruang kod ada di bawah sekali, sebelum butang bayar" ditambah pada halaman terima kasih Threads. PR #10 di-merge ke main atas arahan Sir.
 - Kupon CLOSING50 diuji oleh Sir di form sd-th: RM37 tolak RM18.50 tambah caj RM1 = RM19.50, berfungsi. Gambar ringkasan bayaran (assets/kupon-closing50.png) ditambah pada halaman terima kasih Threads, antara kotak harga dan butang.
 - Sir cipta audience video "Thread Video batch 01" (120253300614380048): 4 video, tonton 50%/75%/habis, 365 hari, status Normal. ID video dalam audience (1834323907786699, 1826183318631293, 4760342674203545, 1727545458787141) tidak sama dengan ID video iklan yang dihantar dan tidak boleh dibaca melalui alat, tetapi Sir sahkan audience dibina dengan 4 ID video iklan Threads yang diberi. Meta nampaknya simpan ID lain untuk video yang sama.
 - Lookalike dicipta daripadanya: "LAL 1% · Penonton Video Threads batch 01 (MY)" (120253300822020048), status Updating. Belum dipasang pada mana-mana ad set.
