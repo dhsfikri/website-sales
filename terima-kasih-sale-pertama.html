@@ -46,6 +46,12 @@ h1 span{color:var(--cta)}
 .prompt{margin:0;background:var(--paper);border:1px dashed var(--line);border-radius:var(--r-md);padding:14px;font-size:.9375rem;line-height:1.55;color:var(--ink)}
 .btn-copy{align-self:flex-start;border:0;cursor:pointer;padding:10px 16px;border-radius:999px;background:var(--brand);color:var(--brand-ink);font:800 .875rem/1 var(--body)}
 .btn-cta{display:flex;justify-content:center;padding:16px 18px;border-radius:999px;background:var(--cta);color:var(--cta-ink);font:800 1rem/1.2 var(--body);text-decoration:none}
+.offer{display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 16px;border:2px dashed var(--cta);border-radius:var(--r-md);text-align:center}
+.offer-tag{font-weight:700;font-size:.875rem;color:var(--cta)}
+.offer-price{font-size:1.125rem;color:var(--muted)}
+.offer-price b{margin-left:6px;font-size:2rem;font-weight:800;color:var(--ink)}
+.offer-code{color:var(--ink)}
+.offer-code b{color:var(--cta);letter-spacing:.04em}
 .btn-group{align-items:center;gap:10px;padding:18px 20px;font-size:1.0625rem}
 .btn-group svg{width:22px;height:22px;fill:currentColor}
 .btn-line{display:flex;justify-content:center;padding:14px 18px;border-radius:var(--r-md);background:var(--brand);color:var(--brand-ink);font:800 .9375rem/1 var(--body);text-decoration:none}
@@ -84,9 +90,14 @@ footer{font-size:.8125rem;color:var(--muted)}
   <section class="card founder" aria-labelledby="lepas">
     <h2 id="lepas">Lepas kedai awak siap</h2>
     <p class="lead" style="text-align:left">Satu hari nanti ada orang tanya harga di Threads. Bila dia ke WhatsApp, kerja baru bermula.</p>
-    <p class="lead" style="text-align:left">Kalau awak nak tahu cara jawab dan teruskan perbualan tu, saya dah susun dalam <b>Ebook 2026: Wassap Masih Relevan?</b> (PDF, 105 muka surat). Harga RM67.</p>
+    <p class="lead" style="text-align:left">Kalau awak nak tahu cara jawab dan teruskan perbualan tu, saya dah susun dalam <b>Ebook 2026: Wassap Masih Relevan?</b> (PDF, 105 muka surat).</p>
+    <div class="offer">
+      <span class="offer-tag">Khas pembeli Threads · Diskaun 50%</span>
+      <div class="offer-price"><s>RM37</s> <b>RM18.50</b></div>
+      <div class="offer-code">Guna kod <b>CLOSING50</b></div>
+    </div>
     <a class="btn-cta" id="upsell" href="https://sweetcactusenterprise.bcl.my/form/sd-th?utm_source=threads&utm_medium=thankyou&utm_campaign=sale-pertama-threads&utm_content=terima-kasih" target="_blank" rel="noopener">Nak Ebook Closing Sekali</a>
-    <p class="note">Di halaman seterusnya, pilih Pakej Asas. Buka bila awak dah sedia, tak perlu sekarang.</p>
+    <p class="note">Pilih Pakej Asas, kemudian masukkan kod CLOSING50 sebelum bayar. Untuk 50 pembeli pertama. Caj FPX RM1.</p>
   </section>
 
   <footer>Sir Dharma Sales System · Sweet Cactus Enterprise (002760123-T)<br>Link ebook tak sampai? WhatsApp 016-767 7759 bersama nombor resit.</footer>
