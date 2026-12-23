@@ -2,6 +2,14 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 23 Dis 2026
+
+- Status report pagi (Meta dan BCL). Kumulatif 17-23 Dis: belanja RM257.01, 33 Purchase Meta (nilai RM446.10, ROAS Meta 1.74x). BCL: 41 jualan berjaya, RM548.70 (18 x RM11.70 dengan kupon, 23 x RM14.70 harga penuh, 56% tanpa kupon). Hasil BCL berbanding belanja 2.13x, untung kasar lebih kurang RM292 sebelum yuran. Meta kaitkan 33 daripada 41 jualan (80%). Kupon EARLYBIRD 41/100.
+- Per iklan (kumulatif): Threads 1 (TOP 017, RM33) RM173.92, 9,933 imp, CTR pautan 2.4%, 20 Purchase, RM8.70 setiap satu, frequency 1.86. Threads 3 (TOP 019, RM17) RM33.50, 1,808 imp, CTR pautan 4.6%, 7 Purchase, RM4.79. Threads 4 (TOP 020, RM7) RM28.67, 1,199 imp, CTR pautan 3.3%, 5 Purchase, RM5.73. Threads 2 (TOP 018, dipause) RM20.92, 1 Purchase, RM20.92.
+- Hari ke hari: 22 Dis belanja RM38.58, 6 Purchase Meta, 7 jualan BCL (RM93.90). 23 Dis setakat pagi belanja RM11.53, 1 Purchase Meta, 1 jualan BCL (RM11.70). Bajet aktif RM57 sehari (RM33 + RM17 + RM7).
+- BCL 22-23 Dis: 3 bayaran gagal (FPX) dan 3 dibatalkan. Seorang pembeli batal dua kali, kemudian berjaya. Lebih kurang 4 prospek belum beli (3 gagal, 1 dibatalkan), bernilai lebih kurang RM58.80. Peluang follow up WhatsApp.
+- Audience video Threads tidak boleh dicipta melalui alat (ralat 2654), Sir cipta sendiri dalam Ads Manager pada 23 Dis. Langkah seterusnya: lookalike 1% daripada audience video, follow up pembeli gagal bayar, pantau TOP 019 dua hari selepas bajet RM17 (turunkan semula jika kos per Purchase melebihi RM8 dua hari berturut-turut), banding TOP 019 lawan 020 pada 26 Dis, video baru bersudut Threads 3.
+
 ## 22 Dis 2026
 
 - Cubaan cipta custom audience video untuk 4 video Threads (tonton 3 saat, 90 hari) melalui alat Meta Ads gagal (ralat 2654): alat hanya sokong sumber Page, IG, borang dan canvas untuk audience engagement, bukan video. Perlu dicipta dalam Ads Manager. ID video yang benar-benar dihantar dalam iklan: Threads 1 = 1599178178639257, Threads 2 = 2570346990167433, Threads 3 = 1502961081937674, Threads 4 = 3158058647869207 (Meta salin video semasa publish, jadi ID berbeza daripada yang Sir muat naik).
