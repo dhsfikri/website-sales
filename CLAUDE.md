@@ -15,4 +15,5 @@ Sir Dharma, trainer sales closing WhatsApp. Balas dalam BM Malaysia santai, ring
 - Preview dulu, simpan hanya lepas Sir sahkan.
 - Sentiasa mula dari versi live (get_chatbot).
 - Rekod perubahan dalam `case-study/` (chatbot-ai-behaviour.md, 04-changelog.md, learning-log-chatbot.md), tanpa nama/nombor prospek.
+- Lepas cipta iklan (Meta Ads): semak balik draf iklan (link, destination, butang, copy, video) dan ralat yang tinggal sebelum lapor siap. Apa yang tak boleh disahkan (contoh paparan Ads Manager), cakap terus belum disahkan.
 - Murpati (016) nombor peribadi Sir: jangan baca chat peribadi.
