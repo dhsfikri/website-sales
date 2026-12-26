@@ -2,6 +2,13 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 26 Dis 2026
+
+- TOP 017 (120253214152470048): bajet diturunkan dari RM33 ke RM20 sehari atas arahan Sir (sekitar 3.08 petang). Sebab: 23-26 Dis, kos per Purchase Meta RM25.63 (RM128.13 / 5), melebihi harga ebook RM14.70. TOP 019 RM10.32 (RM61.94 / 6) dan TOP 020 RM8.07 (RM24.20 / 3) tidak diubah. Bajet aktif kini RM44 sehari.
+- BCL 23-26 Dis (setakat 2.49 petang): 18 jualan, RM240.60, belanja RM214.27. Harian: 23 Dis 6, 24 Dis 9, 25 Dis 1, 26 Dis 2.
+- 25-26 Dis: ketiga-tiga pembeli gagal atau batal bayar dahulu sebelum berjaya (3 orang, 8 cubaan). Borang hanya terima FPX. Punca belum diketahui.
+- CLOSING50: belum ada bayaran berjaya. Seorang pembeli cuba dua kali pada 24 Dis (RM117.50 dan RM107.50), kedua-dua gagal.
+
 ## 23 Dis 2026
 
 - Umur pembeli (Meta, 17-23 Dis, 37 Purchase): 25-34 = 4, 35-44 = 17, 45-54 = 12, 55-64 = 4, 65+ = 0. TOP 019 dan TOP 020: semua 15 Purchase daripada 35-54; umur lain makan RM21.10 tanpa jualan. TOP 017 berbeza: 25-34 (RM7.16/Purchase) dan 55-64 (RM6.56) lebih murah daripada 35-44 (RM9.84) dan 45-54 (RM10.28), jadi umur TOP 017 tidak diubah.
