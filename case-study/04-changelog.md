@@ -2,6 +2,13 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 28 Dis 2026
+
+- TOP 017 (120253214152470048) dipause atas arahan Sir (malam). Sebab: selepas bajet RM20, kos per Purchase 27-28 Dis masih RM20.05 (RM40.09 / 2), melebihi harga ebook RM14.70.
+- TOP 019 (120253247361090048): bajet dinaikkan dari RM17 ke RM22 sehari atas arahan Sir. Kos per Purchase 27-28 Dis RM5.70 (RM34.19 / 6). TOP 020 kekal RM7 (27-28 Dis: RM14.30, 0 Purchase). Bajet aktif kini RM29 sehari.
+- CLOSING50: jualan pertama. Pembeli ebook Threads ambil Pakej Toolkit + 2 framework 9 minit kemudian, RM44.50.
+- BCL: 26 Dis 4 jualan RM55.80 (belanja RM49.37); 27 Dis 7 jualan RM99.90 (belanja RM50.51); 28 Dis setakat 7.08 malam 3 ebook Threads + 1 pakej, RM88.60 (belanja RM38.07).
+
 ## 26 Dis 2026
 
 - TOP 017 (120253214152470048): bajet diturunkan dari RM33 ke RM20 sehari atas arahan Sir (sekitar 3.08 petang). Sebab: 23-26 Dis, kos per Purchase Meta RM25.63 (RM128.13 / 5), melebihi harga ebook RM14.70. TOP 019 RM10.32 (RM61.94 / 6) dan TOP 020 RM8.07 (RM24.20 / 3) tidak diubah. Bajet aktif kini RM44 sehari.
