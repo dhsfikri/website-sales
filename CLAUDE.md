@@ -25,6 +25,7 @@ Jual Ebook 2026 "Wassap Masih Relevan?" (RM37, asal RM67) + framework/bundle. Sa
 |---|---|
 | Iklan Meta (cipta, edit, report) | `.claude/skills/iklan-meta-sirdharma/SKILL.md` |
 | Ayat WhatsApp, auto-reply, closing | `.claude/skills/whatsapp-closing-sirdharma/SKILL.md` |
+| Cari keyword/topik trending (video, post, SEO) | `.claude/skills/cari-keyword/SKILL.md` |
 | Video motion | `ads/video-tips/tips.html` + `ads/video-tips/tools/` |
 | Poster | `case-study/10-garis-panduan-poster.md` |
 | Sales page BCL | `bcl/` |
@@ -45,6 +46,7 @@ Sir Dharma, trainer sales closing WhatsApp. Balas dalam BM Malaysia santai, ring
 - `chatbot-waklaud` - urus chatbot WaKlaud "Dharma - Closing Ebook": semak chat, ubah AI Behaviour, keyword, follow up, test, rekod. **Baca dulu sebelum sentuh chatbot.**
 - `poster-jualan` - buat poster PNG untuk chatbot (pakej, kupon, follow up).
 - `follow-up-whatsapp` - ayat follow up gaya Sir.
+- `cari-keyword` - cari keyword/topik trending ada bukti angka (Keyword Planner, Threads, Google Trends) untuk video dan post.
 - `humanizer` - semak ayat supaya tak bunyi AI.
 - `grilling` / `grill-me` - soal Sir sampai faham sebelum ubah benda besar.
 
