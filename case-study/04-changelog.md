@@ -2,6 +2,21 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 31 Dis 2026
+
+- TOP 021 dipublish atas arahan Sir (sekitar 1.04 petang). Kempen 120253399149520048, ad set 120253399159390048, ad 120253399160920048, creative 1181028447969148. Bajet RM7 sehari. Bajet aktif kini RM32 sehari (019 RM14, 020 RM11, 021 RM7).
+- Video "3 keyword Threads" (2863315477397905, 22.8 saat): tahun baru, balik sekolah, IShowSpeed. Kad akhir tulis "Link di bio", Sir pilih kekalkan. Butang Get Offer, link terus ke page ebook Threads. Tajuk dijangka basi dalam lebih kurang 2 minggu.
+- Ini kempen retargeting pertama untuk ebook Threads: Facebook Story dan Instagram Story sahaja, umur 35-55 (had tetap), Advantage+ Audience ditutup, tiada lookalike. Pembeli dikecualikan.
+- Audience baru: "30 Hari Pelawat Page Ebook Threads · Belum Beli" (120253399195010048), pixel 1333063138694259, URL mengandungi sale-pertama-threads, tolak Purchase 180 hari.
+- Audience lain dalam TOP 021: Thread Video batch 01, IG Engaged, Engaged With Page, Followers IG, Liker Page, 14 Hari Pelawat Sales Page Ebook 2026, 30 Hari Website.
+- Data asas 17-31 Dis (4 kempen, 64 Purchase Meta). Umur: 25-34 = 7 (RM13.78 setiap satu), 35-44 = 30 (RM8.38), 45-54 = 21 (RM9.88), 55-64 = 6 (RM12.42), 65+ = 0. Placement: FB Feed 42 (RM10.81), FB Reels 9 (RM10.14), IG Feed 7 (RM6.95), IG Reels 3 (RM9.56), IG Story 2 (RM8.65), FB Story 1 (RM3.97).
+- Pantau: nilai selepas belanja lebih kurang RM21. Jika 0 sale, buka semula Feed dan Reels. Jika frequency lebih 3 tanpa sale, buka Feed atau tukar video.
+
+## 30 Dis 2026
+
+- Sir ubah bajet sendiri dalam Ads Manager (9.41 malam): TOP 019 RM22 ke RM14, TOP 020 RM7 ke RM11. Bajet aktif RM25 sehari.
+- Meta sehari penuh: TOP 019 RM20.25 / 1 Purchase, TOP 020 RM9.25 / 5 Purchase.
+
 ## 28 Dis 2026
 
 - TOP 017 (120253214152470048) dipause atas arahan Sir (malam). Sebab: selepas bajet RM20, kos per Purchase 27-28 Dis masih RM20.05 (RM40.09 / 2), melebihi harga ebook RM14.70.
