@@ -9,7 +9,7 @@ Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 - TOP 022 disediakan sebagai draf dahulu: kempen 120253416721590048 (Sales, CBO RM10/hari), ad set 120253416722920048 (ikut TOP 019: MY, A+ Audience, cadangan umur 35-54, 4 LAL, exclude pembeli, Feed+Story+Reels), iklan 120253416725730048, creative 1703195821605518.
 - Nota: TOP 021 (3 Keyword) ialah retargeting warm (story sahaja), bukan TOFU.
 - Video retargeting "Gunung" (18 saat, 9:16 + 4:5) siap: 2 watak perempuan, sebut harga bawah RM12 dan "kalau nasib baik, ada lagi" (voucher EARLYBIRD, baki 46/100 semasa semakan). Versi 20 saat gagal berulang di Muse Party, jadi guna 15 saat. Fail: `ads/video-dua-bunyi/gunung/`. Jika voucher habis, video ini mesti dihentikan atau had voucher ditambah.
-- Iklan "Threads 7 · Gunung" disediakan sebagai **DRAF** dalam TOP 021 (iklan 120253417106110048, creative 1213692014383920, ad set 120253399159390048). Tiada ralat. Kempen TOP 021 masih PAUSE; menunggu Sir untuk publish.
+- Iklan "Threads 7 · Gunung" disediakan sebagai **DRAF** dalam TOP 021 (iklan 120253417106110048, creative 2480610899410954, ad set 120253399159390048). Arahan Sir: ayat iklan retargeting terus letak harga, hardsell (baris pertama "RM11.70 SAHAJA"). Tiada ralat. Kempen TOP 021 masih PAUSE; menunggu Sir untuk publish.
 - Arahan Sir: video Muse Party 15 saat, maksimum 20 saat.
 
 ## 6 Dis 2026
