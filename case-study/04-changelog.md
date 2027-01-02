@@ -2,6 +2,13 @@
 
 Setiap perubahan pada funnel, iklan dan setting. Paling baru di atas.
 
+## 2 Jan 2027
+
+- Video iklan bersuara "Kedai Kopi" (18 saat, 9:16 + 4:5) dibuat: lakonan 15 saat dijana AVG Muse Party (0 kredit), ditambah hook, sari kata dan kad penutup. Fail: `ads/video-dua-bunyi/`.
+- **TOP 022 disediakan sebagai DRAF** (belum publish): kempen 120253416721590048 (Sales, CBO RM10/hari), ad set 120253416722920048 (ikut TOP 019: MY, A+ Audience, cadangan umur 35-54, 4 LAL, exclude pembeli, Feed+Story+Reels), iklan 120253416725730048, creative 1703195821605518.
+- Nota: TOP 021 (3 Keyword) ialah retargeting warm (story sahaja), bukan TOFU.
+- Arahan Sir: video Muse Party 15 saat, maksimum 20 saat.
+
 ## 6 Dis 2026
 
 - Strategi harga baru (Sir): fokus jual Pakej Toolkit RM67 untuk semua prospek. RM37 hanya bila prospek tanya murah atau masih tak mampu lepas kod (sebab: RM37 cuma skrip closing, tiada follow up dan rejection). RM99 cuma dimaklumkan dalam mesej payment. Upsell RM37 ke RM67 dibuang.
